@@ -11699,6 +11699,23 @@
 "35130"
 ]
 },
+"coh:02373535": {
+"company_name": "ASHE CONSTRUCTION LIMITED",
+"company_number": "02373535",
+"company_status": "active",
+"date_of_creation": "1989-04-18",
+"looked_up": "2026-11-28",
+"registered_office": {
+"address_line_1": "Ashe House",
+"address_line_2": "Cooks Way",
+"locality": "Hitchin",
+"postal_code": "SG4 0JE",
+"region": "Hertfordshire"
+},
+"sic_codes": [
+"42990"
+]
+},
 "coh:02373630": {
 "company_name": "RTC NORTH",
 "company_number": "02373630",
@@ -82185,6 +82202,23 @@
 },
 "sic_codes": [
 "86900"
+]
+},
+"name:ashe construction": {
+"company_name": "ASHE CONSTRUCTION LIMITED",
+"company_number": "02373535",
+"company_status": "active",
+"date_of_creation": "1989-04-18",
+"looked_up": "2026-11-28",
+"registered_office": {
+"address_line_1": "Ashe House",
+"address_line_2": "Cooks Way",
+"locality": "Hitchin",
+"postal_code": "SG4 0JE",
+"region": "Hertfordshire"
+},
+"sic_codes": [
+"42990"
 ]
 },
 "name:ashurst perkins coie": {
