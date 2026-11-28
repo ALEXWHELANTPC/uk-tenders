@@ -40643,6 +40643,23 @@
 "30990"
 ]
 },
+"coh:07371020": {
+"company_name": "GSCI CONSULTANTS LIMITED",
+"company_number": "07371020",
+"company_status": "active",
+"date_of_creation": "2010-09-09",
+"looked_up": "2026-11-28",
+"registered_office": {
+"address_line_1": "1b Amberside Wood Lane",
+"country": "England",
+"locality": "Hemel Hempstead",
+"postal_code": "HP2 4TP",
+"region": "Hertfordshire"
+},
+"sic_codes": [
+"70229"
+]
+},
 "coh:07372264": {
 "company_name": "DH BUILDING SERVICES (OXFORD) LIMITED",
 "company_number": "07372264",
@@ -53673,6 +53690,23 @@
 },
 "sic_codes": [
 "70229"
+]
+},
+"coh:10685266": {
+"company_name": "SARH MOTORS MOT LIMITED",
+"company_number": "10685266",
+"company_status": "active",
+"date_of_creation": "2017-03-22",
+"looked_up": "2026-11-28",
+"registered_office": {
+"address_line_1": "4 Boundary Road",
+"address_line_2": "East Lane",
+"country": "England",
+"locality": "Wembley",
+"postal_code": "HA9 7NF"
+},
+"sic_codes": [
+"45200"
 ]
 },
 "coh:10690039": {
@@ -94976,6 +95010,23 @@
 },
 "sic_codes": [
 "01250"
+]
+},
+"name:gsci consultants": {
+"company_name": "GSCI CONSULTANTS LIMITED",
+"company_number": "07371020",
+"company_status": "active",
+"date_of_creation": "2010-09-09",
+"looked_up": "2026-11-28",
+"registered_office": {
+"address_line_1": "1b Amberside Wood Lane",
+"country": "England",
+"locality": "Hemel Hempstead",
+"postal_code": "HP2 4TP",
+"region": "Hertfordshire"
+},
+"sic_codes": [
+"70229"
 ]
 },
 "name:gsm": {
