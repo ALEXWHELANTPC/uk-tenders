@@ -7560,6 +7560,23 @@
 "77110"
 ]
 },
+"coh:01568776": {
+"company_name": "SOUTH LINCS FOODSERVICE LIMITED",
+"company_number": "01568776",
+"company_status": "active",
+"date_of_creation": "1981-06-17",
+"looked_up": "2026-11-30",
+"registered_office": {
+"address_line_1": "814 Leigh Road",
+"country": "England",
+"locality": "Slough",
+"postal_code": "SL1 4BD"
+},
+"sic_codes": [
+"46390",
+"56290"
+]
+},
 "coh:01579602": {
 "company_name": "NDL SOFTWARE LIMITED",
 "company_number": "01579602",
@@ -67420,6 +67437,22 @@
 "68209"
 ]
 },
+"coh:14248133": {
+"company_name": "WOMEN IN DATA LTD",
+"company_number": "14248133",
+"company_status": "active",
+"date_of_creation": "2022-07-21",
+"looked_up": "2026-11-30",
+"registered_office": {
+"address_line_1": "Unit 6 Berrington Way",
+"country": "England",
+"locality": "Basingstoke",
+"postal_code": "RG24 8GT"
+},
+"sic_codes": [
+"94120"
+]
+},
 "coh:14248537": {
 "company_name": "ENPURE LIMITED",
 "company_number": "14248537",
@@ -76378,6 +76411,24 @@
 },
 "sic_codes": [
 "70229"
+]
+},
+"coh:NI633833": {
+"company_name": "MAMO BUILDING SERVICES LIMITED",
+"company_number": "NI633833",
+"company_status": "active",
+"date_of_creation": "2015-09-24",
+"looked_up": "2026-11-30",
+"registered_office": {
+"address_line_1": "18 Ballyards Road",
+"address_line_2": "Milford",
+"country": "Northern Ireland",
+"locality": "Armagh",
+"postal_code": "BT60 3NS"
+},
+"sic_codes": [
+"41100",
+"43999"
 ]
 },
 "coh:NI635370": {
@@ -108751,6 +108802,10 @@
 "62012"
 ]
 },
+"name:ms group t a morgans consult": {
+"looked_up": "2026-11-30",
+"not_found": true
+},
 "name:msds marine": {
 "company_name": "MSDS MARINE LIMITED",
 "company_number": "09782276",
@@ -117965,6 +118020,23 @@
 "45200"
 ]
 },
+"name:south lincs foodservice": {
+"company_name": "SOUTH LINCS FOODSERVICE LIMITED",
+"company_number": "01568776",
+"company_status": "active",
+"date_of_creation": "1981-06-17",
+"looked_up": "2026-11-30",
+"registered_office": {
+"address_line_1": "814 Leigh Road",
+"country": "England",
+"locality": "Slough",
+"postal_code": "SL1 4BD"
+},
+"sic_codes": [
+"46390",
+"56290"
+]
+},
 "name:south tyneside and sunderland nhs foundation trust": {
 "looked_up": "2026-11-23",
 "not_found": true
@@ -124235,6 +124307,22 @@
 },
 "sic_codes": [
 "46180"
+]
+},
+"name:women in data": {
+"company_name": "WOMEN IN DATA LTD",
+"company_number": "14248133",
+"company_status": "active",
+"date_of_creation": "2022-07-21",
+"looked_up": "2026-11-30",
+"registered_office": {
+"address_line_1": "Unit 6 Berrington Way",
+"country": "England",
+"locality": "Basingstoke",
+"postal_code": "RG24 8GT"
+},
+"sic_codes": [
+"94120"
 ]
 },
 "name:women s aid east and midlothian": {
