@@ -2412,7 +2412,7 @@
 "company_number": "00610201",
 "company_status": "active",
 "date_of_creation": "1958-08-25",
-"looked_up": "2026-11-23",
+"looked_up": "2026-11-30",
 "registered_office": {
 "address_line_1": "Seventh Floor",
 "address_line_2": "70 St Mary Axe",
@@ -75297,6 +75297,22 @@
 "64910"
 ]
 },
+"coh:NI010400": {
+"company_name": "O'NEILLS IRISH INTERNATIONAL SPORTS COMPANY LIMITED",
+"company_number": "NI010400",
+"company_status": "active",
+"date_of_creation": "1974-10-24",
+"looked_up": "2026-11-30",
+"registered_office": {
+"address_line_1": "Unit 1 Dublin Road Ind.,Estate",
+"address_line_2": "Strabane",
+"locality": "Co Tyrone",
+"postal_code": "BT82 9EA"
+},
+"sic_codes": [
+"14190"
+]
+},
 "coh:NI011967": {
 "company_name": "WILSONS AUCTIONS LIMITED",
 "company_number": "NI011967",
@@ -92903,6 +92919,26 @@
 },
 "sic_codes": [
 "55900"
+]
+},
+"name:costain": {
+"company_name": "COSTAIN LIMITED",
+"company_number": "00610201",
+"company_status": "active",
+"date_of_creation": "1958-08-25",
+"looked_up": "2026-11-30",
+"registered_office": {
+"address_line_1": "Seventh Floor",
+"address_line_2": "70 St Mary Axe",
+"country": "United Kingdom",
+"locality": "London",
+"postal_code": "EC3A 8BE"
+},
+"sic_codes": [
+"42110",
+"42130",
+"42910",
+"42990"
 ]
 },
 "name:countryside services": {
