@@ -835,6 +835,10 @@
 "45111"
 ]
 },
+"coh:00235493": {
+"looked_up": "2026-11-30",
+"not_found": true
+},
 "coh:00242246": {
 "company_name": "SERCO LIMITED",
 "company_number": "00242246",
@@ -8593,6 +8597,23 @@
 "77110"
 ]
 },
+"coh:01776213": {
+"company_name": "WOLTERS KLUWER HEALTH (MEDICAL RESEARCH) LIMITED",
+"company_number": "01776213",
+"company_status": "active",
+"date_of_creation": "1983-12-07",
+"looked_up": "2026-11-30",
+"registered_office": {
+"address_line_1": "Croner House",
+"address_line_2": "145 London Road",
+"locality": "Kingston Upon Thames",
+"postal_code": "KT2 6SR",
+"region": "Surrey"
+},
+"sic_codes": [
+"58190"
+]
+},
 "coh:01782505": {
 "company_name": "ORACLE CORPORATION UK LIMITED",
 "company_number": "01782505",
@@ -8786,6 +8807,23 @@
 "70100"
 ]
 },
+"coh:01805852": {
+"company_name": "WEBSTERS INTERNATIONAL PUBLISHERS LIMITED",
+"company_number": "01805852",
+"company_status": "active",
+"date_of_creation": "1984-04-04",
+"looked_up": "2026-11-30",
+"registered_office": {
+"address_line_1": "Hathaway House",
+"address_line_2": "Popes Drive",
+"locality": "Finchley",
+"postal_code": "N3 1QF",
+"region": "London"
+},
+"sic_codes": [
+"63990"
+]
+},
 "coh:01816889": {
 "company_name": "PROMO - CYMRU LTD",
 "company_number": "01816889",
@@ -8872,6 +8910,22 @@
 "43290",
 "68209",
 "93130"
+]
+},
+"coh:01826322": {
+"company_name": "REFRESHMENT SYSTEMS LIMITED",
+"company_number": "01826322",
+"company_status": "active",
+"date_of_creation": "1984-06-20",
+"looked_up": "2026-11-30",
+"registered_office": {
+"address_line_1": "31,Bolling Road,",
+"address_line_2": "Bradford,",
+"locality": "West Yorks.",
+"postal_code": "BD4 7HN"
+},
+"sic_codes": [
+"56290"
 ]
 },
 "coh:01828027": {
@@ -9367,6 +9421,23 @@
 "sic_codes": [
 "78109",
 "78200"
+]
+},
+"coh:01918150": {
+"company_name": "PENNA PLC",
+"company_number": "01918150",
+"company_status": "active",
+"date_of_creation": "1985-05-31",
+"looked_up": "2026-11-30",
+"registered_office": {
+"address_line_1": "Folgate Building",
+"address_line_2": "4 Norton Folgate",
+"country": "England",
+"locality": "London",
+"postal_code": "E1 6DB"
+},
+"sic_codes": [
+"78300"
 ]
 },
 "coh:01919285": {
@@ -10039,6 +10110,26 @@
 },
 "sic_codes": [
 "46510"
+]
+},
+"coh:02053860": {
+"company_name": "AUTISM EAST MIDLANDS",
+"company_number": "02053860",
+"company_status": "active",
+"date_of_creation": "1986-09-09",
+"looked_up": "2026-11-30",
+"registered_office": {
+"address_line_1": "Unit 31, Crags Industrial Estate Morven Street",
+"address_line_2": "Creswell",
+"locality": "Worksop",
+"postal_code": "S80 4AJ",
+"region": "Nottinghamshire"
+},
+"sic_codes": [
+"85200",
+"85310",
+"87300",
+"88990"
 ]
 },
 "coh:02055814": {
@@ -18802,6 +18893,23 @@
 "71122"
 ]
 },
+"coh:03247316": {
+"company_name": "KOIZA INTERNATIONAL LIMITED",
+"company_number": "03247316",
+"company_status": "active",
+"date_of_creation": "1996-09-09",
+"looked_up": "2026-11-30",
+"registered_office": {
+"address_line_1": "Lynton House",
+"address_line_2": "7/12 Tavistock Square",
+"country": "United Kingdom",
+"locality": "London",
+"postal_code": "WC1H 9BQ"
+},
+"sic_codes": [
+"82990"
+]
+},
 "coh:03256076": {
 "company_name": "MB ENERGY LIMITED",
 "company_number": "03256076",
@@ -20223,6 +20331,23 @@
 "sic_codes": [
 "62012",
 "62020"
+]
+},
+"coh:03443533": {
+"company_name": "ICE WATCH LTD",
+"company_number": "03443533",
+"company_status": "active",
+"date_of_creation": "1997-10-02",
+"looked_up": "2026-11-30",
+"registered_office": {
+"address_line_1": "Octavia House, Westwood Business Park",
+"address_line_2": "Westwood Way",
+"country": "United Kingdom",
+"locality": "Coventry",
+"postal_code": "CV4 8JP"
+},
+"sic_codes": [
+"68320"
 ]
 },
 "coh:03443568": {
@@ -22532,6 +22657,23 @@
 },
 "sic_codes": [
 "74909"
+]
+},
+"coh:03798884": {
+"company_name": "VOICEABILITY ADVOCACY",
+"company_number": "03798884",
+"company_status": "active",
+"date_of_creation": "1999-06-30",
+"looked_up": "2026-11-30",
+"registered_office": {
+"address_line_1": "C/O Sayer Vincent, 110",
+"address_line_2": "Golden Lane",
+"country": "England",
+"locality": "London",
+"postal_code": "EC1Y 0TG"
+},
+"sic_codes": [
+"88990"
 ]
 },
 "coh:03800985": {
@@ -33473,6 +33615,22 @@
 "94990"
 ]
 },
+"coh:05590726": {
+"company_name": "PEPPERMINT COMMUNICATIONS LIMITED",
+"company_number": "05590726",
+"company_status": "dissolved",
+"date_of_creation": "2005-10-12",
+"looked_up": "2026-11-30",
+"registered_office": {
+"address_line_1": "14 Briar Road",
+"address_line_2": "Twickenham",
+"locality": "Middlesex",
+"postal_code": "TW2 6RB"
+},
+"sic_codes": [
+"7414"
+]
+},
 "coh:05596097": {
 "company_name": "NORTHPORT CONSTRUCTION SERVICES LIMITED",
 "company_number": "05596097",
@@ -42247,6 +42405,24 @@
 "43310"
 ]
 },
+"coh:07425727": {
+"company_name": "AIRBOURNE COLOURS LTD",
+"company_number": "07425727",
+"company_status": "active",
+"date_of_creation": "2010-11-01",
+"looked_up": "2026-11-30",
+"registered_office": {
+"address_line_1": "Hanger 35 Dakota Road",
+"address_line_2": "Castle Donington",
+"country": "England",
+"locality": "Derby",
+"postal_code": "DE74 2SA",
+"region": "Derbyshire"
+},
+"sic_codes": [
+"33160"
+]
+},
 "coh:07434115": {
 "company_name": "STREET CRANEXPRESS LIMITED",
 "company_number": "07434115",
@@ -46419,6 +46595,22 @@
 "sic_codes": [
 "41100",
 "68209"
+]
+},
+"coh:08357956": {
+"company_name": "PLACE MAKE LTD",
+"company_number": "08357956",
+"company_status": "active",
+"date_of_creation": "2013-01-14",
+"looked_up": "2026-11-30",
+"registered_office": {
+"address_line_1": "Alexander House 40a Wilbury Way",
+"country": "England",
+"locality": "Hitchin",
+"postal_code": "SG4 0AP"
+},
+"sic_codes": [
+"71111"
 ]
 },
 "coh:08359807": {
@@ -55331,6 +55523,23 @@
 "70100"
 ]
 },
+"coh:10667251": {
+"company_name": "IONIC EVENTS LIMITED",
+"company_number": "10667251",
+"company_status": "active",
+"date_of_creation": "2017-03-13",
+"looked_up": "2026-11-30",
+"registered_office": {
+"address_line_1": "12 Brighton Gardens",
+"country": "United Kingdom",
+"locality": "Gateshead",
+"postal_code": "NE8 4SN",
+"region": "Tyne And Wear"
+},
+"sic_codes": [
+"90020"
+]
+},
 "coh:10674676": {
 "company_name": "EQUIPSME INSURANCE SERVICES LTD",
 "company_number": "10674676",
@@ -56386,6 +56595,23 @@
 },
 "sic_codes": [
 "74909"
+]
+},
+"coh:11021056": {
+"company_name": "ETC COMMUNICATIONS LTD",
+"company_number": "11021056",
+"company_status": "active",
+"date_of_creation": "2017-10-19",
+"looked_up": "2026-11-30",
+"registered_office": {
+"address_line_1": "4 & 5 The Cedars, Apex 12 Old Ipswich Road",
+"country": "United Kingdom",
+"locality": "Colchester",
+"postal_code": "CO7 7QR",
+"region": "Essex"
+},
+"sic_codes": [
+"70210"
 ]
 },
 "coh:11021060": {
@@ -58788,6 +59014,23 @@
 "41100"
 ]
 },
+"coh:11687951": {
+"company_name": "ICOTECH GROUP LTD",
+"company_number": "11687951",
+"company_status": "active",
+"date_of_creation": "2018-11-20",
+"looked_up": "2026-11-30",
+"registered_office": {
+"address_line_1": "22 Pentan House Cathedral Road",
+"country": "Wales",
+"locality": "Cardiff",
+"postal_code": "CF11 9LJ"
+},
+"sic_codes": [
+"62020",
+"70229"
+]
+},
 "coh:11690038": {
 "company_name": "CHILDREN'S HOMES QUALITY LTD",
 "company_number": "11690038",
@@ -59343,6 +59586,22 @@
 },
 "sic_codes": [
 "68209"
+]
+},
+"coh:11830311": {
+"company_name": "BEAUCLAIR LTD",
+"company_number": "11830311",
+"company_status": "active",
+"date_of_creation": "2019-02-15",
+"looked_up": "2026-11-30",
+"registered_office": {
+"address_line_1": "18 Willow Way",
+"country": "United Kingdom",
+"locality": "Radlett",
+"postal_code": "WD7 8DX"
+},
+"sic_codes": [
+"63110"
 ]
 },
 "coh:11834720": {
@@ -62795,6 +63054,23 @@
 "41100"
 ]
 },
+"coh:13046097": {
+"company_name": "THE HEARTFELT FUNERAL COMPANY LTD.",
+"company_number": "13046097",
+"company_status": "active",
+"date_of_creation": "2020-11-26",
+"looked_up": "2026-11-30",
+"registered_office": {
+"address_line_1": "132 Snakes Lane East",
+"country": "United Kingdom",
+"locality": "Woodford Green",
+"postal_code": "IG8 7HZ",
+"region": "London"
+},
+"sic_codes": [
+"96030"
+]
+},
 "coh:13053781": {
 "company_name": "CO2 LASER REPAIRS LIMITED",
 "company_number": "13053781",
@@ -63896,6 +64172,25 @@
 },
 "sic_codes": [
 "86900"
+]
+},
+"coh:13392906": {
+"company_name": "ALHERI CONSULTANCY LTD",
+"company_number": "13392906",
+"company_status": "active",
+"date_of_creation": "2021-05-13",
+"looked_up": "2026-11-30",
+"registered_office": {
+"address_line_1": "20-22 Wenlock Road",
+"country": "England",
+"locality": "London",
+"postal_code": "N1 7GU"
+},
+"sic_codes": [
+"70229",
+"71121",
+"71122",
+"78300"
 ]
 },
 "coh:13394792": {
@@ -65453,6 +65748,26 @@
 },
 "sic_codes": [
 "86900"
+]
+},
+"coh:14100400": {
+"company_name": "NAVANTIA UK LTD.",
+"company_number": "14100400",
+"company_status": "active",
+"date_of_creation": "2022-05-11",
+"looked_up": "2026-11-30",
+"registered_office": {
+"address_line_1": "First Floor",
+"address_line_2": "28-29 Threadneedle Street",
+"country": "United Kingdom",
+"locality": "London",
+"postal_code": "EC2R 8AY"
+},
+"sic_codes": [
+"30110",
+"33150",
+"43999",
+"82990"
 ]
 },
 "coh:14106014": {
@@ -70939,6 +71254,23 @@
 "91012"
 ]
 },
+"coh:16665210": {
+"company_name": "PUGH DESIGN CONSULTANCY LTD",
+"company_number": "16665210",
+"company_status": "active",
+"date_of_creation": "2025-08-21",
+"looked_up": "2026-11-30",
+"registered_office": {
+"address_line_1": "114 High Street",
+"country": "United Kingdom",
+"locality": "Cranfield",
+"postal_code": "MK43 0DG",
+"region": "Beds"
+},
+"sic_codes": [
+"71111"
+]
+},
 "coh:16679952": {
 "company_name": "SENDSORY LTD",
 "company_number": "16679952",
@@ -72006,6 +72338,24 @@
 "78109"
 ]
 },
+"coh:17306640": {
+"company_name": "PATTERN ATELIER LTD",
+"company_number": "17306640",
+"company_status": "active",
+"date_of_creation": "2026-06-29",
+"looked_up": "2026-11-30",
+"registered_office": {
+"address_line_1": "Units 2 & 3 West Down Farm",
+"address_line_2": "Corton Denham",
+"country": "United Kingdom",
+"locality": "Sherborne",
+"postal_code": "DT9 4LG",
+"region": "Dorset"
+},
+"sic_codes": [
+"71112"
+]
+},
 "coh:17322588": {
 "company_name": "SUNRISE ALTERNATIVE PROVISION LTD",
 "company_number": "17322588",
@@ -72374,6 +72724,10 @@
 "looked_up": "2026-11-27",
 "not_found": true
 },
+"coh:2575223": {
+"looked_up": "2026-11-30",
+"not_found": true
+},
 "coh:2585759": {
 "looked_up": "2026-11-26",
 "not_found": true
@@ -72420,6 +72774,10 @@
 },
 "coh:323639": {
 "looked_up": "2026-11-23",
+"not_found": true
+},
+"coh:3238737": {
+"looked_up": "2026-11-30",
 "not_found": true
 },
 "coh:3350786": {
@@ -78104,6 +78462,22 @@
 "85590"
 ]
 },
+"coh:SC176282": {
+"company_name": "THORPE MOLLOY MCCULLOCH RECRUITMENT LIMITED",
+"company_number": "SC176282",
+"company_status": "active",
+"date_of_creation": "1997-06-11",
+"looked_up": "2026-11-30",
+"registered_office": {
+"address_line_1": "38 Albyn Place",
+"address_line_2": "Aberdeen",
+"locality": "Aberdeenshire",
+"postal_code": "AB10 1YN"
+},
+"sic_codes": [
+"78109"
+]
+},
 "coh:SC177215": {
 "company_name": "ULTRAFLOW DRAINAGE LTD",
 "company_number": "SC177215",
@@ -82800,6 +83174,10 @@
 "sic_codes": [
 "86900"
 ]
+},
+"name:advanced motoring services": {
+"looked_up": "2026-11-30",
+"not_found": true
 },
 "name:advanced total supplies": {
 "company_name": "ADVANCED TOTAL SUPPLIES LTD",
@@ -99951,6 +100329,23 @@
 "26200"
 ]
 },
+"name:ice watch": {
+"company_name": "ICE WATCH LTD",
+"company_number": "03443533",
+"company_status": "active",
+"date_of_creation": "1997-10-02",
+"looked_up": "2026-11-30",
+"registered_office": {
+"address_line_1": "Octavia House, Westwood Business Park",
+"address_line_2": "Westwood Way",
+"country": "United Kingdom",
+"locality": "Coventry",
+"postal_code": "CV4 8JP"
+},
+"sic_codes": [
+"68320"
+]
+},
 "name:icf consulting services": {
 "company_name": "ICF CONSULTING SERVICES LIMITED",
 "company_number": "04161656",
@@ -101519,6 +101914,10 @@
 "49320"
 ]
 },
+"name:janet lees": {
+"looked_up": "2026-11-30",
+"not_found": true
+},
 "name:janice pounds music consultant": {
 "looked_up": "2026-11-23",
 "not_found": true
@@ -102827,6 +103226,23 @@
 "name:koenig bauer banknote solutions sa": {
 "looked_up": "2026-11-27",
 "not_found": true
+},
+"name:koiza international": {
+"company_name": "KOIZA INTERNATIONAL LIMITED",
+"company_number": "03247316",
+"company_status": "active",
+"date_of_creation": "1996-09-09",
+"looked_up": "2026-11-30",
+"registered_office": {
+"address_line_1": "Lynton House",
+"address_line_2": "7/12 Tavistock Square",
+"country": "United Kingdom",
+"locality": "London",
+"postal_code": "WC1H 9BQ"
+},
+"sic_codes": [
+"82990"
+]
 },
 "name:kompan": {
 "company_name": "KOMPAN LIMITED",
@@ -107330,6 +107746,10 @@
 "81210"
 ]
 },
+"name:new surgery pencoed": {
+"looked_up": "2026-11-30",
+"not_found": true
+},
 "name:new wolsey theatre": {
 "company_name": "THE NEW WOLSEY THEATRE COMPANY LIMITED",
 "company_number": "03982202",
@@ -109828,6 +110248,22 @@
 "96090"
 ]
 },
+"name:peppermint communications": {
+"company_name": "PEPPERMINT COMMUNICATIONS LIMITED",
+"company_number": "05590726",
+"company_status": "dissolved",
+"date_of_creation": "2005-10-12",
+"looked_up": "2026-11-30",
+"registered_office": {
+"address_line_1": "14 Briar Road",
+"address_line_2": "Twickenham",
+"locality": "Middlesex",
+"postal_code": "TW2 6RB"
+},
+"sic_codes": [
+"7414"
+]
+},
 "name:perfect service solutions": {
 "company_name": "PERFECT SERVICE SOLUTIONS LTD",
 "company_number": "SC297224",
@@ -112239,6 +112675,10 @@
 "sic_codes": [
 "70229"
 ]
+},
+"name:rebecca heald communications": {
+"looked_up": "2026-11-30",
+"not_found": true
 },
 "name:recast software": {
 "looked_up": "2026-11-25",
@@ -118332,6 +118772,22 @@
 "71122"
 ]
 },
+"name:thorpe molloy mcculloch recruitment": {
+"company_name": "THORPE MOLLOY MCCULLOCH RECRUITMENT LIMITED",
+"company_number": "SC176282",
+"company_status": "active",
+"date_of_creation": "1997-06-11",
+"looked_up": "2026-11-30",
+"registered_office": {
+"address_line_1": "38 Albyn Place",
+"address_line_2": "Aberdeen",
+"locality": "Aberdeenshire",
+"postal_code": "AB10 1YN"
+},
+"sic_codes": [
+"78109"
+]
+},
 "name:thorteck": {
 "company_name": "THORTECK LTD",
 "company_number": "05854257",
@@ -120049,6 +120505,10 @@
 "74909"
 ]
 },
+"name:van bael bellis": {
+"looked_up": "2026-11-30",
+"not_found": true
+},
 "name:van oord": {
 "company_name": "VAN OORD UK LIMITED",
 "company_number": "01805156",
@@ -120689,6 +121149,23 @@
 "sic_codes": [
 "71129",
 "77110"
+]
+},
+"name:voiceability advocacy": {
+"company_name": "VOICEABILITY ADVOCACY",
+"company_number": "03798884",
+"company_status": "active",
+"date_of_creation": "1999-06-30",
+"looked_up": "2026-11-30",
+"registered_office": {
+"address_line_1": "C/O Sayer Vincent, 110",
+"address_line_2": "Golden Lane",
+"country": "England",
+"locality": "London",
+"postal_code": "EC1Y 0TG"
+},
+"sic_codes": [
+"88990"
 ]
 },
 "name:volkerstevin": {
