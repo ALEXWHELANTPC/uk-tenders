@@ -2584,6 +2584,25 @@
 "46900"
 ]
 },
+"coh:00641132": {
+"company_name": "JOHN WILEY & SONS LIMITED",
+"company_number": "00641132",
+"company_status": "active",
+"date_of_creation": "1959-11-03",
+"looked_up": "2026-11-30",
+"registered_office": {
+"address_line_1": "New Era House",
+"address_line_2": "8 Oldlands Way",
+"country": "England",
+"locality": "Bognor Regis",
+"postal_code": "PO22 9NQ",
+"region": "West Sussex"
+},
+"sic_codes": [
+"58110",
+"58142"
+]
+},
 "coh:00644062": {
 "company_name": "ECON ENGINEERING LIMITED",
 "company_number": "00644062",
@@ -104128,6 +104147,25 @@
 "sic_codes": [
 "41201",
 "41202"
+]
+},
+"name:john wiley sons": {
+"company_name": "JOHN WILEY & SONS LIMITED",
+"company_number": "00641132",
+"company_status": "active",
+"date_of_creation": "1959-11-03",
+"looked_up": "2026-11-30",
+"registered_office": {
+"address_line_1": "New Era House",
+"address_line_2": "8 Oldlands Way",
+"country": "England",
+"locality": "Bognor Regis",
+"postal_code": "PO22 9NQ",
+"region": "West Sussex"
+},
+"sic_codes": [
+"58110",
+"58142"
 ]
 },
 "name:johnson controls building efficiency": {
