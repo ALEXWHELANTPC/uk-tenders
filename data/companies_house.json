@@ -11699,6 +11699,23 @@
 "35130"
 ]
 },
+"coh:02373353": {
+"company_name": "HAYMAN MECHANICAL SERVICES LIMITED",
+"company_number": "02373353",
+"company_status": "active",
+"date_of_creation": "1989-04-18",
+"looked_up": "2026-11-30",
+"registered_office": {
+"address_line_1": "Richmond House",
+"address_line_2": "Short Street Pemberton",
+"locality": "Wigan",
+"postal_code": "WN5 8AW",
+"region": "Lancashire"
+},
+"sic_codes": [
+"43220"
+]
+},
 "coh:02373535": {
 "company_name": "ASHE CONSTRUCTION LIMITED",
 "company_number": "02373535",
@@ -16453,6 +16470,23 @@
 "87900",
 "88990",
 "96090"
+]
+},
+"coh:03003569": {
+"company_name": "NLA MEDIA ACCESS LIMITED",
+"company_number": "03003569",
+"company_status": "active",
+"date_of_creation": "1994-12-20",
+"looked_up": "2026-11-30",
+"registered_office": {
+"address_line_1": "Mount Pleasant House",
+"address_line_2": "Lonsdale Gardens",
+"locality": "Tunbridge Wells",
+"postal_code": "TN1 1HJ",
+"region": "Kent"
+},
+"sic_codes": [
+"74909"
 ]
 },
 "coh:03003693": {
@@ -25778,6 +25812,23 @@
 },
 "sic_codes": [
 "86101"
+]
+},
+"coh:04335715": {
+"company_name": "HALO LEISURE SERVICES LIMITED",
+"company_number": "04335715",
+"company_status": "active",
+"date_of_creation": "2001-12-06",
+"looked_up": "2026-11-30",
+"registered_office": {
+"address_line_1": "Halo Support Centre",
+"address_line_2": "Lion Yard Broad Street",
+"locality": "Leominster",
+"postal_code": "HR6 8BT",
+"region": "Herefordshire"
+},
+"sic_codes": [
+"93110"
 ]
 },
 "coh:04337808": {
@@ -36658,6 +36709,23 @@
 "70229"
 ]
 },
+"coh:06600439": {
+"company_name": "BROCKSMOOR PROJECTS LIMITED",
+"company_number": "06600439",
+"company_status": "active",
+"date_of_creation": "2008-05-22",
+"looked_up": "2026-11-30",
+"registered_office": {
+"address_line_1": "Apollo House, Hallam Way",
+"address_line_2": "Whitehills Business Park",
+"country": "England",
+"locality": "Blackpool",
+"postal_code": "FY4 5FS"
+},
+"sic_codes": [
+"70229"
+]
+},
 "coh:06613946": {
 "company_name": "BLUE STAG STUDIO LIMITED",
 "company_number": "06613946",
@@ -39411,6 +39479,22 @@
 },
 "sic_codes": [
 "85320"
+]
+},
+"coh:07116176": {
+"company_name": "TETRATECH LIMITED",
+"company_number": "07116176",
+"company_status": "dissolved",
+"date_of_creation": "2010-01-05",
+"looked_up": "2026-11-30",
+"registered_office": {
+"address_line_1": "23 Borrowdale Road",
+"address_line_2": "Moreton",
+"locality": "Wirral",
+"postal_code": "CH46 0RE"
+},
+"sic_codes": [
+"62090"
 ]
 },
 "coh:07117314": {
@@ -44111,6 +44195,24 @@
 "82990"
 ]
 },
+"coh:08114323": {
+"company_name": "ETUDE CONSULTING LIMITED",
+"company_number": "08114323",
+"company_status": "active",
+"date_of_creation": "2012-06-21",
+"looked_up": "2026-11-30",
+"registered_office": {
+"address_line_1": "The Foundry",
+"address_line_2": "5 Baldwin Terrace",
+"country": "England",
+"locality": "London",
+"postal_code": "N1 7RU"
+},
+"sic_codes": [
+"71122",
+"74901"
+]
+},
 "coh:08115904": {
 "company_name": "SPILLCONSULT LTD",
 "company_number": "08115904",
@@ -46974,6 +47076,24 @@
 },
 "sic_codes": [
 "70229"
+]
+},
+"coh:08765695": {
+"company_name": "VENTRO LTD",
+"company_number": "08765695",
+"company_status": "active",
+"date_of_creation": "2013-11-07",
+"looked_up": "2026-11-30",
+"registered_office": {
+"address_line_1": "Aquilam House",
+"address_line_2": "7 Darklake View",
+"country": "United Kingdom",
+"locality": "Plymouth",
+"postal_code": "PL6 7TL",
+"region": "Devon"
+},
+"sic_codes": [
+"84250"
 ]
 },
 "coh:08766781": {
@@ -50944,6 +51064,22 @@
 },
 "sic_codes": [
 "62020"
+]
+},
+"coh:09877342": {
+"company_name": "FELGAINS LTD",
+"company_number": "09877342",
+"company_status": "active",
+"date_of_creation": "2015-11-18",
+"looked_up": "2026-11-30",
+"registered_office": {
+"address_line_1": "33 Knightsdale Road",
+"country": "United Kingdom",
+"locality": "Ipswich",
+"postal_code": "IP1 4JJ"
+},
+"sic_codes": [
+"47190"
 ]
 },
 "coh:09882713": {
@@ -59812,6 +59948,23 @@
 "88990"
 ]
 },
+"coh:12573371": {
+"company_name": "ADAMS PRECISION HYDRAULICS LIMITED",
+"company_number": "12573371",
+"company_status": "active",
+"date_of_creation": "2020-04-27",
+"looked_up": "2026-11-30",
+"registered_office": {
+"address_line_1": "Shangri La",
+"address_line_2": "Newtown Road",
+"country": "England",
+"locality": "Southampton",
+"postal_code": "SO19 9HQ"
+},
+"sic_codes": [
+"71129"
+]
+},
 "coh:12574064": {
 "company_name": "HOMEBOUND FAS LIMITED",
 "company_number": "12574064",
@@ -62241,6 +62394,23 @@
 "sic_codes": [
 "70229",
 "82990"
+]
+},
+"coh:13479406": {
+"company_name": "REBECCA COSGROVE LTD",
+"company_number": "13479406",
+"company_status": "active",
+"date_of_creation": "2021-06-28",
+"looked_up": "2026-11-30",
+"registered_office": {
+"address_line_1": "C/O Hynes Brothers Limited 1 Hough Cottage, Hough Lane",
+"address_line_2": "Comberbach",
+"country": "United Kingdom",
+"locality": "Northwich",
+"postal_code": "CW9 6AN"
+},
+"sic_codes": [
+"74909"
 ]
 },
 "coh:13485605": {
@@ -77985,6 +78155,23 @@
 },
 "sic_codes": [
 "01500"
+]
+},
+"coh:SC466788": {
+"company_name": "NEISH LIMITED",
+"company_number": "SC466788",
+"company_status": "active",
+"date_of_creation": "2014-01-07",
+"looked_up": "2026-11-30",
+"registered_office": {
+"address_line_1": "Highfield",
+"address_line_2": "Brae Street",
+"country": "Scotland",
+"locality": "Dunkeld",
+"postal_code": "PH8 0BA"
+},
+"sic_codes": [
+"70229"
 ]
 },
 "coh:SC467511": {
@@ -95392,6 +95579,23 @@
 "45320"
 ]
 },
+"name:halo leisure services": {
+"company_name": "HALO LEISURE SERVICES LIMITED",
+"company_number": "04335715",
+"company_status": "active",
+"date_of_creation": "2001-12-06",
+"looked_up": "2026-11-30",
+"registered_office": {
+"address_line_1": "Halo Support Centre",
+"address_line_2": "Lion Yard Broad Street",
+"locality": "Leominster",
+"postal_code": "HR6 8BT",
+"region": "Herefordshire"
+},
+"sic_codes": [
+"93110"
+]
+},
 "name:hamer carpets and flooring": {
 "looked_up": "2026-11-23",
 "not_found": true
@@ -95799,6 +96003,23 @@
 "46690",
 "71121",
 "71122"
+]
+},
+"name:hayman mechanical services": {
+"company_name": "HAYMAN MECHANICAL SERVICES LIMITED",
+"company_number": "02373353",
+"company_status": "active",
+"date_of_creation": "1989-04-18",
+"looked_up": "2026-11-30",
+"registered_office": {
+"address_line_1": "Richmond House",
+"address_line_2": "Short Street Pemberton",
+"locality": "Wigan",
+"postal_code": "WN5 8AW",
+"region": "Lancashire"
+},
+"sic_codes": [
+"43220"
 ]
 },
 "name:hays specialist recruitment": {
@@ -104156,6 +104377,23 @@
 "41100"
 ]
 },
+"name:neish": {
+"company_name": "NEISH LIMITED",
+"company_number": "SC466788",
+"company_status": "active",
+"date_of_creation": "2014-01-07",
+"looked_up": "2026-11-30",
+"registered_office": {
+"address_line_1": "Highfield",
+"address_line_2": "Brae Street",
+"country": "Scotland",
+"locality": "Dunkeld",
+"postal_code": "PH8 0BA"
+},
+"sic_codes": [
+"70229"
+]
+},
 "name:nel icb": {
 "looked_up": "2026-11-23",
 "not_found": true
@@ -104687,6 +104925,23 @@
 "name:njf shopfitting construction": {
 "looked_up": "2026-11-23",
 "not_found": true
+},
+"name:nla media access": {
+"company_name": "NLA MEDIA ACCESS LIMITED",
+"company_number": "03003569",
+"company_status": "active",
+"date_of_creation": "1994-12-20",
+"looked_up": "2026-11-30",
+"registered_office": {
+"address_line_1": "Mount Pleasant House",
+"address_line_2": "Lonsdale Gardens",
+"locality": "Tunbridge Wells",
+"postal_code": "TN1 1HJ",
+"region": "Kent"
+},
+"sic_codes": [
+"74909"
+]
 },
 "name:no isolation": {
 "company_name": "NO ISOLATION LIMITED",
@@ -114633,6 +114888,22 @@
 "71129"
 ]
 },
+"name:tetratech": {
+"company_name": "TETRATECH LIMITED",
+"company_number": "07116176",
+"company_status": "dissolved",
+"date_of_creation": "2010-01-05",
+"looked_up": "2026-11-30",
+"registered_office": {
+"address_line_1": "23 Borrowdale Road",
+"address_line_2": "Moreton",
+"locality": "Wirral",
+"postal_code": "CH46 0RE"
+},
+"sic_codes": [
+"62090"
+]
+},
 "name:teviot taxi": {
 "company_name": "TEVIOT TAXI LIMITED",
 "company_number": "SC812678",
@@ -116375,6 +116646,10 @@
 "looked_up": "2026-11-23",
 "not_found": true
 },
+"name:university hospitals birmingham nhs foundation trust": {
+"looked_up": "2026-11-30",
+"not_found": true
+},
 "name:university hospitals leicester nhs trust": {
 "looked_up": "2026-11-27",
 "not_found": true
@@ -116833,6 +117108,24 @@
 },
 "sic_codes": [
 "78200"
+]
+},
+"name:ventro": {
+"company_name": "VENTRO LTD",
+"company_number": "08765695",
+"company_status": "active",
+"date_of_creation": "2013-11-07",
+"looked_up": "2026-11-30",
+"registered_office": {
+"address_line_1": "Aquilam House",
+"address_line_2": "7 Darklake View",
+"country": "United Kingdom",
+"locality": "Plymouth",
+"postal_code": "PL6 7TL",
+"region": "Devon"
+},
+"sic_codes": [
+"84250"
 ]
 },
 "name:ventura system solutions": {
