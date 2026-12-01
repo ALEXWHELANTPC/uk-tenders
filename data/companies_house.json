@@ -12487,6 +12487,24 @@
 "46760"
 ]
 },
+"coh:02231841": {
+"company_name": "SARNER INTERNATIONAL LIMITED",
+"company_number": "02231841",
+"company_status": "active",
+"date_of_creation": "1988-03-17",
+"looked_up": "2026-12-01",
+"registered_office": {
+"address_line_1": "Unit 5 Princess Mews",
+"address_line_2": "Horace Road",
+"locality": "Kingston Upon Thames",
+"postal_code": "KT1 2SZ",
+"region": "Surrey"
+},
+"sic_codes": [
+"74100",
+"93290"
+]
+},
 "coh:02235994": {
 "company_name": "ALSTOM ENGINEERING AND SERVICES LIMITED",
 "company_number": "02235994",
@@ -41836,6 +41854,22 @@
 "sic_codes": [
 "87300"
 ]
+},
+"coh:06659132": {
+"company_name": "GENIUS WITHIN LIMITED",
+"company_number": "06659132",
+"company_status": "dissolved",
+"date_of_creation": "2008-07-29",
+"looked_up": "2026-12-01",
+"registered_office": {
+"address_line_1": "3 Scotland Farm Road",
+"address_line_2": "Ash Vale",
+"country": "United Kingdom",
+"locality": "Aldershot",
+"postal_code": "GU12 5JA",
+"region": "Hampshire"
+},
+"sic_codes": []
 },
 "coh:06662303": {
 "company_name": "IMC BUSINESS GROWTH LIMITED",
@@ -107306,6 +107340,22 @@
 "sic_codes": [
 "73120"
 ]
+},
+"name:genius within": {
+"company_name": "GENIUS WITHIN LIMITED",
+"company_number": "06659132",
+"company_status": "dissolved",
+"date_of_creation": "2008-07-29",
+"looked_up": "2026-12-01",
+"registered_office": {
+"address_line_1": "3 Scotland Farm Road",
+"address_line_2": "Ash Vale",
+"country": "United Kingdom",
+"locality": "Aldershot",
+"postal_code": "GU12 5JA",
+"region": "Hampshire"
+},
+"sic_codes": []
 },
 "name:geo rope": {
 "company_name": "GEO-ROPE LTD",
