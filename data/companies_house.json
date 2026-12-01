@@ -7215,6 +7215,22 @@
 "43290"
 ]
 },
+"coh:01404355": {
+"company_name": "CAMFIL LIMITED",
+"company_number": "01404355",
+"company_status": "active",
+"date_of_creation": "1978-12-08",
+"looked_up": "2026-12-01",
+"registered_office": {
+"address_line_1": "Knowsley Road",
+"address_line_2": "Haslingden",
+"locality": "Lancashire",
+"postal_code": "BB4 4EG"
+},
+"sic_codes": [
+"32990"
+]
+},
 "coh:01407228": {
 "company_name": "SCHNEIDER ELECTRIC LIMITED",
 "company_number": "01407228",
@@ -10903,6 +10919,24 @@
 },
 "sic_codes": [
 "41201"
+]
+},
+"coh:02044915": {
+"company_name": "HERMES MEDICAL SOLUTIONS LIMITED",
+"company_number": "02044915",
+"company_status": "active",
+"date_of_creation": "1986-08-08",
+"looked_up": "2026-12-01",
+"registered_office": {
+"address_line_1": "Third Floor Connexions Building",
+"address_line_2": "159 Princes Street",
+"country": "England",
+"locality": "Ipswich",
+"postal_code": "IP1 1QJ",
+"region": "Suffolk"
+},
+"sic_codes": [
+"47749"
 ]
 },
 "coh:02049511": {
@@ -17575,6 +17609,23 @@
 },
 "sic_codes": [
 "86900"
+]
+},
+"coh:02917405": {
+"company_name": "NORTHERN COMMUNITY CARE LINE LIMITED",
+"company_number": "02917405",
+"company_status": "active",
+"date_of_creation": "1994-04-11",
+"looked_up": "2026-12-01",
+"registered_office": {
+"address_line_1": "3 Kensington Close",
+"country": "United Kingdom",
+"locality": "Halifax",
+"postal_code": "HX3 0HX",
+"region": "West Yorkshire"
+},
+"sic_codes": [
+"87300"
 ]
 },
 "coh:02917818": {
@@ -24366,6 +24417,24 @@
 "29201"
 ]
 },
+"coh:03796191": {
+"company_name": "CHOICES HOMECARE (YORKSHIRE) LIMITED",
+"company_number": "03796191",
+"company_status": "active",
+"date_of_creation": "1999-06-25",
+"looked_up": "2026-12-01",
+"registered_office": {
+"address_line_1": "Maple House Maple Estate",
+"address_line_2": "Stocks Lane",
+"country": "England",
+"locality": "Barnsley",
+"postal_code": "S75 2BL"
+},
+"sic_codes": [
+"88100",
+"88990"
+]
+},
 "coh:03796870": {
 "company_name": "SWG EVENTS LIMITED",
 "company_number": "03796870",
@@ -27041,6 +27110,22 @@
 },
 "sic_codes": [
 "71121"
+]
+},
+"coh:04098461": {
+"company_name": "ASCOT UNDERWRITING LIMITED",
+"company_number": "04098461",
+"company_status": "active",
+"date_of_creation": "2000-10-30",
+"looked_up": "2026-12-01",
+"registered_office": {
+"address_line_1": "20 Fenchurch Street",
+"locality": "London",
+"postal_code": "EC3M 3BY"
+},
+"sic_codes": [
+"65120",
+"65202"
 ]
 },
 "coh:04104159": {
@@ -32031,6 +32116,24 @@
 "74909"
 ]
 },
+"coh:04790446": {
+"company_name": "P.F.L. ELECTRICAL LTD",
+"company_number": "04790446",
+"company_status": "active",
+"date_of_creation": "2003-06-06",
+"looked_up": "2026-12-01",
+"registered_office": {
+"address_line_1": "130 Shaftesbury Avenue",
+"address_line_2": "2nd Floor",
+"country": "United Kingdom",
+"locality": "London",
+"postal_code": "W1D 5EU"
+},
+"sic_codes": [
+"43210",
+"82990"
+]
+},
 "coh:04790989": {
 "company_name": "NORVIC HEALTHCARE (ANGLIA) LIMITED",
 "company_number": "04790989",
@@ -36406,6 +36509,22 @@
 "sic_codes": [
 "86900",
 "88100"
+]
+},
+"coh:05575454": {
+"company_name": "CARE COUNTS LIMITED",
+"company_number": "05575454",
+"company_status": "active",
+"date_of_creation": "2005-09-27",
+"looked_up": "2026-12-01",
+"registered_office": {
+"address_line_1": "2 Beaumont Street",
+"country": "England",
+"locality": "Huddersfield",
+"postal_code": "HD1 6BH"
+},
+"sic_codes": [
+"86900"
 ]
 },
 "coh:05576852": {
@@ -42517,6 +42636,23 @@
 "43999"
 ]
 },
+"coh:06810529": {
+"company_name": "ACTIVEPLAN CONSULTING LIMITED",
+"company_number": "06810529",
+"company_status": "active",
+"date_of_creation": "2009-02-05",
+"looked_up": "2026-12-01",
+"registered_office": {
+"address_line_1": "Northgate House North Gate",
+"address_line_2": "New Basford",
+"country": "England",
+"locality": "Nottingham",
+"postal_code": "NG7 7BQ"
+},
+"sic_codes": [
+"62020"
+]
+},
 "coh:06810891": {
 "company_name": "BEDFORDS SURVEYORS LIMITED",
 "company_number": "06810891",
@@ -42862,6 +42998,23 @@
 },
 "sic_codes": [
 "47730"
+]
+},
+"coh:06862372": {
+"company_name": "ROUTES HEALTHCARE (NORTH) LIMITED",
+"company_number": "06862372",
+"company_status": "active",
+"date_of_creation": "2009-03-28",
+"looked_up": "2026-12-01",
+"registered_office": {
+"address_line_1": "Cedar House Sandbrook Business Park",
+"address_line_2": "Sandbrook Way",
+"country": "England",
+"locality": "Rochdale",
+"postal_code": "OL11 1LQ"
+},
+"sic_codes": [
+"78109"
 ]
 },
 "coh:06862920": {
@@ -46275,6 +46428,24 @@
 },
 "sic_codes": [
 "33160"
+]
+},
+"coh:07432158": {
+"company_name": "BURGUNDY CARE SERVICES LTD",
+"company_number": "07432158",
+"company_status": "active",
+"date_of_creation": "2010-11-08",
+"looked_up": "2026-12-01",
+"registered_office": {
+"address_line_1": "Office 5 Block 2 Nortonthorpe Industrial Park",
+"address_line_2": "Scissett",
+"country": "England",
+"locality": "Huddersfield",
+"postal_code": "HD8 9LA",
+"region": "West Yorkshire"
+},
+"sic_codes": [
+"87100"
 ]
 },
 "coh:07434115": {
@@ -50282,6 +50453,24 @@
 "70229"
 ]
 },
+"coh:08220247": {
+"company_name": "CREATIVE IN EXCELLENCE LIMITED",
+"company_number": "08220247",
+"company_status": "active",
+"date_of_creation": "2012-09-19",
+"looked_up": "2026-12-01",
+"registered_office": {
+"address_line_1": "Irish Square",
+"address_line_2": "Upper Denbigh Road",
+"country": "United Kingdom",
+"locality": "St Asaph",
+"postal_code": "LL17 0RN",
+"region": "Denbighshire"
+},
+"sic_codes": [
+"85590"
+]
+},
 "coh:08223434": {
 "company_name": "EQUAL EDUCATION LIMITED",
 "company_number": "08223434",
@@ -50471,6 +50660,23 @@
 },
 "sic_codes": [
 "82990"
+]
+},
+"coh:08271515": {
+"company_name": "INSPIRING GENERATIONS LTD",
+"company_number": "08271515",
+"company_status": "active",
+"date_of_creation": "2012-10-29",
+"looked_up": "2026-12-01",
+"registered_office": {
+"address_line_1": "Unit 1b Brindley Way",
+"address_line_2": "Wakefield 41 Industrial Estate",
+"country": "England",
+"locality": "Wakefield",
+"postal_code": "WF2 0XQ"
+},
+"sic_codes": [
+"87300"
 ]
 },
 "coh:08273081": {
@@ -50896,6 +51102,24 @@
 },
 "sic_codes": [
 "71111"
+]
+},
+"coh:08359039": {
+"company_name": "TOGETHER IN CARE FORENSIC LIMITED",
+"company_number": "08359039",
+"company_status": "active",
+"date_of_creation": "2013-01-14",
+"looked_up": "2026-12-01",
+"registered_office": {
+"address_line_1": "C/O Abc Accounting Services 1 Willoughton Place",
+"address_line_2": "Wharton Close",
+"country": "England",
+"locality": "Gainsborough",
+"postal_code": "DN21 1EB",
+"region": "Lincs"
+},
+"sic_codes": [
+"86900"
 ]
 },
 "coh:08359807": {
@@ -52056,6 +52280,23 @@
 "62012"
 ]
 },
+"coh:08579561": {
+"company_name": "BESPOKE CARE & SUPPORT SERVICES LIMITED",
+"company_number": "08579561",
+"company_status": "active",
+"date_of_creation": "2013-06-21",
+"looked_up": "2026-12-01",
+"registered_office": {
+"address_line_1": "The Media Centre",
+"address_line_2": "7 Northumberland Street",
+"locality": "Huddersfield",
+"postal_code": "HD1 1RL",
+"region": "West Yorkshire"
+},
+"sic_codes": [
+"88100"
+]
+},
 "coh:08583068": {
 "company_name": "KADEL CONSULTING LIMITED",
 "company_number": "08583068",
@@ -53058,6 +53299,23 @@
 },
 "sic_codes": [
 "62012"
+]
+},
+"coh:08762603": {
+"company_name": "KALCREST CARE (NORTHERN) LIMITED",
+"company_number": "08762603",
+"company_status": "active",
+"date_of_creation": "2013-11-05",
+"looked_up": "2026-12-01",
+"registered_office": {
+"address_line_1": "Concept House",
+"address_line_2": "Blanche Street",
+"country": "England",
+"locality": "Bradford",
+"postal_code": "BD4 8DA"
+},
+"sic_codes": [
+"86900"
 ]
 },
 "coh:08764651": {
@@ -55535,6 +55793,23 @@
 "96090"
 ]
 },
+"coh:09356873": {
+"company_name": "AFFLECK CARE LIMITED",
+"company_number": "09356873",
+"company_status": "active",
+"date_of_creation": "2014-12-16",
+"looked_up": "2026-12-01",
+"registered_office": {
+"address_line_1": "A1 Brookes Mill",
+"address_line_2": "Armitage Bridge",
+"country": "England",
+"locality": "Huddersfield",
+"postal_code": "HD4 7NR"
+},
+"sic_codes": [
+"88100"
+]
+},
 "coh:09359060": {
 "company_name": "NXG ENTERPRISES LIMITED",
 "company_number": "09359060",
@@ -57014,6 +57289,23 @@
 "49390"
 ]
 },
+"coh:09727094": {
+"company_name": "ABHI ROSE LTD",
+"company_number": "09727094",
+"company_status": "active",
+"date_of_creation": "2015-08-11",
+"looked_up": "2026-12-01",
+"registered_office": {
+"address_line_1": "478 Huddersfield Road",
+"country": "United Kingdom",
+"locality": "Dewsbury",
+"postal_code": "WF13 3EP",
+"region": "West Yorkshire"
+},
+"sic_codes": [
+"96090"
+]
+},
 "coh:09733378": {
 "company_name": "BEAVER BRIDGES LIMITED",
 "company_number": "09733378",
@@ -57065,6 +57357,23 @@
 },
 "sic_codes": [
 "70229"
+]
+},
+"coh:09737154": {
+"company_name": "CARE ANGELS (BATLEY) LTD",
+"company_number": "09737154",
+"company_status": "active",
+"date_of_creation": "2015-08-18",
+"looked_up": "2026-12-01",
+"registered_office": {
+"address_line_1": "Barfield House",
+"address_line_2": "12 Cross Bank Road",
+"country": "England",
+"locality": "Batley",
+"postal_code": "WF17 8PJ"
+},
+"sic_codes": [
+"88990"
 ]
 },
 "coh:09740322": {
@@ -58106,6 +58415,23 @@
 "88100"
 ]
 },
+"coh:10005483": {
+"company_name": "CONSTANT HEALTHCARE LTD",
+"company_number": "10005483",
+"company_status": "active",
+"date_of_creation": "2016-02-15",
+"looked_up": "2026-12-01",
+"registered_office": {
+"address_line_1": "First Floor, 407 New Hey Road New Hey Road",
+"address_line_2": "Salendine Nook",
+"country": "England",
+"locality": "Huddersfield",
+"postal_code": "HD3 3XE"
+},
+"sic_codes": [
+"86900"
+]
+},
 "coh:10012478": {
 "company_name": "PLEXAL (CITY) LIMITED",
 "company_number": "10012478",
@@ -58731,6 +59057,23 @@
 "70229"
 ]
 },
+"coh:10154238": {
+"company_name": "COMFORT HOME CARE LTD",
+"company_number": "10154238",
+"company_status": "active",
+"date_of_creation": "2016-04-28",
+"looked_up": "2026-12-01",
+"registered_office": {
+"address_line_1": "Heritage Exchange",
+"address_line_2": "70 Plover Road",
+"country": "England",
+"locality": "Huddersfield",
+"postal_code": "HD3 3HR"
+},
+"sic_codes": [
+"88100"
+]
+},
 "coh:10167351": {
 "company_name": "BRYT ENERGY LIMITED",
 "company_number": "10167351",
@@ -59134,6 +59477,23 @@
 "sic_codes": [
 "74902",
 "74909"
+]
+},
+"coh:10240412": {
+"company_name": "PASSION HOME CARE LTD",
+"company_number": "10240412",
+"company_status": "active",
+"date_of_creation": "2016-06-20",
+"looked_up": "2026-12-01",
+"registered_office": {
+"address_line_1": "Suite 4, Office 1 &2 Gibfield Centre Gibfield Park Avenue",
+"address_line_2": "Atherton",
+"country": "England",
+"locality": "Manchester",
+"postal_code": "M46 0SU"
+},
+"sic_codes": [
+"82990"
 ]
 },
 "coh:10247841": {
@@ -60260,6 +60620,23 @@
 },
 "sic_codes": [
 "82990"
+]
+},
+"coh:10547819": {
+"company_name": "BJB CARE SERVICES LTD",
+"company_number": "10547819",
+"company_status": "active",
+"date_of_creation": "2017-01-05",
+"looked_up": "2026-12-01",
+"registered_office": {
+"address_line_1": "Barnsley Business Centre Building 1, Unit 33/34",
+"address_line_2": "Innovation Way",
+"country": "England",
+"locality": "Barnsley",
+"postal_code": "S75 1JL"
+},
+"sic_codes": [
+"88100"
 ]
 },
 "coh:10552310": {
@@ -61974,6 +62351,23 @@
 "71200"
 ]
 },
+"coh:11042553": {
+"company_name": "AWARE CARE LIMITED",
+"company_number": "11042553",
+"company_status": "active",
+"date_of_creation": "2017-11-01",
+"looked_up": "2026-12-01",
+"registered_office": {
+"address_line_1": "10b Commercial Road",
+"address_line_2": "Skelmanthorpe",
+"country": "England",
+"locality": "Huddersfield",
+"postal_code": "HD8 9DA"
+},
+"sic_codes": [
+"96040"
+]
+},
 "coh:11046462": {
 "company_name": "AXIOM EVENTS LIMITED",
 "company_number": "11046462",
@@ -62448,6 +62842,24 @@
 "85200",
 "85310",
 "85600"
+]
+},
+"coh:11131257": {
+"company_name": "SLV BRICKWORK LTD",
+"company_number": "11131257",
+"company_status": "active",
+"date_of_creation": "2018-01-03",
+"looked_up": "2026-12-01",
+"registered_office": {
+"address_line_1": "70-72 Kirkgate Silsden",
+"country": "England",
+"locality": "Keighley",
+"postal_code": "BD20 0PA",
+"region": "West Yorkshire"
+},
+"sic_codes": [
+"41201",
+"41202"
 ]
 },
 "coh:11131788": {
@@ -63322,6 +63734,23 @@
 "87200",
 "88910",
 "93199"
+]
+},
+"coh:11333358": {
+"company_name": "ABLE CARE HUDDERSFIELD LTD",
+"company_number": "11333358",
+"company_status": "active",
+"date_of_creation": "2018-04-27",
+"looked_up": "2026-12-01",
+"registered_office": {
+"address_line_1": "9a St. Helens Gate",
+"country": "England",
+"locality": "Huddersfield",
+"postal_code": "HD4 6SD",
+"region": "West Yorkshire"
+},
+"sic_codes": [
+"88990"
 ]
 },
 "coh:11346552": {
@@ -64647,6 +65076,24 @@
 },
 "sic_codes": [
 "82990"
+]
+},
+"coh:11715454": {
+"company_name": "CARE WITHIN LTD",
+"company_number": "11715454",
+"company_status": "active",
+"date_of_creation": "2018-12-06",
+"looked_up": "2026-12-01",
+"registered_office": {
+"address_line_1": "Soul House",
+"address_line_2": "36 Gibbet Street",
+"country": "England",
+"locality": "Halifax",
+"postal_code": "HX1 5BA",
+"region": "West Yorkshire"
+},
+"sic_codes": [
+"88100"
 ]
 },
 "coh:11721414": {
@@ -66840,6 +67287,25 @@
 "sic_codes": [
 "55900",
 "96090"
+]
+},
+"coh:12328557": {
+"company_name": "YORKSHIRE CARE SERVICES LTD",
+"company_number": "12328557",
+"company_status": "active",
+"date_of_creation": "2019-11-22",
+"looked_up": "2026-12-01",
+"registered_office": {
+"address_line_1": "Admiral House",
+"address_line_2": "Blakeridge Lane",
+"country": "England",
+"locality": "Batley",
+"postal_code": "WF17 8PD"
+},
+"sic_codes": [
+"87300",
+"87900",
+"88910"
 ]
 },
 "coh:123456789": {
@@ -69945,6 +70411,24 @@
 "43290"
 ]
 },
+"coh:13256386": {
+"company_name": "WILLOW WOOD CARE LTD",
+"company_number": "13256386",
+"company_status": "active",
+"date_of_creation": "2021-03-10",
+"looked_up": "2026-12-01",
+"registered_office": {
+"address_line_1": "Yorkshire Children's Centre",
+"address_line_2": "New North Parade",
+"country": "England",
+"locality": "Huddersfield",
+"po_box": "OFFICE G1",
+"postal_code": "HD1 5JP"
+},
+"sic_codes": [
+"87900"
+]
+},
 "coh:13259272": {
 "company_name": "MIND BODY GOALS LTD",
 "company_number": "13259272",
@@ -70418,6 +70902,23 @@
 "sic_codes": [
 "70229",
 "78300"
+]
+},
+"coh:13408191": {
+"company_name": "ALLIANCE COMMUNITY HOME CARE LTD",
+"company_number": "13408191",
+"company_status": "active",
+"date_of_creation": "2021-05-19",
+"looked_up": "2026-12-01",
+"registered_office": {
+"address_line_1": "First Floor, Millfield House Huddersfield Road",
+"address_line_2": "Thongsbridge",
+"country": "England",
+"locality": "Holmfirth",
+"postal_code": "HD9 3JL"
+},
+"sic_codes": [
+"86900"
 ]
 },
 "coh:13408908": {
@@ -75038,6 +75539,24 @@
 "87200",
 "87300",
 "87900"
+]
+},
+"coh:15104188": {
+"company_name": "CYBERNEST LABS LIMITED",
+"company_number": "15104188",
+"company_status": "active",
+"date_of_creation": "2023-08-30",
+"looked_up": "2026-12-01",
+"registered_office": {
+"address_line_1": "Churchfield House",
+"address_line_2": "36 Vicar Street",
+"country": "United Kingdom",
+"locality": "Dudley",
+"postal_code": "DY2 8RG",
+"region": "West Midlands"
+},
+"sic_codes": [
+"62030"
 ]
 },
 "coh:15104268": {
@@ -84464,6 +84983,24 @@
 "41201"
 ]
 },
+"coh:SC031286": {
+"company_name": "SPRINGFIELD PROPERTIES PLC",
+"company_number": "SC031286",
+"company_status": "active",
+"date_of_creation": "1956-01-28",
+"looked_up": "2026-12-01",
+"registered_office": {
+"address_line_1": "Alexander Fleming House",
+"address_line_2": "8 Southfield Drive",
+"locality": "Elgin",
+"postal_code": "IV30 6GR",
+"region": "Morayshire"
+},
+"sic_codes": [
+"41201",
+"41202"
+]
+},
 "coh:SC033590": {
 "company_name": "TELE TAXIS (DUNDEE) LIMITED",
 "company_number": "SC033590",
@@ -87661,6 +88198,21 @@
 "74909"
 ]
 },
+"coh:SC361107": {
+"company_name": "FLOURISH MARKETING LTD",
+"company_number": "SC361107",
+"company_status": "active",
+"date_of_creation": "2009-06-11",
+"looked_up": "2026-12-01",
+"registered_office": {
+"address_line_1": "31 Stamperland Crescent",
+"locality": "Glasgow",
+"postal_code": "G76 8LH"
+},
+"sic_codes": [
+"70229"
+]
+},
 "coh:SC367855": {
 "company_name": "AQUARIUS CONTACT CENTRES LIMITED",
 "company_number": "SC367855",
@@ -89555,6 +90107,20 @@
 "address_line_2": "20 Greenmarket",
 "locality": "Dundee",
 "postal_code": "DD1 4QB"
+},
+"sic_codes": []
+},
+"coh:SO305639": {
+"company_name": "MCCUE & PORTER LLP",
+"company_number": "SO305639",
+"company_status": "active",
+"date_of_creation": "2016-03-15",
+"looked_up": "2026-12-01",
+"registered_office": {
+"address_line_1": "41 Queens Road",
+"locality": "Aberdeen",
+"postal_code": "AB15 4ZN",
+"region": "Grampian"
 },
 "sic_codes": []
 },
@@ -93053,6 +93619,22 @@
 },
 "sic_codes": [
 "82990"
+]
+},
+"name:ascot underwriting": {
+"company_name": "ASCOT UNDERWRITING LIMITED",
+"company_number": "04098461",
+"company_status": "active",
+"date_of_creation": "2000-10-30",
+"looked_up": "2026-12-01",
+"registered_office": {
+"address_line_1": "20 Fenchurch Street",
+"locality": "London",
+"postal_code": "EC3M 3BY"
+},
+"sic_codes": [
+"65120",
+"65202"
 ]
 },
 "name:asd family help": {
@@ -99952,6 +100534,24 @@
 "62020"
 ]
 },
+"name:creative in excellence": {
+"company_name": "CREATIVE IN EXCELLENCE LIMITED",
+"company_number": "08220247",
+"company_status": "active",
+"date_of_creation": "2012-09-19",
+"looked_up": "2026-12-01",
+"registered_office": {
+"address_line_1": "Irish Square",
+"address_line_2": "Upper Denbigh Road",
+"country": "United Kingdom",
+"locality": "St Asaph",
+"postal_code": "LL17 0RN",
+"region": "Denbighshire"
+},
+"sic_codes": [
+"85590"
+]
+},
 "name:credit card systems ireland": {
 "looked_up": "2026-11-23",
 "not_found": true
@@ -104859,6 +105459,21 @@
 "49320"
 ]
 },
+"name:flourish marketing": {
+"company_name": "FLOURISH MARKETING LTD",
+"company_number": "SC361107",
+"company_status": "active",
+"date_of_creation": "2009-06-11",
+"looked_up": "2026-12-01",
+"registered_office": {
+"address_line_1": "31 Stamperland Crescent",
+"locality": "Glasgow",
+"postal_code": "G76 8LH"
+},
+"sic_codes": [
+"70229"
+]
+},
 "name:flourishgate care services": {
 "company_name": "FLOURISHGATE CARE SERVICES LTD",
 "company_number": "11459351",
@@ -108609,6 +109224,24 @@
 "looked_up": "2026-11-23",
 "not_found": true
 },
+"name:hermes medical solutions": {
+"company_name": "HERMES MEDICAL SOLUTIONS LIMITED",
+"company_number": "02044915",
+"company_status": "active",
+"date_of_creation": "1986-08-08",
+"looked_up": "2026-12-01",
+"registered_office": {
+"address_line_1": "Third Floor Connexions Building",
+"address_line_2": "159 Princes Street",
+"country": "England",
+"locality": "Ipswich",
+"postal_code": "IP1 1QJ",
+"region": "Suffolk"
+},
+"sic_codes": [
+"47749"
+]
+},
 "name:herts and essex fertility centre": {
 "looked_up": "2026-11-23",
 "not_found": true
@@ -109089,6 +109722,10 @@
 "86900",
 "88100"
 ]
+},
+"name:home school tutoring chester wrexham and merseyside": {
+"looked_up": "2026-12-01",
+"not_found": true
 },
 "name:home start nottingham": {
 "company_name": "HOME-START NOTTINGHAM",
@@ -109652,6 +110289,10 @@
 "sic_codes": [
 "26200"
 ]
+},
+"name:ibs precision engineering bv": {
+"looked_up": "2026-12-01",
+"not_found": true
 },
 "name:ice watch": {
 "company_name": "ICE WATCH LTD",
@@ -112018,6 +112659,23 @@
 "96090"
 ]
 },
+"name:kalcrest care northern": {
+"company_name": "KALCREST CARE (NORTHERN) LIMITED",
+"company_number": "08762603",
+"company_status": "active",
+"date_of_creation": "2013-11-05",
+"looked_up": "2026-12-01",
+"registered_office": {
+"address_line_1": "Concept House",
+"address_line_2": "Blanche Street",
+"country": "England",
+"locality": "Bradford",
+"postal_code": "BD4 8DA"
+},
+"sic_codes": [
+"86900"
+]
+},
 "name:kampakis and trading as tesseract academy": {
 "looked_up": "2026-11-25",
 "not_found": true
@@ -114087,6 +114745,10 @@
 "looked_up": "2026-11-23",
 "not_found": true
 },
+"name:lothian vehicle body builders": {
+"looked_up": "2026-12-01",
+"not_found": true
+},
 "name:lothian vehicle bodybuilders": {
 "company_name": "LOTHIAN VEHICLE BODYBUILDERS LIMITED",
 "company_number": "SC144229",
@@ -115100,6 +115762,20 @@
 "sic_codes": [
 "43290"
 ]
+},
+"name:mccue porter": {
+"company_name": "MCCUE & PORTER LLP",
+"company_number": "SO305639",
+"company_status": "active",
+"date_of_creation": "2016-03-15",
+"looked_up": "2026-12-01",
+"registered_office": {
+"address_line_1": "41 Queens Road",
+"locality": "Aberdeen",
+"postal_code": "AB15 4ZN",
+"region": "Grampian"
+},
+"sic_codes": []
 },
 "name:mce scotland": {
 "company_name": "MCE (SCOTLAND) LTD.",
@@ -117924,6 +118600,10 @@
 "sic_codes": [
 "70229"
 ]
+},
+"name:nicole white murals": {
+"looked_up": "2026-12-01",
+"not_found": true
 },
 "name:nicor construction": {
 "company_name": "NICOR CONSTRUCTION LIMITED",
@@ -123205,6 +123885,10 @@
 "88990"
 ]
 },
+"name:respicare": {
+"looked_up": "2026-12-01",
+"not_found": true
+},
 "name:restorative solutions community interest": {
 "company_name": "RESTORATIVE SOLUTIONS COMMUNITY INTEREST COMPANY",
 "company_number": "06110507",
@@ -124297,6 +124981,10 @@
 "sic_codes": [
 "96090"
 ]
+},
+"name:sable systems europe gmbh": {
+"looked_up": "2026-12-01",
+"not_found": true
 },
 "name:sabre services": {
 "company_name": "SABRE SERVICES LTD",
@@ -126884,6 +127572,24 @@
 "looked_up": "2026-11-23",
 "not_found": true
 },
+"name:springfield properties": {
+"company_name": "SPRINGFIELD PROPERTIES PLC",
+"company_number": "SC031286",
+"company_status": "active",
+"date_of_creation": "1956-01-28",
+"looked_up": "2026-12-01",
+"registered_office": {
+"address_line_1": "Alexander Fleming House",
+"address_line_2": "8 Southfield Drive",
+"locality": "Elgin",
+"postal_code": "IV30 6GR",
+"region": "Morayshire"
+},
+"sic_codes": [
+"41201",
+"41202"
+]
+},
 "name:springfield steel buildings": {
 "company_name": "SPRINGFIELD STEEL BUILDINGS LTD",
 "company_number": "05553608",
@@ -128284,6 +128990,10 @@
 "sic_codes": [
 "63990"
 ]
+},
+"name:sysco gb t a brakes": {
+"looked_up": "2026-12-01",
+"not_found": true
 },
 "name:system c healthcare": {
 "company_name": "SYSTEM C HEALTHCARE LIMITED",
