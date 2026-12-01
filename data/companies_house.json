@@ -29944,6 +29944,23 @@
 "81100"
 ]
 },
+"coh:04789469": {
+"company_name": "BLUESKY INTERNATIONAL LIMITED",
+"company_number": "04789469",
+"company_status": "active",
+"date_of_creation": "2003-06-05",
+"looked_up": "2026-12-01",
+"registered_office": {
+"address_line_1": "The Station",
+"address_line_2": "Station Road",
+"country": "England",
+"locality": "Ashby-De-La-Zouch",
+"postal_code": "LE65 2AS"
+},
+"sic_codes": [
+"74909"
+]
+},
 "coh:04792208": {
 "company_name": "S MACDONALD COMMERCIAL SERVICES LIMITED",
 "company_number": "04792208",
@@ -53101,6 +53118,24 @@
 "86102"
 ]
 },
+"coh:09704443": {
+"company_name": "OPEN COSMOS LTD.",
+"company_number": "09704443",
+"company_status": "active",
+"date_of_creation": "2015-07-27",
+"looked_up": "2026-12-01",
+"registered_office": {
+"address_line_1": "Unit 8, The Bep0 Building",
+"address_line_2": "Thomson Ave",
+"country": "United Kingdom",
+"locality": "Didcot",
+"postal_code": "OX11 0GD"
+},
+"sic_codes": [
+"30300",
+"71122"
+]
+},
 "coh:09712090": {
 "company_name": "K.A.T. TRANSPORT LTD",
 "company_number": "09712090",
@@ -54132,6 +54167,23 @@
 "locality": "Doncaster",
 "postal_code": "DN4 5FB",
 "region": "South Yorkshire"
+},
+"sic_codes": [
+"71129"
+]
+},
+"coh:09973710": {
+"company_name": "ARCHANGEL AUTONOMY LTD",
+"company_number": "09973710",
+"company_status": "active",
+"date_of_creation": "2016-01-27",
+"looked_up": "2026-12-01",
+"registered_office": {
+"address_line_1": "1 Oxbridge Court",
+"address_line_2": "Osney Mead",
+"country": "England",
+"locality": "Oxford",
+"postal_code": "OX2 0ES"
 },
 "sic_codes": [
 "71129"
@@ -86427,6 +86479,23 @@
 "looked_up": "2026-11-23",
 "not_found": true
 },
+"name:archangel autonomy": {
+"company_name": "ARCHANGEL AUTONOMY LTD",
+"company_number": "09973710",
+"company_status": "active",
+"date_of_creation": "2016-01-27",
+"looked_up": "2026-12-01",
+"registered_office": {
+"address_line_1": "1 Oxbridge Court",
+"address_line_2": "Osney Mead",
+"country": "England",
+"locality": "Oxford",
+"postal_code": "OX2 0ES"
+},
+"sic_codes": [
+"71129"
+]
+},
 "name:arco": {
 "company_name": "ARCO LIMITED",
 "company_number": "00133804",
@@ -88690,6 +88759,23 @@
 "sic_codes": [
 "71111",
 "71129"
+]
+},
+"name:bluesky international": {
+"company_name": "BLUESKY INTERNATIONAL LIMITED",
+"company_number": "04789469",
+"company_status": "active",
+"date_of_creation": "2003-06-05",
+"looked_up": "2026-12-01",
+"registered_office": {
+"address_line_1": "The Station",
+"address_line_2": "Station Road",
+"country": "England",
+"locality": "Ashby-De-La-Zouch",
+"postal_code": "LE65 2AS"
+},
+"sic_codes": [
+"74909"
 ]
 },
 "name:bluetack peratie u a": {
@@ -111075,6 +111161,24 @@
 },
 "sic_codes": [
 "88100"
+]
+},
+"name:open cosmos": {
+"company_name": "OPEN COSMOS LTD.",
+"company_number": "09704443",
+"company_status": "active",
+"date_of_creation": "2015-07-27",
+"looked_up": "2026-12-01",
+"registered_office": {
+"address_line_1": "Unit 8, The Bep0 Building",
+"address_line_2": "Thomson Ave",
+"country": "United Kingdom",
+"locality": "Didcot",
+"postal_code": "OX11 0GD"
+},
+"sic_codes": [
+"30300",
+"71122"
 ]
 },
 "name:open exhibitions": {
