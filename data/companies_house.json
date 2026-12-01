@@ -71545,6 +71545,22 @@
 "43330"
 ]
 },
+"coh:15936216": {
+"company_name": "O,S,I RIGGING & ACCESS LTD",
+"company_number": "15936216",
+"company_status": "active",
+"date_of_creation": "2024-09-04",
+"looked_up": "2026-12-01",
+"registered_office": {
+"address_line_1": "66 Woodham Drive",
+"country": "England",
+"locality": "Sunderland",
+"postal_code": "SR2 0FB"
+},
+"sic_codes": [
+"43999"
+]
+},
 "coh:15952129": {
 "company_name": "AKA INDUSTRIES LTD",
 "company_number": "15952129",
@@ -87475,6 +87491,10 @@
 },
 "name:awair gb": {
 "looked_up": "2026-11-25",
+"not_found": true
+},
+"name:aww": {
+"looked_up": "2026-12-01",
 "not_found": true
 },
 "name:axa health services": {
