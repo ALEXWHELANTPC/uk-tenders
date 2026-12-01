@@ -3249,6 +3249,22 @@
 "74909"
 ]
 },
+"coh:00781808": {
+"company_name": "HOBEN INTERNATIONAL LIMITED",
+"company_number": "00781808",
+"company_status": "active",
+"date_of_creation": "1963-11-21",
+"looked_up": "2026-12-01",
+"registered_office": {
+"address_line_1": "Brassington Works",
+"address_line_2": "Brassington",
+"locality": "Derbyshire",
+"postal_code": "DE4 4HF"
+},
+"sic_codes": [
+"23990"
+]
+},
 "coh:00786404": {
 "company_name": "LLOYD LIMITED",
 "company_number": "00786404",
@@ -7963,6 +7979,25 @@
 "46730"
 ]
 },
+"coh:01649776": {
+"company_name": "CACI LIMITED",
+"company_number": "01649776",
+"company_status": "active",
+"date_of_creation": "1982-07-09",
+"looked_up": "2026-12-01",
+"registered_office": {
+"address_line_1": "Caci House Kensington Village",
+"address_line_2": "Avonmore Road",
+"locality": "London",
+"postal_code": "W14 8TS"
+},
+"sic_codes": [
+"58290",
+"62020",
+"63110",
+"73200"
+]
+},
 "coh:01650169": {
 "company_name": "ECORYS UK LIMITED",
 "company_number": "01650169",
@@ -9803,6 +9838,23 @@
 "sic_codes": [
 "28990",
 "71129"
+]
+},
+"coh:01963431": {
+"company_name": "AUTOMATIC ALARMS LIMITED",
+"company_number": "01963431",
+"company_status": "active",
+"date_of_creation": "1985-11-22",
+"looked_up": "2026-12-01",
+"registered_office": {
+"address_line_1": "Unit 9 Kenyon Business Park",
+"address_line_2": "Pilkington Street",
+"locality": "Bolton",
+"postal_code": "BL3 6HL",
+"region": "Lancashire"
+},
+"sic_codes": [
+"32990"
 ]
 },
 "coh:01966449": {
@@ -11965,6 +12017,23 @@
 },
 "sic_codes": [
 "63110"
+]
+},
+"coh:02266573": {
+"company_name": "PBS CONSTRUCTION (NORTH EAST) LIMITED",
+"company_number": "02266573",
+"company_status": "active",
+"date_of_creation": "1988-06-10",
+"looked_up": "2026-12-01",
+"registered_office": {
+"address_line_1": "1 Trinity Street",
+"country": "United Kingdom",
+"locality": "Hull",
+"postal_code": "HU3 1JR"
+},
+"sic_codes": [
+"41201",
+"42990"
 ]
 },
 "coh:02267701": {
@@ -35653,6 +35722,23 @@
 "86900"
 ]
 },
+"coh:05928200": {
+"company_name": "SAYES SERVICE LIMITED",
+"company_number": "05928200",
+"company_status": "active",
+"date_of_creation": "2006-09-07",
+"looked_up": "2026-12-01",
+"registered_office": {
+"address_line_1": "St Pauls Works",
+"address_line_2": "Richardshaw Lane",
+"locality": "Stanningley Pudsey",
+"postal_code": "LS28 6BR",
+"region": "West Yorkshire"
+},
+"sic_codes": [
+"43220"
+]
+},
 "coh:05933725": {
 "company_name": "CITIZENS ADVICE NORTH EAST DERBYSHIRE",
 "company_number": "05933725",
@@ -45710,6 +45796,23 @@
 "sic_codes": [
 "61100",
 "61200"
+]
+},
+"coh:07958927": {
+"company_name": "BIG BLUE DOOR LIMITED",
+"company_number": "07958927",
+"company_status": "active",
+"date_of_creation": "2012-02-21",
+"looked_up": "2026-12-01",
+"registered_office": {
+"address_line_1": "5 Beech Court",
+"address_line_2": "Hurst",
+"country": "England",
+"locality": "Reading",
+"postal_code": "RG10 0RQ"
+},
+"sic_codes": [
+"62012"
 ]
 },
 "coh:07959430": {
@@ -56836,6 +56939,24 @@
 "71112"
 ]
 },
+"coh:10714236": {
+"company_name": "CRIZAC LTD",
+"company_number": "10714236",
+"company_status": "active",
+"date_of_creation": "2017-04-07",
+"looked_up": "2026-12-01",
+"registered_office": {
+"address_line_1": "24 Great Chapel Street",
+"address_line_2": "Soho",
+"country": "England",
+"locality": "London",
+"postal_code": "W1F 8FS"
+},
+"sic_codes": [
+"62020",
+"85600"
+]
+},
 "coh:10714447": {
 "company_name": "NORFOLK PRIMARY CARE C.I.C.",
 "company_number": "10714447",
@@ -58868,6 +58989,22 @@
 "70229"
 ]
 },
+"coh:11274620": {
+"company_name": "HOWFAR INNOVATION LTD",
+"company_number": "11274620",
+"company_status": "active",
+"date_of_creation": "2018-03-26",
+"looked_up": "2026-12-01",
+"registered_office": {
+"address_line_1": "10 Westfield Road",
+"country": "England",
+"locality": "Lymington",
+"postal_code": "SO41 3PY"
+},
+"sic_codes": [
+"70229"
+]
+},
 "coh:11281996": {
 "company_name": "MEDIA CONTENT INVESTORS LTD",
 "company_number": "11281996",
@@ -60406,6 +60543,24 @@
 "74902"
 ]
 },
+"coh:11734212": {
+"company_name": "COLLEGE OF LEGAL PRACTICE LIMITED",
+"company_number": "11734212",
+"company_status": "active",
+"date_of_creation": "2018-12-19",
+"looked_up": "2026-12-01",
+"registered_office": {
+"address_line_1": "C/O Pinsent Mason Secretarial Limited",
+"address_line_2": "1 Park Row",
+"country": "United Kingdom",
+"locality": "Leeds",
+"postal_code": "LS1 5AB",
+"region": "Yorkshire"
+},
+"sic_codes": [
+"85422"
+]
+},
 "coh:11737199": {
 "company_name": "ST ACCESS LTD",
 "company_number": "11737199",
@@ -60904,6 +61059,24 @@
 "16230",
 "41202",
 "43390"
+]
+},
+"coh:11859968": {
+"company_name": "BEDROQ LIMITED",
+"company_number": "11859968",
+"company_status": "active",
+"date_of_creation": "2019-03-04",
+"looked_up": "2026-12-01",
+"registered_office": {
+"address_line_1": "The Incuhive Space",
+"address_line_2": "Grigg Lane",
+"country": "England",
+"locality": "Brockenhurst",
+"postal_code": "SO42 7RE",
+"region": "Hampshire"
+},
+"sic_codes": [
+"62090"
 ]
 },
 "coh:11864190": {
@@ -64248,6 +64421,24 @@
 },
 "sic_codes": [
 "70229"
+]
+},
+"coh:13013492": {
+"company_name": "19 CONSULT LIMITED",
+"company_number": "13013492",
+"company_status": "active",
+"date_of_creation": "2020-11-12",
+"looked_up": "2026-12-01",
+"registered_office": {
+"address_line_1": "134a Tilt Road",
+"country": "England",
+"locality": "Cobham",
+"postal_code": "KT11 3HQ"
+},
+"sic_codes": [
+"62090",
+"63120",
+"63990"
 ]
 },
 "coh:13016125": {
@@ -83610,6 +83801,20 @@
 "registered_office": {},
 "sic_codes": []
 },
+"coh:SP2450RS": {
+"company_name": "THE RICHMOND FELLOWSHIP SCOTLAND LIMITED",
+"company_number": "SP2450RS",
+"company_status": "active",
+"date_of_creation": null,
+"looked_up": "2026-12-01",
+"registered_office": {
+"address_line_1": "",
+"address_line_2": "",
+"locality": "",
+"postal_code": ""
+},
+"sic_codes": []
+},
 "coh:ZC000202": {
 "company_name": "THE BRITISH STANDARDS INSTITUTION",
 "company_number": "ZC000202",
@@ -101677,6 +101882,22 @@
 "82990"
 ]
 },
+"name:hoben international": {
+"company_name": "HOBEN INTERNATIONAL LIMITED",
+"company_number": "00781808",
+"company_status": "active",
+"date_of_creation": "1963-11-21",
+"looked_up": "2026-12-01",
+"registered_office": {
+"address_line_1": "Brassington Works",
+"address_line_2": "Brassington",
+"locality": "Derbyshire",
+"postal_code": "DE4 4HF"
+},
+"sic_codes": [
+"23990"
+]
+},
 "name:hogan lovells cadwalader international": {
 "company_name": "HOGAN LOVELLS CADWALADER INTERNATIONAL LLP",
 "company_number": "OC323639",
@@ -102269,6 +102490,10 @@
 "sic_codes": [
 "46900"
 ]
+},
+"name:ibm": {
+"looked_up": "2026-12-01",
+"not_found": true
 },
 "name:ibm united kingdom": {
 "company_name": "IBM UNITED KINGDOM LIMITED",
@@ -102884,6 +103109,10 @@
 "sic_codes": [
 "29100"
 ]
+},
+"name:infinite group education services private": {
+"looked_up": "2026-12-01",
+"not_found": true
 },
 "name:infinity cabs transport services": {
 "company_name": "INFINITY CABS TRANSPORT SERVICES LTD",
@@ -112109,6 +112338,23 @@
 "82990"
 ]
 },
+"name:pbs construction north east": {
+"company_name": "PBS CONSTRUCTION (NORTH EAST) LIMITED",
+"company_number": "02266573",
+"company_status": "active",
+"date_of_creation": "1988-06-10",
+"looked_up": "2026-12-01",
+"registered_office": {
+"address_line_1": "1 Trinity Street",
+"country": "United Kingdom",
+"locality": "Hull",
+"postal_code": "HU3 1JR"
+},
+"sic_codes": [
+"41201",
+"42990"
+]
+},
 "name:pcl corporatewear": {
 "company_name": "PCL CORPORATEWEAR LIMITED",
 "company_number": "02924790",
@@ -115486,6 +115732,20 @@
 "71111",
 "71112"
 ]
+},
+"name:richmond fellowship scotland": {
+"company_name": "THE RICHMOND FELLOWSHIP SCOTLAND LIMITED",
+"company_number": "SP2450RS",
+"company_status": "active",
+"date_of_creation": null,
+"looked_up": "2026-12-01",
+"registered_office": {
+"address_line_1": "",
+"address_line_2": "",
+"locality": "",
+"postal_code": ""
+},
+"sic_codes": []
 },
 "name:ricoh": {
 "company_name": "RICOH UK LIMITED",
