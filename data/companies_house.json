@@ -13136,6 +13136,26 @@
 "70100"
 ]
 },
+"coh:02326885": {
+"company_name": "BMT LIMITED",
+"company_number": "02326885",
+"company_status": "active",
+"date_of_creation": "1988-12-08",
+"looked_up": "2026-12-02",
+"registered_office": {
+"address_line_1": "Part Level 5 Zig Zag Building",
+"address_line_2": "70 Victoria Street",
+"country": "United Kingdom",
+"locality": "London",
+"postal_code": "SW1E 6SQ"
+},
+"sic_codes": [
+"71129",
+"72190",
+"84110",
+"84220"
+]
+},
 "coh:02329671": {
 "company_name": "BUNKABIN LIMITED",
 "company_number": "02329671",
@@ -28320,6 +28340,24 @@
 "country": "England",
 "locality": "Leicester",
 "postal_code": "LE1 5BD"
+},
+"sic_codes": [
+"62012",
+"62020"
+]
+},
+"coh:04207292": {
+"company_name": "PILAT EUROPE LIMITED",
+"company_number": "04207292",
+"company_status": "active",
+"date_of_creation": "2001-04-27",
+"looked_up": "2026-12-02",
+"registered_office": {
+"address_line_1": "Hampden House",
+"address_line_2": "76 Durham Road",
+"country": "England",
+"locality": "London",
+"postal_code": "SW20 0TL"
 },
 "sic_codes": [
 "62012",
@@ -96310,6 +96348,26 @@
 "sic_codes": [
 "58141",
 "58190"
+]
+},
+"name:bmt": {
+"company_name": "BMT LIMITED",
+"company_number": "02326885",
+"company_status": "active",
+"date_of_creation": "1988-12-08",
+"looked_up": "2026-12-02",
+"registered_office": {
+"address_line_1": "Part Level 5 Zig Zag Building",
+"address_line_2": "70 Victoria Street",
+"country": "United Kingdom",
+"locality": "London",
+"postal_code": "SW1E 6SQ"
+},
+"sic_codes": [
+"71129",
+"72190",
+"84110",
+"84220"
 ]
 },
 "name:bob s taxi": {
