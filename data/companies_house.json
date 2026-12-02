@@ -2086,6 +2086,24 @@
 "49410"
 ]
 },
+"coh:00530446": {
+"company_name": "CLEANSING SERVICE GROUP LIMITED",
+"company_number": "00530446",
+"company_status": "active",
+"date_of_creation": "1954-03-17",
+"looked_up": "2026-12-02",
+"registered_office": {
+"address_line_1": "Fusion 3, 1200 Parkway",
+"address_line_2": "Whiteley",
+"country": "England",
+"locality": "Fareham",
+"postal_code": "PO15 7AD"
+},
+"sic_codes": [
+"70100",
+"96090"
+]
+},
 "coh:00531793": {
 "company_name": "HALFORDS COMMERCIAL FLEET SERVICES LIMITED",
 "company_number": "00531793",
@@ -3300,7 +3318,7 @@
 "company_number": "00751804",
 "company_status": "active",
 "date_of_creation": "1963-02-28",
-"looked_up": "2026-11-23",
+"looked_up": "2026-12-02",
 "registered_office": {
 "address_line_1": "Units 4 & 5 Colemeadow Road",
 "address_line_2": "Moons Moat North Industrial Estate",
@@ -8995,7 +9013,7 @@
 "company_number": "01730643",
 "company_status": "active",
 "date_of_creation": "1983-06-09",
-"looked_up": "2026-11-23",
+"looked_up": "2026-12-02",
 "registered_office": {
 "address_line_1": "3rd Floor 1 Ashley Road",
 "locality": "Altrincham",
@@ -10780,6 +10798,23 @@
 "62012"
 ]
 },
+"coh:02016332": {
+"company_name": "MARTIN HOUSE",
+"company_number": "02016332",
+"company_status": "active",
+"date_of_creation": "1986-05-01",
+"looked_up": "2026-12-02",
+"registered_office": {
+"address_line_1": "Martin House Grove Road",
+"address_line_2": "Boston Spa",
+"locality": "Wetherby",
+"postal_code": "LS23 6TX"
+},
+"sic_codes": [
+"86101",
+"86900"
+]
+},
 "coh:02018211": {
 "company_name": "SAXTON BAMPFYLDE HEVER LIMITED",
 "company_number": "02018211",
@@ -11147,6 +11182,23 @@
 },
 "sic_codes": [
 "43210"
+]
+},
+"coh:02073305": {
+"company_name": "ALEXANDER MANN SOLUTIONS LIMITED",
+"company_number": "02073305",
+"company_status": "active",
+"date_of_creation": "1986-11-12",
+"looked_up": "2026-12-02",
+"registered_office": {
+"address_line_1": "Ryder Court",
+"address_line_2": "14 Ryder Street",
+"country": "United Kingdom",
+"locality": "London",
+"postal_code": "SW1Y 6QB"
+},
+"sic_codes": [
+"78300"
 ]
 },
 "coh:02076179": {
@@ -16250,6 +16302,24 @@
 },
 "sic_codes": [
 "33190"
+]
+},
+"coh:02765148": {
+"company_name": "COVERGOLD LIMITED",
+"company_number": "02765148",
+"company_status": "active",
+"date_of_creation": "1992-11-17",
+"looked_up": "2026-12-02",
+"registered_office": {
+"address_line_1": "39 Tenter Road",
+"address_line_2": "Moulton Park Industrial Estate",
+"country": "England",
+"locality": "Northampton",
+"postal_code": "NN3 6AX"
+},
+"sic_codes": [
+"33130",
+"74209"
 ]
 },
 "coh:02766990": {
@@ -33464,6 +33534,23 @@
 "33120"
 ]
 },
+"coh:04980085": {
+"company_name": "FOOTPRINT ECOLOGY LIMITED",
+"company_number": "04980085",
+"company_status": "active",
+"date_of_creation": "2003-12-01",
+"looked_up": "2026-12-02",
+"registered_office": {
+"address_line_1": "Forest Office",
+"address_line_2": "Cold Harbour",
+"locality": "Wareham",
+"postal_code": "BH20 7PA",
+"region": "Dorset"
+},
+"sic_codes": [
+"74901"
+]
+},
 "coh:04984293": {
 "company_name": "NTM-GB LIMITED",
 "company_number": "04984293",
@@ -36120,6 +36207,22 @@
 "45111",
 "45200",
 "45310"
+]
+},
+"coh:05448638": {
+"company_name": "4NET TECHNOLOGIES LTD",
+"company_number": "05448638",
+"company_status": "active",
+"date_of_creation": "2005-05-10",
+"looked_up": "2026-12-02",
+"registered_office": {
+"address_line_1": "3 Scholar Green Road",
+"address_line_2": "Stretford",
+"locality": "Manchester",
+"postal_code": "M32 0TR"
+},
+"sic_codes": [
+"61900"
 ]
 },
 "coh:05453269": {
@@ -40646,6 +40749,23 @@
 "62020"
 ]
 },
+"coh:06414023": {
+"company_name": "CINOS LIMITED",
+"company_number": "06414023",
+"company_status": "active",
+"date_of_creation": "2007-10-31",
+"looked_up": "2026-12-02",
+"registered_office": {
+"address_line_1": "Unit 4.9 Hitech,Frimley 4 Business Park",
+"address_line_2": "Frimley",
+"country": "United Kingdom",
+"locality": "Camberley",
+"postal_code": "GU16 7SG"
+},
+"sic_codes": [
+"46520"
+]
+},
 "coh:06414265": {
 "company_name": "CHANNEL GLV LIMITED",
 "company_number": "06414265",
@@ -40800,6 +40920,26 @@
 },
 "sic_codes": [
 "49390"
+]
+},
+"coh:06436978": {
+"company_name": "ELEMENTAR UK LIMITED",
+"company_number": "06436978",
+"company_status": "active",
+"date_of_creation": "2007-11-26",
+"looked_up": "2026-12-02",
+"registered_office": {
+"address_line_1": "Isoprime House Earl Road",
+"address_line_2": "Cheadle Hulme",
+"locality": "Cheadle",
+"postal_code": "SK8 6PT",
+"region": "Cheshire"
+},
+"sic_codes": [
+"26511",
+"46140",
+"46510",
+"46520"
 ]
 },
 "coh:06437699": {
@@ -41581,6 +41721,22 @@
 "sic_codes": [
 "70229",
 "74909"
+]
+},
+"coh:06591591": {
+"company_name": "MADE TECH LIMITED",
+"company_number": "06591591",
+"company_status": "active",
+"date_of_creation": "2008-05-13",
+"looked_up": "2026-12-02",
+"registered_office": {
+"address_line_1": "Fora, 35-41 Folgate Street",
+"country": "England",
+"locality": "London",
+"postal_code": "E1 6BX"
+},
+"sic_codes": [
+"62090"
 ]
 },
 "coh:06591928": {
@@ -52082,6 +52238,22 @@
 "96090"
 ]
 },
+"coh:08473243": {
+"company_name": "CONDATIS GROUP LIMITED",
+"company_number": "08473243",
+"company_status": "active",
+"date_of_creation": "2013-04-04",
+"looked_up": "2026-12-02",
+"registered_office": {
+"address_line_1": "Suite 1, 7th Floor 50 Broadway",
+"country": "United Kingdom",
+"locality": "London",
+"postal_code": "SW1H 0DB"
+},
+"sic_codes": [
+"62090"
+]
+},
 "coh:08474535": {
 "company_name": "MARBLE POWER LIMITED",
 "company_number": "08474535",
@@ -56233,6 +56405,25 @@
 },
 "sic_codes": [
 "43290"
+]
+},
+"coh:09382834": {
+"company_name": "CAJA LIMITED",
+"company_number": "09382834",
+"company_status": "active",
+"date_of_creation": "2015-01-12",
+"looked_up": "2026-12-02",
+"registered_office": {
+"address_line_1": "Ic7 University Drive",
+"address_line_2": "Keele Science Park",
+"country": "England",
+"locality": "Newcastle",
+"postal_code": "ST5 5NB",
+"region": "Staffordshire"
+},
+"sic_codes": [
+"62012",
+"70229"
 ]
 },
 "coh:09389147": {
@@ -65284,6 +65475,23 @@
 "sic_codes": [
 "82990",
 "85600"
+]
+},
+"coh:11663974": {
+"company_name": "PREVISICO LIMITED",
+"company_number": "11663974",
+"company_status": "active",
+"date_of_creation": "2018-11-07",
+"looked_up": "2026-12-02",
+"registered_office": {
+"address_line_1": "Atic 5 Oakwood Drive",
+"address_line_2": "Loughborough University",
+"country": "England",
+"locality": "Loughborough",
+"postal_code": "LE11 3QF"
+},
+"sic_codes": [
+"74909"
 ]
 },
 "coh:11666105": {
@@ -83432,6 +83640,22 @@
 "81299"
 ]
 },
+"coh:NI696686": {
+"company_name": "DAVISON HOSPITALITY LTD",
+"company_number": "NI696686",
+"company_status": "active",
+"date_of_creation": "2023-04-26",
+"looked_up": "2026-12-02",
+"registered_office": {
+"address_line_1": "55 Lichfield Avenue",
+"country": "Northern Ireland",
+"locality": "Belfast",
+"postal_code": "BT5 5JQ"
+},
+"sic_codes": [
+"56101"
+]
+},
 "coh:NI696813": {
 "company_name": "KINNAIRD MECHANICAL LTD",
 "company_number": "NI696813",
@@ -84026,6 +84250,20 @@
 "locality": "Woodstock",
 "postal_code": "OX20 1QR",
 "region": "Oxfordshire"
+},
+"sic_codes": []
+},
+"coh:OC310335": {
+"company_name": "CMS CAMERON MCKENNA NABARRO OLSWANG LLP",
+"company_number": "OC310335",
+"company_status": "active",
+"date_of_creation": "2004-12-02",
+"looked_up": "2026-12-02",
+"registered_office": {
+"address_line_1": "Cannon Place",
+"address_line_2": "78 Cannon Street",
+"locality": "London",
+"postal_code": "EC4N 6AF"
 },
 "sic_codes": []
 },
@@ -90843,6 +91081,22 @@
 "84120"
 ]
 },
+"name:4net technologies": {
+"company_name": "4NET TECHNOLOGIES LTD",
+"company_number": "05448638",
+"company_status": "active",
+"date_of_creation": "2005-05-10",
+"looked_up": "2026-12-02",
+"registered_office": {
+"address_line_1": "3 Scholar Green Road",
+"address_line_2": "Stretford",
+"locality": "Manchester",
+"postal_code": "M32 0TR"
+},
+"sic_codes": [
+"61900"
+]
+},
 "name:a e elkins": {
 "looked_up": "2026-11-23",
 "not_found": true
@@ -92600,6 +92854,23 @@
 "name:alex s taxi": {
 "looked_up": "2026-11-23",
 "not_found": true
+},
+"name:alexander mann solutions": {
+"company_name": "ALEXANDER MANN SOLUTIONS LIMITED",
+"company_number": "02073305",
+"company_status": "active",
+"date_of_creation": "1986-11-12",
+"looked_up": "2026-12-02",
+"registered_office": {
+"address_line_1": "Ryder Court",
+"address_line_2": "14 Ryder Street",
+"country": "United Kingdom",
+"locality": "London",
+"postal_code": "SW1Y 6QB"
+},
+"sic_codes": [
+"78300"
+]
 },
 "name:alfa drop box": {
 "company_name": "ALFA DROP BOX LTD",
@@ -97748,6 +98019,25 @@
 "42990"
 ]
 },
+"name:caja": {
+"company_name": "CAJA LIMITED",
+"company_number": "09382834",
+"company_status": "active",
+"date_of_creation": "2015-01-12",
+"looked_up": "2026-12-02",
+"registered_office": {
+"address_line_1": "Ic7 University Drive",
+"address_line_2": "Keele Science Park",
+"country": "England",
+"locality": "Newcastle",
+"postal_code": "ST5 5NB",
+"region": "Staffordshire"
+},
+"sic_codes": [
+"62012",
+"70229"
+]
+},
 "name:calash": {
 "company_name": "CALASH LIMITED",
 "company_number": "SC222359",
@@ -99907,6 +100197,20 @@
 "70229"
 ]
 },
+"name:cms cameron mckenna nabarro olswang": {
+"company_name": "CMS CAMERON MCKENNA NABARRO OLSWANG LLP",
+"company_number": "OC310335",
+"company_status": "active",
+"date_of_creation": "2004-12-02",
+"looked_up": "2026-12-02",
+"registered_office": {
+"address_line_1": "Cannon Place",
+"address_line_2": "78 Cannon Street",
+"locality": "London",
+"postal_code": "EC4N 6AF"
+},
+"sic_codes": []
+},
 "name:co2 laser repairs": {
 "company_name": "CO2 LASER REPAIRS LIMITED",
 "company_number": "13053781",
@@ -100290,6 +100594,22 @@
 "name:concur holdings netherlands b v": {
 "looked_up": "2026-11-23",
 "not_found": true
+},
+"name:condatis group": {
+"company_name": "CONDATIS GROUP LIMITED",
+"company_number": "08473243",
+"company_status": "active",
+"date_of_creation": "2013-04-04",
+"looked_up": "2026-12-02",
+"registered_office": {
+"address_line_1": "Suite 1, 7th Floor 50 Broadway",
+"country": "United Kingdom",
+"locality": "London",
+"postal_code": "SW1H 0DB"
+},
+"sic_codes": [
+"62090"
+]
 },
 "name:condition management": {
 "company_name": "THE CONDITION MANAGEMENT COMPANY LTD",
@@ -101700,6 +102020,22 @@
 "47620"
 ]
 },
+"name:dantec dynamics": {
+"company_name": "DANTEC DYNAMICS LIMITED",
+"company_number": "01730643",
+"company_status": "active",
+"date_of_creation": "1983-06-09",
+"looked_up": "2026-12-02",
+"registered_office": {
+"address_line_1": "3rd Floor 1 Ashley Road",
+"locality": "Altrincham",
+"postal_code": "WA14 2DT",
+"region": "Cheshire"
+},
+"sic_codes": [
+"26511"
+]
+},
 "name:dapa atelier": {
 "company_name": "DAPA ATELIER LIMITED",
 "company_number": "09037828",
@@ -102233,6 +102569,10 @@
 "postal_code": "EC4A 3HQ"
 },
 "sic_codes": []
+},
+"name:deloitte primary": {
+"looked_up": "2026-12-02",
+"not_found": true
 },
 "name:delta energy group": {
 "company_name": "DELTA ENERGY GROUP LTD",
@@ -102864,6 +103204,10 @@
 "looked_up": "2026-11-23",
 "not_found": true
 },
+"name:driver and vehicle standards angency": {
+"looked_up": "2026-12-02",
+"not_found": true
+},
 "name:drlc": {
 "company_name": "DRLC LTD",
 "company_number": "10439811",
@@ -103430,6 +103774,10 @@
 "71121",
 "71129"
 ]
+},
+"name:eden court medical practice": {
+"looked_up": "2026-12-02",
+"not_found": true
 },
 "name:eden geothermal": {
 "company_name": "EDEN GEOTHERMAL LIMITED",
@@ -105399,6 +105747,26 @@
 "49320"
 ]
 },
+"name:faun zoeller": {
+"company_name": "FAUN ZOELLER (UK) LIMITED",
+"company_number": "00751804",
+"company_status": "active",
+"date_of_creation": "1963-02-28",
+"looked_up": "2026-12-02",
+"registered_office": {
+"address_line_1": "Units 4 & 5 Colemeadow Road",
+"address_line_2": "Moons Moat North Industrial Estate",
+"care_of": "COMPANY SECRETARY",
+"locality": "Redditch",
+"postal_code": "B98 9PB",
+"region": "Worcestershire"
+},
+"sic_codes": [
+"45190",
+"45200",
+"74901"
+]
+},
 "name:fava health": {
 "company_name": "FAVA HEALTH LTD",
 "company_number": "15054185",
@@ -106149,6 +106517,23 @@
 "46330",
 "46341",
 "46370"
+]
+},
+"name:footprint ecology": {
+"company_name": "FOOTPRINT ECOLOGY LIMITED",
+"company_number": "04980085",
+"company_status": "active",
+"date_of_creation": "2003-12-01",
+"looked_up": "2026-12-02",
+"registered_office": {
+"address_line_1": "Forest Office",
+"address_line_2": "Cold Harbour",
+"locality": "Wareham",
+"postal_code": "BH20 7PA",
+"region": "Dorset"
+},
+"sic_codes": [
+"74901"
 ]
 },
 "name:for individual contract awards by lancashire county council see https www lancashire gov business tenders and procurement tenders dynamic purchasing system for supply of asphalt aggregates and concrete lcc43233": {
@@ -108266,6 +108651,10 @@
 "looked_up": "2026-11-23",
 "registered_office": {},
 "sic_codes": []
+},
+"name:greater manchester business support": {
+"looked_up": "2026-12-02",
+"not_found": true
 },
 "name:green grant installs": {
 "looked_up": "2026-11-23",
@@ -115720,6 +116109,22 @@
 "71111"
 ]
 },
+"name:made tech": {
+"company_name": "MADE TECH LIMITED",
+"company_number": "06591591",
+"company_status": "active",
+"date_of_creation": "2008-05-13",
+"looked_up": "2026-12-02",
+"registered_office": {
+"address_line_1": "Fora, 35-41 Folgate Street",
+"country": "England",
+"locality": "London",
+"postal_code": "E1 6BX"
+},
+"sic_codes": [
+"62090"
+]
+},
 "name:maggs day centre": {
 "company_name": "MAGGS DAY CENTRE",
 "company_number": "02278501",
@@ -116151,6 +116556,23 @@
 },
 "sic_codes": [
 "71111"
+]
+},
+"name:martin house": {
+"company_name": "MARTIN HOUSE",
+"company_number": "02016332",
+"company_status": "active",
+"date_of_creation": "1986-05-01",
+"looked_up": "2026-12-02",
+"registered_office": {
+"address_line_1": "Martin House Grove Road",
+"address_line_2": "Boston Spa",
+"locality": "Wetherby",
+"postal_code": "LS23 6TX"
+},
+"sic_codes": [
+"86101",
+"86900"
 ]
 },
 "name:martini taxis": {
@@ -121512,6 +121934,10 @@
 "sic_codes": [
 "7414"
 ]
+},
+"name:percys catering services": {
+"looked_up": "2026-12-02",
+"not_found": true
 },
 "name:perfect service solutions": {
 "company_name": "PERFECT SERVICE SOLUTIONS LTD",
