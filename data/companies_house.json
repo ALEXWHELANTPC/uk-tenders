@@ -4264,6 +4264,25 @@
 "73200"
 ]
 },
+"coh:00950395": {
+"company_name": "FORD RETAIL GROUP LIMITED",
+"company_number": "00950395",
+"company_status": "active",
+"date_of_creation": "1969-03-20",
+"looked_up": "2026-12-02",
+"registered_office": {
+"address_line_1": "2 Charter Court Newcomen Way",
+"address_line_2": "Colchester Business Park",
+"locality": "Colchester",
+"postal_code": "CO4 9YA",
+"region": "Essex"
+},
+"sic_codes": [
+"45200",
+"45320",
+"70100"
+]
+},
 "coh:00950396": {
 "company_name": "CHAMPION HIRE LIMITED",
 "company_number": "00950396",
@@ -8619,6 +8638,23 @@
 "46510",
 "62020",
 "62090"
+]
+},
+"coh:01672034": {
+"company_name": "FLUIDPOWER GROUP UK LIMITED",
+"company_number": "01672034",
+"company_status": "active",
+"date_of_creation": "1982-10-15",
+"looked_up": "2026-12-02",
+"registered_office": {
+"address_line_1": "Bollin House",
+"address_line_2": "Riverside Business Park",
+"country": "England",
+"locality": "Wilmslow",
+"postal_code": "SK9 1DP"
+},
+"sic_codes": [
+"46740"
 ]
 },
 "coh:01676637": {
@@ -13017,7 +13053,7 @@
 "company_number": "02291198",
 "company_status": "active",
 "date_of_creation": "1988-08-30",
-"looked_up": "2026-11-23",
+"looked_up": "2026-12-02",
 "registered_office": {
 "address_line_1": "Suez House",
 "address_line_2": "Grenfell Road",
@@ -24534,6 +24570,26 @@
 },
 "sic_codes": [
 "82990"
+]
+},
+"coh:03780764": {
+"company_name": "ABB LIMITED",
+"company_number": "03780764",
+"company_status": "active",
+"date_of_creation": "1999-06-01",
+"looked_up": "2026-12-02",
+"registered_office": {
+"address_line_1": "Daresbury Park",
+"address_line_2": "Daresbury",
+"locality": "Warrington",
+"postal_code": "WA4 4BT",
+"region": "Cheshire"
+},
+"sic_codes": [
+"27120",
+"43210",
+"46520",
+"70100"
 ]
 },
 "coh:03780815": {
@@ -38131,6 +38187,23 @@
 "74909"
 ]
 },
+"coh:05851055": {
+"company_name": "HEALTHCARE VALIDATION SERVICES LIMITED",
+"company_number": "05851055",
+"company_status": "active",
+"date_of_creation": "2006-06-19",
+"looked_up": "2026-12-02",
+"registered_office": {
+"address_line_1": "8 Lees Moor Meadows",
+"address_line_2": "Cullingworth",
+"locality": "Bradford",
+"postal_code": "BD13 5GY",
+"region": "West Yorkshire"
+},
+"sic_codes": [
+"96090"
+]
+},
 "coh:05854257": {
 "company_name": "THORTECK LTD",
 "company_number": "05854257",
@@ -38179,6 +38252,26 @@
 },
 "sic_codes": [
 "62090"
+]
+},
+"coh:05858025": {
+"company_name": "TEW PLUS LIMITED",
+"company_number": "05858025",
+"company_status": "active",
+"date_of_creation": "2006-06-26",
+"looked_up": "2026-12-02",
+"registered_office": {
+"address_line_1": "5 Osborne Terrace",
+"address_line_2": "Jesmond",
+"care_of": "MINCOFFS SOLICITORS LLP",
+"country": "England",
+"locality": "Newcastle Upon Tyne",
+"postal_code": "NE2 1SQ"
+},
+"sic_codes": [
+"61100",
+"61200",
+"61900"
 ]
 },
 "coh:05858121": {
@@ -39453,6 +39546,22 @@
 "47789"
 ]
 },
+"coh:06194423": {
+"company_name": "THE AWARENESS CENTRE LIMITED",
+"company_number": "06194423",
+"company_status": "active",
+"date_of_creation": "2007-03-30",
+"looked_up": "2026-12-02",
+"registered_office": {
+"address_line_1": "74-80 Upper Tooting Road",
+"country": "England",
+"locality": "London",
+"postal_code": "SW17 7PB"
+},
+"sic_codes": [
+"86900"
+]
+},
 "coh:06207784": {
 "company_name": "D A LANGUAGES LIMITED",
 "company_number": "06207784",
@@ -39798,6 +39907,23 @@
 },
 "sic_codes": [
 "43210"
+]
+},
+"coh:06263424": {
+"company_name": "YOUR NRG LTD",
+"company_number": "06263424",
+"company_status": "active",
+"date_of_creation": "2007-05-30",
+"looked_up": "2026-12-02",
+"registered_office": {
+"address_line_1": "Baltic Works",
+"address_line_2": "Baltic Street",
+"country": "England",
+"locality": "Hartlepool",
+"postal_code": "TS25 1PW"
+},
+"sic_codes": [
+"46719"
 ]
 },
 "coh:06274284": {
@@ -47552,6 +47678,24 @@
 "96090"
 ]
 },
+"coh:07554900": {
+"company_name": "ORTUS TECHNOLOGY LIMITED",
+"company_number": "07554900",
+"company_status": "active",
+"date_of_creation": "2011-03-08",
+"looked_up": "2026-12-02",
+"registered_office": {
+"address_line_1": "Skyview Business Centre Suffolk Court",
+"address_line_2": "9 Churchfield Road",
+"country": "United Kingdom",
+"locality": "Sudbury",
+"postal_code": "CO10 2YA",
+"region": "Suffolk"
+},
+"sic_codes": [
+"46690"
+]
+},
 "coh:07555260": {
 "company_name": "N L S SECURITY LIMITED",
 "company_number": "07555260",
@@ -51813,7 +51957,7 @@
 "company_number": "08398077",
 "company_status": "active",
 "date_of_creation": "2013-02-11",
-"looked_up": "2026-11-23",
+"looked_up": "2026-12-02",
 "registered_office": {
 "address_line_1": "185 Manor Road",
 "country": "England",
@@ -62055,6 +62199,23 @@
 "93199"
 ]
 },
+"coh:10782615": {
+"company_name": "THE CARE LEADERS LIMITED",
+"company_number": "10782615",
+"company_status": "active",
+"date_of_creation": "2017-05-22",
+"looked_up": "2026-12-02",
+"registered_office": {
+"address_line_1": "Office 207, Unit 5 399-405 Oxford Street",
+"country": "United Kingdom",
+"locality": "Mayfair",
+"postal_code": "W1C 2BU",
+"region": "London"
+},
+"sic_codes": [
+"85590"
+]
+},
 "coh:10783006": {
 "company_name": "RAILWAY PROJECT SERVICES CONSULTING LTD",
 "company_number": "10783006",
@@ -67390,6 +67551,23 @@
 "30990"
 ]
 },
+"coh:12207090": {
+"company_name": "SCHOOLS ALLIANCE FOR EXCELLENCE",
+"company_number": "12207090",
+"company_status": "active",
+"date_of_creation": "2019-09-13",
+"looked_up": "2026-12-02",
+"registered_office": {
+"address_line_1": "C/O St. John The Baptist School",
+"address_line_2": "Elmbridge Lane",
+"country": "United Kingdom",
+"locality": "Woking",
+"postal_code": "GU22 9AL"
+},
+"sic_codes": [
+"85600"
+]
+},
 "coh:12210861": {
 "company_name": "MONEY CARER SERVICES LIMITED",
 "company_number": "12210861",
@@ -69350,6 +69528,22 @@
 },
 "sic_codes": [
 "87900"
+]
+},
+"coh:12772623": {
+"company_name": "SHADE THE UK CIC",
+"company_number": "12772623",
+"company_status": "active",
+"date_of_creation": "2020-07-28",
+"looked_up": "2026-12-02",
+"registered_office": {
+"address_line_1": "26 Shakespeare Road",
+"country": "England",
+"locality": "Bexleyheath",
+"postal_code": "DA7 4SE"
+},
+"sic_codes": [
+"74901"
 ]
 },
 "coh:12782519": {
@@ -82015,6 +82209,20 @@
 },
 "sic_codes": []
 },
+"coh:IP28894R": {
+"company_name": "WYCHAVON LEISURE COMMUNITY ASSOCIATION LIMITED",
+"company_number": "IP28894R",
+"company_status": "active",
+"date_of_creation": null,
+"looked_up": "2026-12-02",
+"registered_office": {
+"address_line_1": "",
+"address_line_2": "",
+"locality": "",
+"postal_code": ""
+},
+"sic_codes": []
+},
 "coh:IP29766R": {
 "company_name": "LOCAL CARE DIRECT LIMITED",
 "company_number": "IP29766R",
@@ -84871,6 +85079,20 @@
 },
 "sic_codes": []
 },
+"coh:OC346845": {
+"company_name": "LOCAL PARTNERSHIPS LLP",
+"company_number": "OC346845",
+"company_status": "active",
+"date_of_creation": "2009-07-01",
+"looked_up": "2026-12-02",
+"registered_office": {
+"address_line_1": "18 Smith Square",
+"country": "England",
+"locality": "London",
+"postal_code": "SW1P 3HZ"
+},
+"sic_codes": []
+},
 "coh:OC346998": {
 "company_name": "PEARN KANDOLA LLP",
 "company_number": "OC346998",
@@ -85554,6 +85776,15 @@
 "company_status": null,
 "date_of_creation": null,
 "looked_up": "2026-11-23",
+"registered_office": {},
+"sic_codes": []
+},
+"coh:RC000826": {
+"company_name": "THE KING'S FUND",
+"company_number": "RC000826",
+"company_status": "active",
+"date_of_creation": null,
+"looked_up": "2026-12-02",
 "registered_office": {},
 "sic_codes": []
 },
@@ -91392,6 +91623,26 @@
 "88100"
 ]
 },
+"name:abb": {
+"company_name": "ABB LIMITED",
+"company_number": "03780764",
+"company_status": "active",
+"date_of_creation": "1999-06-01",
+"looked_up": "2026-12-02",
+"registered_office": {
+"address_line_1": "Daresbury Park",
+"address_line_2": "Daresbury",
+"locality": "Warrington",
+"postal_code": "WA4 4BT",
+"region": "Cheshire"
+},
+"sic_codes": [
+"27120",
+"43210",
+"46520",
+"70100"
+]
+},
 "name:abbott healthcare connections": {
 "company_name": "ABBOTT HEALTHCARE CONNECTIONS LIMITED",
 "company_number": "05918310",
@@ -95114,6 +95365,22 @@
 "name:awair gb": {
 "looked_up": "2026-11-25",
 "not_found": true
+},
+"name:awareness centre": {
+"company_name": "THE AWARENESS CENTRE LIMITED",
+"company_number": "06194423",
+"company_status": "active",
+"date_of_creation": "2007-03-30",
+"looked_up": "2026-12-02",
+"registered_office": {
+"address_line_1": "74-80 Upper Tooting Road",
+"country": "England",
+"locality": "London",
+"postal_code": "SW17 7PB"
+},
+"sic_codes": [
+"86900"
+]
 },
 "name:aww": {
 "looked_up": "2026-12-01",
@@ -108372,6 +108639,10 @@
 "looked_up": "2026-11-23",
 "not_found": true
 },
+"name:gordon white and hood": {
+"looked_up": "2026-12-02",
+"not_found": true
+},
 "name:gormley mortuary support": {
 "looked_up": "2026-12-01",
 "not_found": true
@@ -114077,6 +114348,15 @@
 "registered_office": {},
 "sic_codes": []
 },
+"name:king s fund": {
+"company_name": "THE KING'S FUND",
+"company_number": "RC000826",
+"company_status": "active",
+"date_of_creation": null,
+"looked_up": "2026-12-02",
+"registered_office": {},
+"sic_codes": []
+},
 "name:king trailers": {
 "company_name": "KING TRAILERS LIMITED",
 "company_number": "03503886",
@@ -115654,6 +115934,22 @@
 },
 "sic_codes": [
 "77110"
+]
+},
+"name:london hire community services": {
+"company_name": "LONDON HIRE COMMUNITY SERVICES LIMITED",
+"company_number": "08398077",
+"company_status": "active",
+"date_of_creation": "2013-02-11",
+"looked_up": "2026-12-02",
+"registered_office": {
+"address_line_1": "185 Manor Road",
+"country": "England",
+"locality": "Erith",
+"postal_code": "DA8 2AD"
+},
+"sic_codes": [
+"49319"
 ]
 },
 "name:london youth federation of london youth clubs": {
@@ -120861,6 +121157,24 @@
 "sic_codes": [
 "33120",
 "43290"
+]
+},
+"name:ortus technology": {
+"company_name": "ORTUS TECHNOLOGY LIMITED",
+"company_number": "07554900",
+"company_status": "active",
+"date_of_creation": "2011-03-08",
+"looked_up": "2026-12-02",
+"registered_office": {
+"address_line_1": "Skyview Business Centre Suffolk Court",
+"address_line_2": "9 Churchfield Road",
+"country": "United Kingdom",
+"locality": "Sudbury",
+"postal_code": "CO10 2YA",
+"region": "Suffolk"
+},
+"sic_codes": [
+"46690"
 ]
 },
 "name:orvia underwriting": {
@@ -129499,6 +129813,27 @@
 "looked_up": "2026-12-01",
 "not_found": true
 },
+"name:suez recycling and recovery": {
+"company_name": "SUEZ RECYCLING AND RECOVERY UK LTD",
+"company_number": "02291198",
+"company_status": "active",
+"date_of_creation": "1988-08-30",
+"looked_up": "2026-12-02",
+"registered_office": {
+"address_line_1": "Suez House",
+"address_line_2": "Grenfell Road",
+"country": "England",
+"locality": "Maidenhead",
+"postal_code": "SL6 1ES",
+"region": "Berkshire"
+},
+"sic_codes": [
+"38110",
+"38210",
+"38320",
+"39000"
+]
+},
 "name:suez recycling and recovery and recovery": {
 "looked_up": "2026-11-23",
 "not_found": true
@@ -131416,6 +131751,10 @@
 },
 "name:town and country driving": {
 "looked_up": "2026-11-24",
+"not_found": true
+},
+"name:town country planning association": {
+"looked_up": "2026-12-02",
 "not_found": true
 },
 "name:town squared spaces": {
