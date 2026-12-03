@@ -91774,6 +91774,21 @@
 },
 "sic_codes": []
 },
+"coh:OC352780": {
+"company_name": "SYNERGY PLUS LLP",
+"company_number": "OC352780",
+"company_status": "active",
+"date_of_creation": "2010-03-02",
+"looked_up": "2026-12-03",
+"registered_office": {
+"address_line_1": "17a Buttermarket",
+"address_line_2": "Poundbury",
+"country": "England",
+"locality": "Dorchester",
+"postal_code": "DT1 3AZ"
+},
+"sic_codes": []
+},
 "coh:OC354226": {
 "company_name": "IRG ADVISORS LLP",
 "company_number": "OC354226",
@@ -135664,6 +135679,10 @@
 "looked_up": "2026-11-23",
 "not_found": true
 },
+"name:schueltz": {
+"looked_up": "2026-12-03",
+"not_found": true
+},
 "name:scientific laboratory supplies": {
 "company_name": "SCIENTIFIC LABORATORY SUPPLIES LIMITED",
 "company_number": "02577009",
@@ -139371,6 +139390,21 @@
 "name:synergize business solutions": {
 "looked_up": "2026-11-27",
 "not_found": true
+},
+"name:synergy plus": {
+"company_name": "SYNERGY PLUS LLP",
+"company_number": "OC352780",
+"company_status": "active",
+"date_of_creation": "2010-03-02",
+"looked_up": "2026-12-03",
+"registered_office": {
+"address_line_1": "17a Buttermarket",
+"address_line_2": "Poundbury",
+"country": "England",
+"locality": "Dorchester",
+"postal_code": "DT1 3AZ"
+},
+"sic_codes": []
 },
 "name:synertec": {
 "company_name": "SYNERTEC LIMITED",
