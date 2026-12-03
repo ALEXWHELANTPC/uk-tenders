@@ -63938,6 +63938,24 @@
 "71129"
 ]
 },
+"coh:09990325": {
+"company_name": "LATUS GROUP (UK) LTD",
+"company_number": "09990325",
+"company_status": "active",
+"date_of_creation": "2016-02-05",
+"looked_up": "2026-12-03",
+"registered_office": {
+"address_line_1": "Hull Sports Centre",
+"address_line_2": "Chanterlands Avenue",
+"country": "England",
+"locality": "Hull",
+"postal_code": "HU5 4EF",
+"region": "East Yorkshire"
+},
+"sic_codes": [
+"86900"
+]
+},
 "coh:10000764": {
 "company_name": "METRO HOMECARE LTD",
 "company_number": "10000764",
@@ -120403,6 +120421,10 @@
 "looked_up": "2026-12-01",
 "not_found": true
 },
+"name:innovate healthcare management": {
+"looked_up": "2026-12-03",
+"not_found": true
+},
 "name:innovative builders": {
 "company_name": "INNOVATIVE BUILDERS LTD",
 "company_number": "13944553",
@@ -123352,6 +123374,24 @@
 "name:latcham insight trading as consumer intelligence": {
 "looked_up": "2026-11-23",
 "not_found": true
+},
+"name:latus group": {
+"company_name": "LATUS GROUP (UK) LTD",
+"company_number": "09990325",
+"company_status": "active",
+"date_of_creation": "2016-02-05",
+"looked_up": "2026-12-03",
+"registered_office": {
+"address_line_1": "Hull Sports Centre",
+"address_line_2": "Chanterlands Avenue",
+"country": "England",
+"locality": "Hull",
+"postal_code": "HU5 4EF",
+"region": "East Yorkshire"
+},
+"sic_codes": [
+"86900"
+]
 },
 "name:launch diagnostics": {
 "company_name": "LAUNCH DIAGNOSTICS LIMITED",
