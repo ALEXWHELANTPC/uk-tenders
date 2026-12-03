@@ -2916,6 +2916,22 @@
 "25990"
 ]
 },
+"coh:00607154": {
+"company_name": "P.A.TURNEY LIMITED",
+"company_number": "00607154",
+"company_status": "active",
+"date_of_creation": "1958-06-30",
+"looked_up": "2026-12-03",
+"registered_office": {
+"address_line_1": "Middleton Stoney",
+"address_line_2": "Bicester",
+"locality": "Oxfordshire",
+"postal_code": "OX25 4AB"
+},
+"sic_codes": [
+"45190"
+]
+},
 "coh:00610201": {
 "company_name": "COSTAIN LIMITED",
 "company_number": "00610201",
@@ -20858,6 +20874,23 @@
 "73110"
 ]
 },
+"coh:03004562": {
+"company_name": "PROMAR INTERNATIONAL LIMITED",
+"company_number": "03004562",
+"company_status": "active",
+"date_of_creation": "1994-12-16",
+"looked_up": "2026-12-03",
+"registered_office": {
+"address_line_1": "Matrix House",
+"address_line_2": "Basing View",
+"locality": "Basingstoke",
+"postal_code": "RG21 4FF",
+"region": "Hampshire"
+},
+"sic_codes": [
+"01629"
+]
+},
 "coh:03005065": {
 "company_name": "CAST MEDIA GROUP LIMITED",
 "company_number": "03005065",
@@ -21277,6 +21310,22 @@
 "70229"
 ]
 },
+"coh:03061141": {
+"company_name": "JADE WINDOWS (BRIGHOUSE) LIMITED",
+"company_number": "03061141",
+"company_status": "active",
+"date_of_creation": "1995-05-25",
+"looked_up": "2026-12-03",
+"registered_office": {
+"address_line_1": "622 Bradford Road",
+"country": "England",
+"locality": "Batley",
+"postal_code": "WF17 8HF"
+},
+"sic_codes": [
+"32990"
+]
+},
 "coh:03061730": {
 "company_name": "MINITAB LIMITED",
 "company_number": "03061730",
@@ -21326,6 +21375,23 @@
 },
 "sic_codes": [
 "32990"
+]
+},
+"coh:03073156": {
+"company_name": "CALEVA PROCESS SOLUTIONS LTD.",
+"company_number": "03073156",
+"company_status": "active",
+"date_of_creation": "1995-06-27",
+"looked_up": "2026-12-03",
+"registered_office": {
+"address_line_1": "Earley Works",
+"address_line_2": "Butts Pond Ind. Estate",
+"locality": "Sturminster Newton",
+"postal_code": "DT10 1AZ",
+"region": "Dorset"
+},
+"sic_codes": [
+"28990"
 ]
 },
 "coh:03073797": {
@@ -26247,6 +26313,25 @@
 "sic_codes": [
 "43210",
 "43390"
+]
+},
+"coh:03652059": {
+"company_name": "ONEOCEAN GROUP LIMITED",
+"company_number": "03652059",
+"company_status": "active",
+"date_of_creation": "1998-10-14",
+"looked_up": "2026-12-03",
+"registered_office": {
+"address_line_1": "71 Fenchurch Street",
+"country": "England",
+"locality": "London",
+"postal_code": "EC3M 4BS"
+},
+"sic_codes": [
+"46900",
+"61900",
+"63990",
+"77390"
 ]
 },
 "coh:03655167": {
@@ -32708,6 +32793,24 @@
 "sic_codes": [
 "62020",
 "74909"
+]
+},
+"coh:04331410": {
+"company_name": "REMEDI-RESTORATIVE SERVICES",
+"company_number": "04331410",
+"company_status": "active",
+"date_of_creation": "2001-11-29",
+"looked_up": "2026-12-03",
+"registered_office": {
+"address_line_1": "Bhf Priory Centre",
+"address_line_2": "Pontefract Road",
+"country": "England",
+"locality": "Barnsley",
+"postal_code": "S71 5PN",
+"region": "South Yorkshire"
+},
+"sic_codes": [
+"96090"
 ]
 },
 "coh:04335280": {
@@ -46557,6 +46660,23 @@
 "88990"
 ]
 },
+"coh:06583990": {
+"company_name": "ROCK I.T. SPECIALISTS LIMITED",
+"company_number": "06583990",
+"company_status": "active",
+"date_of_creation": "2008-05-02",
+"looked_up": "2026-12-03",
+"registered_office": {
+"address_line_1": "27-28 Old Field Road",
+"address_line_2": "Pencoed",
+"locality": "Bridgend",
+"postal_code": "CF35 5LJ",
+"region": "Mid Glamorgan"
+},
+"sic_codes": [
+"62020"
+]
+},
 "coh:06585098": {
 "company_name": "TRIBEPAD LTD",
 "company_number": "06585098",
@@ -48419,6 +48539,23 @@
 "62012",
 "62020",
 "63110"
+]
+},
+"coh:06842550": {
+"company_name": "SEMILONG SERVICES LIMITED",
+"company_number": "06842550",
+"company_status": "active",
+"date_of_creation": "2009-03-10",
+"looked_up": "2026-12-03",
+"registered_office": {
+"address_line_1": "15 Gate Lodge Close",
+"address_line_2": "Round Spinney Industrial Estate",
+"country": "England",
+"locality": "Northampton",
+"postal_code": "NN3 8RJ"
+},
+"sic_codes": [
+"42910"
 ]
 },
 "coh:06843686": {
@@ -52465,6 +52602,22 @@
 "62012"
 ]
 },
+"coh:07444185": {
+"company_name": "PUBLIC ANALYST SCIENTIFIC SERVICES LIMITED",
+"company_number": "07444185",
+"company_status": "active",
+"date_of_creation": "2010-11-18",
+"looked_up": "2026-12-03",
+"registered_office": {
+"address_line_1": "I54 Business Park",
+"address_line_2": "Valiant Way",
+"locality": "Wolverhampton",
+"postal_code": "WV9 5GB"
+},
+"sic_codes": [
+"71200"
+]
+},
 "coh:07445476": {
 "company_name": "NORSE EASTERN LIMITED",
 "company_number": "07445476",
@@ -53118,6 +53271,22 @@
 },
 "sic_codes": [
 "96090"
+]
+},
+"coh:07554530": {
+"company_name": "VOLUNTARY ACTION HARROW C.I.C.",
+"company_number": "07554530",
+"company_status": "active",
+"date_of_creation": "2011-03-07",
+"looked_up": "2026-12-03",
+"registered_office": {
+"address_line_1": "64 Pinner Road",
+"locality": "Harrow",
+"postal_code": "HA1 4HZ",
+"region": "Middlesex"
+},
+"sic_codes": [
+"82990"
 ]
 },
 "coh:07554900": {
@@ -55769,6 +55938,22 @@
 },
 "sic_codes": [
 "71111"
+]
+},
+"coh:07996509": {
+"company_name": "COLLIERS INTERNATIONAL PROPERTY CONSULTANTS LIMITED",
+"company_number": "07996509",
+"company_status": "active",
+"date_of_creation": "2012-03-19",
+"looked_up": "2026-12-03",
+"registered_office": {
+"address_line_1": "95 Wigmore Street",
+"country": "England",
+"locality": "London",
+"postal_code": "W1U 1FF"
+},
+"sic_codes": [
+"68310"
 ]
 },
 "coh:07998607": {
@@ -64151,6 +64336,23 @@
 "43910"
 ]
 },
+"coh:09652677": {
+"company_name": "AZETS AUDIT SERVICES LIMITED",
+"company_number": "09652677",
+"company_status": "active",
+"date_of_creation": "2015-06-23",
+"looked_up": "2026-12-03",
+"registered_office": {
+"address_line_1": "5th Floor 16 Great Queen Street",
+"address_line_2": "Covent Garden",
+"country": "United Kingdom",
+"locality": "London",
+"postal_code": "WC2B 5DG"
+},
+"sic_codes": [
+"69201"
+]
+},
 "coh:09654797": {
 "company_name": "STARR INTERNATIONAL (EUROPE) LIMITED",
 "company_number": "09654797",
@@ -66235,6 +66437,24 @@
 "77320"
 ]
 },
+"coh:10110305": {
+"company_name": "INNOVATEER LIMITED",
+"company_number": "10110305",
+"company_status": "active",
+"date_of_creation": "2016-04-07",
+"looked_up": "2026-12-03",
+"registered_office": {
+"address_line_1": "3rd Floor, Chancery House",
+"address_line_2": "Leas Road",
+"country": "United Kingdom",
+"locality": "Guildford",
+"postal_code": "GU1 4QW",
+"region": "Surrey"
+},
+"sic_codes": [
+"70229"
+]
+},
 "coh:10111623": {
 "company_name": "LOGIC CONTRACT SERVICES LTD",
 "company_number": "10111623",
@@ -66600,6 +66820,23 @@
 },
 "sic_codes": [
 "62012"
+]
+},
+"coh:10188908": {
+"company_name": "JULIAN PAVING LTD",
+"company_number": "10188908",
+"company_status": "active",
+"date_of_creation": "2016-05-19",
+"looked_up": "2026-12-03",
+"registered_office": {
+"address_line_1": "Emanuel Cottage",
+"address_line_2": "Hall Lane",
+"country": "England",
+"locality": "Upminster",
+"postal_code": "RM14 1TT"
+},
+"sic_codes": [
+"43390"
 ]
 },
 "coh:10189845": {
@@ -81010,6 +81247,24 @@
 "91040"
 ]
 },
+"coh:13941514": {
+"company_name": "INTEGRATED PAIN SERVICES LIMITED",
+"company_number": "13941514",
+"company_status": "active",
+"date_of_creation": "2022-02-25",
+"looked_up": "2026-12-03",
+"registered_office": {
+"address_line_1": "Unit 16 Eastway Business Village Olivers Place",
+"address_line_2": "Fulwood",
+"country": "United Kingdom",
+"locality": "Preston",
+"postal_code": "PR2 9WT",
+"region": "Lancashire"
+},
+"sic_codes": [
+"86220"
+]
+},
 "coh:13944553": {
 "company_name": "INNOVATIVE BUILDERS LTD",
 "company_number": "13944553",
@@ -83621,6 +83876,23 @@
 "63990"
 ]
 },
+"coh:14777063": {
+"company_name": "SWEET HOPE MANOR LIMITED",
+"company_number": "14777063",
+"company_status": "active",
+"date_of_creation": "2023-04-03",
+"looked_up": "2026-12-03",
+"registered_office": {
+"address_line_1": "71-75 Shelton Street",
+"address_line_2": "Covent Garden",
+"country": "United Kingdom",
+"locality": "London",
+"postal_code": "WC2H 9JQ"
+},
+"sic_codes": [
+"96090"
+]
+},
 "coh:14780710": {
 "company_name": "THE LUCY PATTERSON LTD",
 "company_number": "14780710",
@@ -85886,6 +86158,25 @@
 "85600"
 ]
 },
+"coh:15550060": {
+"company_name": "THE LEAP BRADFORD CIC",
+"company_number": "15550060",
+"company_status": "active",
+"date_of_creation": "2024-03-09",
+"looked_up": "2026-12-03",
+"registered_office": {
+"address_line_1": "Lister Building, Bradford College",
+"address_line_2": "Great Horton Road",
+"country": "England",
+"locality": "Bradford",
+"postal_code": "BD7 1AY"
+},
+"sic_codes": [
+"70229",
+"85320",
+"90030"
+]
+},
 "coh:15550607": {
 "company_name": "NUVOCHEM LTD",
 "company_number": "15550607",
@@ -87047,6 +87338,23 @@
 },
 "sic_codes": [
 "73110"
+]
+},
+"coh:16059993": {
+"company_name": "EDUCATION HUB LTD",
+"company_number": "16059993",
+"company_status": "active",
+"date_of_creation": "2024-11-04",
+"looked_up": "2026-12-03",
+"registered_office": {
+"address_line_1": "96 Heathfield Park Drive",
+"address_line_2": "Chadwell Heath",
+"country": "England",
+"locality": "Romford",
+"postal_code": "RM6 4FJ"
+},
+"sic_codes": [
+"85600"
 ]
 },
 "coh:16060677": {
@@ -90158,6 +90466,10 @@
 "looked_up": "2026-11-25",
 "not_found": true
 },
+"coh:7589087": {
+"looked_up": "2026-12-03",
+"not_found": true
+},
 "coh:7629702": {
 "looked_up": "2026-11-23",
 "not_found": true
@@ -90487,6 +90799,15 @@
 "registered_office": {},
 "sic_codes": []
 },
+"coh:CE011677": {
+"company_name": "MENTAL HEALTH INNOVATIONS",
+"company_number": "CE011677",
+"company_status": null,
+"date_of_creation": null,
+"looked_up": "2026-12-03",
+"registered_office": {},
+"sic_codes": []
+},
 "coh:CE012545": {
 "company_name": "ORCHARD SATURDAY CLUB",
 "company_number": "CE012545",
@@ -90679,6 +91000,19 @@
 "country": "Netherlands",
 "locality": "Breda",
 "region": "4825 Az"
+},
+"sic_codes": []
+},
+"coh:FC029307": {
+"company_name": "V. GULDMANN A/S",
+"company_number": "FC029307",
+"company_status": "active",
+"date_of_creation": "2007-04-01",
+"looked_up": "2026-12-03",
+"registered_office": {
+"address_line_1": "Graham Belle Vej 23a",
+"country": "Denmark",
+"locality": "8200 Aarhus N"
 },
 "sic_codes": []
 },
@@ -94886,6 +95220,15 @@
 "registered_office": {},
 "sic_codes": []
 },
+"coh:RC000631": {
+"company_name": "UNIVERSITY COLLEGE LONDON",
+"company_number": "RC000631",
+"company_status": "active",
+"date_of_creation": null,
+"looked_up": "2026-12-03",
+"registered_office": {},
+"sic_codes": []
+},
 "coh:RC000645": {
 "company_name": "THE UNIVERSITY OF BIRMINGHAM",
 "company_number": "RC000645",
@@ -98578,6 +98921,22 @@
 "85600"
 ]
 },
+"coh:SC344459": {
+"company_name": "KLCE CONSULTING LTD.",
+"company_number": "SC344459",
+"company_status": "active",
+"date_of_creation": "2008-06-17",
+"looked_up": "2026-12-03",
+"registered_office": {
+"address_line_1": "4 Knockhouse Terrace",
+"locality": "Crossford",
+"postal_code": "KY12 8YX",
+"region": "Fife"
+},
+"sic_codes": [
+"70229"
+]
+},
 "coh:SC346116": {
 "company_name": "QTS GROUP LTD.",
 "company_number": "SC346116",
@@ -99136,6 +99495,21 @@
 },
 "sic_codes": [
 "81300"
+]
+},
+"coh:SC404513": {
+"company_name": "LINFAWS CONSULTING LIMITED",
+"company_number": "SC404513",
+"company_status": "active",
+"date_of_creation": "2011-08-01",
+"looked_up": "2026-12-03",
+"registered_office": {
+"address_line_1": "6 School Brae Business Centre",
+"locality": "Peebles",
+"postal_code": "EH45 8AT"
+},
+"sic_codes": [
+"72110"
 ]
 },
 "coh:SC404769": {
@@ -100874,6 +101248,22 @@
 },
 "sic_codes": [
 "49320"
+]
+},
+"coh:SC821319": {
+"company_name": "UPSTREAM RESEARCH LTD",
+"company_number": "SC821319",
+"company_status": "active",
+"date_of_creation": "2024-09-02",
+"looked_up": "2026-12-03",
+"registered_office": {
+"address_line_1": "29 Commercial Street",
+"country": "Scotland",
+"locality": "Dundee",
+"postal_code": "DD1 3DG"
+},
+"sic_codes": [
+"96090"
 ]
 },
 "coh:SC821799": {
@@ -108658,6 +109048,23 @@
 "49420"
 ]
 },
+"name:caleva process solutions": {
+"company_name": "CALEVA PROCESS SOLUTIONS LTD.",
+"company_number": "03073156",
+"company_status": "active",
+"date_of_creation": "1995-06-27",
+"looked_up": "2026-12-03",
+"registered_office": {
+"address_line_1": "Earley Works",
+"address_line_2": "Butts Pond Ind. Estate",
+"locality": "Sturminster Newton",
+"postal_code": "DT10 1AZ",
+"region": "Dorset"
+},
+"sic_codes": [
+"28990"
+]
+},
 "name:caley print stationery t a caley group": {
 "looked_up": "2026-11-23",
 "not_found": true
@@ -114718,6 +115125,23 @@
 "85600"
 ]
 },
+"name:education hub": {
+"company_name": "EDUCATION HUB LTD",
+"company_number": "16059993",
+"company_status": "active",
+"date_of_creation": "2024-11-04",
+"looked_up": "2026-12-03",
+"registered_office": {
+"address_line_1": "96 Heathfield Park Drive",
+"address_line_2": "Chadwell Heath",
+"country": "England",
+"locality": "Romford",
+"postal_code": "RM6 4FJ"
+},
+"sic_codes": [
+"85600"
+]
+},
 "name:education lighthouse": {
 "looked_up": "2026-11-23",
 "not_found": true
@@ -120665,6 +121089,10 @@
 "71129"
 ]
 },
+"name:hatston veterinary centre t a flett and carmichael veterinary surgeons": {
+"looked_up": "2026-12-03",
+"not_found": true
+},
 "name:haven care group": {
 "company_name": "HAVEN CARE GROUP LIMITED",
 "company_number": "10015371",
@@ -124105,6 +124533,14 @@
 "29201"
 ]
 },
+"name:james a jobling and t a jobling purser": {
+"looked_up": "2026-12-03",
+"not_found": true
+},
+"name:james a jobling t a jobling purser": {
+"looked_up": "2026-12-03",
+"not_found": true
+},
 "name:james raeburn son jrs industrial supplies": {
 "looked_up": "2026-11-23",
 "not_found": true
@@ -124802,6 +125238,23 @@
 "looked_up": "2026-11-23",
 "not_found": true
 },
+"name:julian paving": {
+"company_name": "JULIAN PAVING LTD",
+"company_number": "10188908",
+"company_status": "active",
+"date_of_creation": "2016-05-19",
+"looked_up": "2026-12-03",
+"registered_office": {
+"address_line_1": "Emanuel Cottage",
+"address_line_2": "Hall Lane",
+"country": "England",
+"locality": "Upminster",
+"postal_code": "RM14 1TT"
+},
+"sic_codes": [
+"43390"
+]
+},
 "name:juniper education services": {
 "company_name": "JUNIPER EDUCATION SERVICES LIMITED",
 "company_number": "12004688",
@@ -125268,6 +125721,10 @@
 "62012",
 "62020"
 ]
+},
+"name:kesorn weaver dr ronsek": {
+"looked_up": "2026-12-03",
+"not_found": true
 },
 "name:kevin haley studio": {
 "company_name": "KEVIN HALEY STUDIO LTD",
@@ -126436,6 +126893,10 @@
 },
 "name:learning resources 03005652": {
 "looked_up": "2026-11-23",
+"not_found": true
+},
+"name:lee omar": {
+"looked_up": "2026-12-03",
 "not_found": true
 },
 "name:leeds commercial": {
@@ -128839,6 +129300,15 @@
 "company_status": null,
 "date_of_creation": null,
 "looked_up": "2026-11-30",
+"registered_office": {},
+"sic_codes": []
+},
+"name:mental health innovations": {
+"company_name": "MENTAL HEALTH INNOVATIONS",
+"company_number": "CE011677",
+"company_status": null,
+"date_of_creation": null,
+"looked_up": "2026-12-03",
 "registered_office": {},
 "sic_codes": []
 },
@@ -132480,6 +132950,25 @@
 },
 "sic_codes": [
 "88100"
+]
+},
+"name:oneocean group": {
+"company_name": "ONEOCEAN GROUP LIMITED",
+"company_number": "03652059",
+"company_status": "active",
+"date_of_creation": "1998-10-14",
+"looked_up": "2026-12-03",
+"registered_office": {
+"address_line_1": "71 Fenchurch Street",
+"country": "England",
+"locality": "London",
+"postal_code": "EC3M 4BS"
+},
+"sic_codes": [
+"46900",
+"61900",
+"63990",
+"77390"
 ]
 },
 "name:onetrust technology": {
@@ -144641,6 +145130,10 @@
 "90010"
 ]
 },
+"name:turner and townsend cost management": {
+"looked_up": "2026-12-03",
+"not_found": true
+},
 "name:turner townsend consulting": {
 "company_name": "TURNER & TOWNSEND CONSULTING LIMITED",
 "company_number": "03154483",
@@ -146559,6 +147052,22 @@
 "78300"
 ]
 },
+"name:wagstaff bros": {
+"company_name": "WAGSTAFF BROS.,LIMITED",
+"company_number": "00295393",
+"company_status": "active",
+"date_of_creation": "1934-12-21",
+"looked_up": "2026-12-03",
+"registered_office": {
+"address_line_1": "9 Brewhouse Yard",
+"address_line_2": "Clerkenwell",
+"locality": "London",
+"postal_code": "EC1V 4JR"
+},
+"sic_codes": [
+"47990"
+]
+},
 "name:wagstaff interiors group": {
 "looked_up": "2026-11-23",
 "not_found": true
@@ -148195,6 +148704,10 @@
 },
 "name:zurich municipal": {
 "looked_up": "2026-11-23",
+"not_found": true
+},
+"name:zwick roell group": {
+"looked_up": "2026-12-03",
 "not_found": true
 }
 }
