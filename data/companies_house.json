@@ -7922,7 +7922,7 @@
 "company_number": "01332249",
 "company_status": "active",
 "date_of_creation": "1977-09-30",
-"looked_up": "2026-11-23",
+"looked_up": "2026-12-03",
 "registered_office": {
 "address_line_2": "Whitley Bridge",
 "locality": "Yorkshire",
@@ -19015,6 +19015,24 @@
 "45190",
 "45200",
 "45320"
+]
+},
+"coh:02786415": {
+"company_name": "HOUGHTON & SON LIMITED",
+"company_number": "02786415",
+"company_status": "active",
+"date_of_creation": "1993-02-03",
+"looked_up": "2026-12-03",
+"registered_office": {
+"address_line_1": "St Accountancy Corner House",
+"address_line_2": "Market Place",
+"country": "England",
+"locality": "Braintree",
+"postal_code": "CM7 3HQ",
+"region": "Essex"
+},
+"sic_codes": [
+"43390"
 ]
 },
 "coh:02790268": {
@@ -92546,6 +92564,10 @@
 "looked_up": "2026-11-23",
 "not_found": true
 },
+"coh:225502005": {
+"looked_up": "2026-12-03",
+"not_found": true
+},
 "coh:2271807": {
 "looked_up": "2026-11-27",
 "not_found": true
@@ -92688,6 +92710,10 @@
 },
 "coh:3643637": {
 "looked_up": "2026-11-27",
+"not_found": true
+},
+"coh:3743494": {
+"looked_up": "2026-12-03",
 "not_found": true
 },
 "coh:3768856": {
@@ -115965,6 +115991,10 @@
 "looked_up": "2026-11-23",
 "not_found": true
 },
+"name:cwm agriculture": {
+"looked_up": "2026-12-03",
+"not_found": true
+},
 "name:cyngor gwynedd": {
 "looked_up": "2026-11-27",
 "not_found": true
@@ -117260,6 +117290,10 @@
 "sic_codes": [
 "47599"
 ]
+},
+"name:doha exhibition and convention center decc": {
+"looked_up": "2026-12-03",
+"not_found": true
 },
 "name:donald l n cardy": {
 "looked_up": "2026-11-30",
@@ -149110,6 +149144,21 @@
 },
 "sic_codes": [
 "90010"
+]
+},
+"name:tunstall healthcare": {
+"company_name": "TUNSTALL HEALTHCARE (UK) LIMITED",
+"company_number": "01332249",
+"company_status": "active",
+"date_of_creation": "1977-09-30",
+"looked_up": "2026-12-03",
+"registered_office": {
+"address_line_2": "Whitley Bridge",
+"locality": "Yorkshire",
+"postal_code": "DN14 0HR"
+},
+"sic_codes": [
+"26309"
 ]
 },
 "name:turner and townsend cost management": {
