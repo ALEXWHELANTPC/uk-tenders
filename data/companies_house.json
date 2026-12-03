@@ -8552,7 +8552,7 @@
 "company_number": "01514084",
 "company_status": "active",
 "date_of_creation": "1980-08-26",
-"looked_up": "2026-11-23",
+"looked_up": "2026-12-03",
 "registered_office": {
 "address_line_1": "The Airfield, Dunkeswell",
 "address_line_2": "Honiton",
@@ -30460,6 +30460,23 @@
 "46190"
 ]
 },
+"coh:04153928": {
+"company_name": "YONDER CONSULTING LIMITED",
+"company_number": "04153928",
+"company_status": "active",
+"date_of_creation": "2001-02-05",
+"looked_up": "2026-12-03",
+"registered_office": {
+"address_line_1": "3rd & 4th Floors Northburgh House",
+"address_line_2": "Northburgh Street",
+"country": "England",
+"locality": "London",
+"postal_code": "EC1V 0AT"
+},
+"sic_codes": [
+"73200"
+]
+},
 "coh:04154208": {
 "company_name": "KOOTH DIGITAL HEALTH LIMITED",
 "company_number": "04154208",
@@ -32202,6 +32219,22 @@
 },
 "sic_codes": [
 "78109"
+]
+},
+"coh:04353801": {
+"company_name": "SEPURA LIMITED",
+"company_number": "04353801",
+"company_status": "active",
+"date_of_creation": "2002-01-16",
+"looked_up": "2026-12-03",
+"registered_office": {
+"address_line_1": "9000 Cambridge Research Park, Beach Drive",
+"address_line_2": "Waterbeach",
+"locality": "Cambridge",
+"postal_code": "CB25 9TL"
+},
+"sic_codes": [
+"72190"
 ]
 },
 "coh:04355815": {
@@ -41429,6 +41462,24 @@
 "45310"
 ]
 },
+"coh:05780177": {
+"company_name": "PENTAGON MOTOR HOLDINGS LIMITED",
+"company_number": "05780177",
+"company_status": "dissolved",
+"date_of_creation": "2006-04-13",
+"looked_up": "2026-12-03",
+"registered_office": {
+"address_line_1": "Oakingham House Ground Floor, West Wing",
+"address_line_2": "London Road, Loudwater",
+"country": "England",
+"locality": "High Wycombe",
+"postal_code": "HP11 1JU",
+"region": "Buckinghamshire"
+},
+"sic_codes": [
+"99999"
+]
+},
 "coh:05790931": {
 "company_name": "BAILEY STREET FURNITURE GROUP LIMITED",
 "company_number": "05790931",
@@ -46778,6 +46829,23 @@
 },
 "sic_codes": [
 "99999"
+]
+},
+"coh:06777778": {
+"company_name": "HEALTH NET CONNECTIONS LIMITED",
+"company_number": "06777778",
+"company_status": "active",
+"date_of_creation": "2008-12-21",
+"looked_up": "2026-12-03",
+"registered_office": {
+"address_line_1": "14 Ash Hill Road",
+"address_line_2": "Ash",
+"country": "England",
+"locality": "Aldershot",
+"postal_code": "GU12 6AE"
+},
+"sic_codes": [
+"74909"
 ]
 },
 "coh:06778884": {
@@ -54460,6 +54528,24 @@
 "43991"
 ]
 },
+"coh:08008053": {
+"company_name": "TECHEDGE (UK) LIMITED",
+"company_number": "08008053",
+"company_status": "active",
+"date_of_creation": "2012-03-27",
+"looked_up": "2026-12-03",
+"registered_office": {
+"address_line_1": "2 Tangier Central",
+"address_line_2": "Castle Street",
+"country": "England",
+"locality": "Taunton",
+"postal_code": "TA1 4AS",
+"region": "Somerset"
+},
+"sic_codes": [
+"62020"
+]
+},
 "coh:08015750": {
 "company_name": "CLOUDERA (UK) LIMITED",
 "company_number": "08015750",
@@ -59561,6 +59647,22 @@
 },
 "sic_codes": [
 "32500"
+]
+},
+"coh:08948615": {
+"company_name": "3 REASONS LIMITED",
+"company_number": "08948615",
+"company_status": "active",
+"date_of_creation": "2014-03-19",
+"looked_up": "2026-12-03",
+"registered_office": {
+"address_line_1": "2 Stephen Street",
+"country": "England",
+"locality": "London",
+"postal_code": "W1T 1AN"
+},
+"sic_codes": [
+"73200"
 ]
 },
 "coh:08949094": {
@@ -68540,6 +68642,24 @@
 "73110"
 ]
 },
+"coh:11081092": {
+"company_name": "WORK PSYCHOLOGY HUB LTD",
+"company_number": "11081092",
+"company_status": "active",
+"date_of_creation": "2017-11-24",
+"looked_up": "2026-12-03",
+"registered_office": {
+"address_line_1": "Cambridge Chambers, 200-202 High Street",
+"country": "England",
+"locality": "Bromley",
+"postal_code": "BR1 1PW"
+},
+"sic_codes": [
+"70229",
+"74909",
+"78300"
+]
+},
 "coh:11082308": {
 "company_name": "RHINO SENSORY UK LIMITED",
 "company_number": "11082308",
@@ -74920,6 +75040,10 @@
 "sic_codes": [
 "62090"
 ]
+},
+"coh:1271033": {
+"looked_up": "2026-12-03",
+"not_found": true
 },
 "coh:12712254": {
 "company_name": "MESO SCALE UK LTD",
@@ -98457,6 +98581,22 @@
 "55900"
 ]
 },
+"name:3 reasons": {
+"company_name": "3 REASONS LIMITED",
+"company_number": "08948615",
+"company_status": "active",
+"date_of_creation": "2014-03-19",
+"looked_up": "2026-12-03",
+"registered_office": {
+"address_line_1": "2 Stephen Street",
+"country": "England",
+"locality": "London",
+"postal_code": "W1T 1AN"
+},
+"sic_codes": [
+"73200"
+]
+},
 "name:3 star cars": {
 "company_name": "3 STAR CARS LIMITED",
 "company_number": "07847772",
@@ -100840,6 +100980,10 @@
 "sic_codes": [
 "42990"
 ]
+},
+"name:amalgamated construction amcogiffen": {
+"looked_up": "2026-12-03",
+"not_found": true
 },
 "name:amanda morgan thomas": {
 "looked_up": "2026-11-25",
@@ -136487,6 +136631,10 @@
 "43999"
 ]
 },
+"name:sheffield hallam university": {
+"looked_up": "2026-12-03",
+"not_found": true
+},
 "name:sheffield teaching hospitals nhs foundation trust": {
 "looked_up": "2026-11-23",
 "not_found": true
@@ -139014,6 +139162,25 @@
 "looked_up": "2026-11-23",
 "not_found": true
 },
+"name:supacat": {
+"company_name": "SUPACAT LIMITED",
+"company_number": "01514084",
+"company_status": "active",
+"date_of_creation": "1980-08-26",
+"looked_up": "2026-12-03",
+"registered_office": {
+"address_line_1": "The Airfield, Dunkeswell",
+"address_line_2": "Honiton",
+"locality": "Devon",
+"postal_code": "EX14 4LF"
+},
+"sic_codes": [
+"30400",
+"30990",
+"33170",
+"71129"
+]
+},
 "name:supply chain coordination": {
 "company_name": "SUPPLY CHAIN COORDINATION LIMITED",
 "company_number": "10881715",
@@ -139814,6 +139981,24 @@
 "name:teachers pet": {
 "looked_up": "2026-11-30",
 "not_found": true
+},
+"name:techedge": {
+"company_name": "TECHEDGE (UK) LIMITED",
+"company_number": "08008053",
+"company_status": "active",
+"date_of_creation": "2012-03-27",
+"looked_up": "2026-12-03",
+"registered_office": {
+"address_line_1": "2 Tangier Central",
+"address_line_2": "Castle Street",
+"country": "England",
+"locality": "Taunton",
+"postal_code": "TA1 4AS",
+"region": "Somerset"
+},
+"sic_codes": [
+"62020"
+]
 },
 "name:technical textile services": {
 "company_name": "TECHNICAL TEXTILE SERVICES LIMITED",
@@ -144567,6 +144752,24 @@
 "looked_up": "2026-11-23",
 "not_found": true
 },
+"name:work psychology hub": {
+"company_name": "WORK PSYCHOLOGY HUB LTD",
+"company_number": "11081092",
+"company_status": "active",
+"date_of_creation": "2017-11-24",
+"looked_up": "2026-12-03",
+"registered_office": {
+"address_line_1": "Cambridge Chambers, 200-202 High Street",
+"country": "England",
+"locality": "Bromley",
+"postal_code": "BR1 1PW"
+},
+"sic_codes": [
+"70229",
+"74909",
+"78300"
+]
+},
 "name:working voices": {
 "company_name": "WORKING VOICES LIMITED",
 "company_number": "04018115",
@@ -144947,6 +145150,23 @@
 "name:yng media group operating as speakeasy productions": {
 "looked_up": "2026-12-01",
 "not_found": true
+},
+"name:yonder consulting": {
+"company_name": "YONDER CONSULTING LIMITED",
+"company_number": "04153928",
+"company_status": "active",
+"date_of_creation": "2001-02-05",
+"looked_up": "2026-12-03",
+"registered_office": {
+"address_line_1": "3rd & 4th Floors Northburgh House",
+"address_line_2": "Northburgh Street",
+"country": "England",
+"locality": "London",
+"postal_code": "EC1V 0AT"
+},
+"sic_codes": [
+"73200"
+]
 },
 "name:york and scarborough": {
 "looked_up": "2026-11-23",
