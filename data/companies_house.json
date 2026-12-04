@@ -50409,7 +50409,7 @@
 "company_number": "06907366",
 "company_status": "active",
 "date_of_creation": "2009-05-15",
-"looked_up": "2026-11-23",
+"looked_up": "2026-12-04",
 "registered_office": {
 "address_line_1": "3 Hobbs House",
 "address_line_2": "Harrovian Business Village, Bessborough Road",
@@ -120081,6 +120081,24 @@
 "sic_codes": [
 "25290",
 "25610"
+]
+},
+"name:fairview health": {
+"company_name": "FAIRVIEW HEALTH LIMITED",
+"company_number": "06907366",
+"company_status": "active",
+"date_of_creation": "2009-05-15",
+"looked_up": "2026-12-04",
+"registered_office": {
+"address_line_1": "3 Hobbs House",
+"address_line_2": "Harrovian Business Village, Bessborough Road",
+"country": "England",
+"locality": "Harrow",
+"postal_code": "HA1 3EX",
+"region": "Middlesex"
+},
+"sic_codes": [
+"46460"
 ]
 },
 "name:faithorn farrell timms": {
