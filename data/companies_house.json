@@ -42972,7 +42972,7 @@
 "company_number": "05234413",
 "company_status": "active",
 "date_of_creation": "2004-09-17",
-"looked_up": "2026-11-23",
+"looked_up": "2026-12-04",
 "registered_office": {
 "address_line_1": "One Forbury Square",
 "address_line_2": "The Forbury",
@@ -47724,6 +47724,23 @@
 },
 "sic_codes": [
 "53202"
+]
+},
+"coh:05972910": {
+"company_name": "SANCTUARY PERSONNEL LIMITED",
+"company_number": "05972910",
+"company_status": "active",
+"date_of_creation": "2006-10-20",
+"looked_up": "2026-12-04",
+"registered_office": {
+"address_line_1": "15 Friars Street",
+"country": "England",
+"locality": "Ipswich",
+"postal_code": "IP1 1TD",
+"region": "Suffolk"
+},
+"sic_codes": [
+"78200"
 ]
 },
 "coh:05974400": {
@@ -69324,6 +69341,22 @@
 "72110"
 ]
 },
+"coh:09478352": {
+"company_name": "ANNA TRAVEL & SCHOOL SERVICES LTD",
+"company_number": "09478352",
+"company_status": "active",
+"date_of_creation": "2015-03-09",
+"looked_up": "2026-12-04",
+"registered_office": {
+"address_line_1": "12 The Boulevard",
+"country": "England",
+"locality": "Crawley",
+"postal_code": "RH10 1XX"
+},
+"sic_codes": [
+"49390"
+]
+},
 "coh:09479570": {
 "company_name": "B8RE LTD",
 "company_number": "09479570",
@@ -71295,6 +71328,23 @@
 "62090"
 ]
 },
+"coh:09871808": {
+"company_name": "FLEETLINE CARS LIMITED",
+"company_number": "09871808",
+"company_status": "dissolved",
+"date_of_creation": "2015-11-13",
+"looked_up": "2026-12-04",
+"registered_office": {
+"address_line_1": "601 London Road",
+"country": "England",
+"locality": "Westcliff-On-Sea",
+"postal_code": "SS0 9PE",
+"region": "Essex"
+},
+"sic_codes": [
+"74990"
+]
+},
 "coh:09874604": {
 "company_name": "AMPLITUDE EVENT SOLUTIONS LIMITED",
 "company_number": "09874604",
@@ -71378,6 +71428,22 @@
 },
 "sic_codes": [
 "82990"
+]
+},
+"coh:09893407": {
+"company_name": "ELITE CARS GATWICK LTD",
+"company_number": "09893407",
+"company_status": "active",
+"date_of_creation": "2015-11-30",
+"looked_up": "2026-12-04",
+"registered_office": {
+"address_line_1": "11 Rother Crescent",
+"country": "England",
+"locality": "Crawley",
+"postal_code": "RH11 8DG"
+},
+"sic_codes": [
+"49320"
 ]
 },
 "coh:09905309": {
@@ -93072,6 +93138,22 @@
 "74901"
 ]
 },
+"coh:15227772": {
+"company_name": "GATE CARS LTD",
+"company_number": "15227772",
+"company_status": "active",
+"date_of_creation": "2023-10-23",
+"looked_up": "2026-12-04",
+"registered_office": {
+"address_line_1": "35 Chevening Close",
+"country": "England",
+"locality": "Crawley",
+"postal_code": "RH11 9QU"
+},
+"sic_codes": [
+"49320"
+]
+},
 "coh:15233493": {
 "company_name": "CLASSIC CARS BEDFORD LTD",
 "company_number": "15233493",
@@ -96344,6 +96426,25 @@
 },
 "sic_codes": [
 "71111"
+]
+},
+"coh:16671586": {
+"company_name": "OXFORD KITTING AND CARTING LIMITED",
+"company_number": "16671586",
+"company_status": "active",
+"date_of_creation": "2025-08-26",
+"looked_up": "2026-12-04",
+"registered_office": {
+"address_line_1": "Office Accommodation School House Farm",
+"address_line_2": "Beamhurst",
+"country": "England",
+"locality": "Uttoxeter",
+"postal_code": "ST14 5EA",
+"region": "Staffordshire"
+},
+"sic_codes": [
+"86101",
+"86220"
 ]
 },
 "coh:16679952": {
@@ -101192,6 +101293,22 @@
 "77320"
 ]
 },
+"coh:NI624199": {
+"company_name": "ACE TAXIS LTD",
+"company_number": "NI624199",
+"company_status": "dissolved",
+"date_of_creation": "2014-04-22",
+"looked_up": "2026-12-04",
+"registered_office": {
+"address_line_1": "72 Rathfriland Road",
+"country": "Northern Ireland",
+"locality": "Newry",
+"postal_code": "BT34 1LE"
+},
+"sic_codes": [
+"49320"
+]
+},
 "coh:NI624203": {
 "company_name": "EAST COAST TRANSPORT LTD",
 "company_number": "NI624203",
@@ -106005,6 +106122,22 @@
 },
 "sic_codes": [
 "68209"
+]
+},
+"coh:SC178956": {
+"company_name": "MORRISON CONSTRUCTION LIMITED",
+"company_number": "SC178956",
+"company_status": "active",
+"date_of_creation": "1997-09-16",
+"looked_up": "2026-12-04",
+"registered_office": {
+"address_line_1": "2nd Floor 2 Lochside View",
+"country": "Scotland",
+"locality": "Edinburgh",
+"postal_code": "EH12 9DH"
+},
+"sic_codes": [
+"41201"
 ]
 },
 "coh:SC181331": {
@@ -111638,6 +111771,22 @@
 "looked_up": "2026-12-01",
 "not_found": true
 },
+"name:ace taxis": {
+"company_name": "ACE TAXIS LTD",
+"company_number": "NI624199",
+"company_status": "dissolved",
+"date_of_creation": "2014-04-22",
+"looked_up": "2026-12-04",
+"registered_office": {
+"address_line_1": "72 Rathfriland Road",
+"country": "Northern Ireland",
+"locality": "Newry",
+"postal_code": "BT34 1LE"
+},
+"sic_codes": [
+"49320"
+]
+},
 "name:acer international united kingdom acer": {
 "looked_up": "2026-11-26",
 "not_found": true
@@ -113757,6 +113906,22 @@
 },
 "sic_codes": [
 "86900"
+]
+},
+"name:anna travel school services": {
+"company_name": "ANNA TRAVEL & SCHOOL SERVICES LTD",
+"company_number": "09478352",
+"company_status": "active",
+"date_of_creation": "2015-03-09",
+"looked_up": "2026-12-04",
+"registered_office": {
+"address_line_1": "12 The Boulevard",
+"country": "England",
+"locality": "Crawley",
+"postal_code": "RH10 1XX"
+},
+"sic_codes": [
+"49390"
 ]
 },
 "name:annogen bv": {
@@ -117554,6 +117719,10 @@
 "sic_codes": [
 "86900"
 ]
+},
+"name:brighton taxi 4u": {
+"looked_up": "2026-12-04",
+"not_found": true
 },
 "name:brightwire": {
 "company_name": "BRIGHTWIRE LIMITED",
@@ -123456,6 +123625,10 @@
 "42210"
 ]
 },
+"name:dc restoration contacts dcrc": {
+"looked_up": "2026-12-04",
+"not_found": true
+},
 "name:dcg sp z o o": {
 "looked_up": "2026-11-23",
 "not_found": true
@@ -125584,6 +125757,22 @@
 "sic_codes": [
 "77299",
 "96010"
+]
+},
+"name:elite cars gatwick": {
+"company_name": "ELITE CARS GATWICK LTD",
+"company_number": "09893407",
+"company_status": "active",
+"date_of_creation": "2015-11-30",
+"looked_up": "2026-12-04",
+"registered_office": {
+"address_line_1": "11 Rother Crescent",
+"country": "England",
+"locality": "Crawley",
+"postal_code": "RH11 8DG"
+},
+"sic_codes": [
+"49320"
 ]
 },
 "name:elite office furniture": {
@@ -127797,6 +127986,23 @@
 "45320"
 ]
 },
+"name:fleetline cars": {
+"company_name": "FLEETLINE CARS LIMITED",
+"company_number": "09871808",
+"company_status": "dissolved",
+"date_of_creation": "2015-11-13",
+"looked_up": "2026-12-04",
+"registered_office": {
+"address_line_1": "601 London Road",
+"country": "England",
+"locality": "Westcliff-On-Sea",
+"postal_code": "SS0 9PE",
+"region": "Essex"
+},
+"sic_codes": [
+"74990"
+]
+},
 "name:fletcher gallery services": {
 "company_name": "FLETCHER GALLERY SERVICES LIMITED",
 "company_number": "03744838",
@@ -129279,6 +129485,22 @@
 "postal_code": "WC1E 7BD"
 },
 "sic_codes": []
+},
+"name:gate cars": {
+"company_name": "GATE CARS LTD",
+"company_number": "15227772",
+"company_status": "active",
+"date_of_creation": "2023-10-23",
+"looked_up": "2026-12-04",
+"registered_office": {
+"address_line_1": "35 Chevening Close",
+"country": "England",
+"locality": "Crawley",
+"postal_code": "RH11 9QU"
+},
+"sic_codes": [
+"49320"
+]
 },
 "name:gateley rja": {
 "company_name": "GATELEY RJA LIMITED",
@@ -137142,6 +137364,10 @@
 "70229"
 ]
 },
+"name:laboratory for laser energetics rochester university": {
+"looked_up": "2026-12-04",
+"not_found": true
+},
 "name:laboratory for laser energetics university of rochester": {
 "looked_up": "2026-12-04",
 "not_found": true
@@ -139207,6 +139433,10 @@
 },
 "name:man truck bus": {
 "looked_up": "2026-11-27",
+"not_found": true
+},
+"name:manchester cheshire construction": {
+"looked_up": "2026-12-04",
 "not_found": true
 },
 "name:manchester metropolitan university": {
@@ -141320,6 +141550,22 @@
 "33190",
 "43290",
 "71200"
+]
+},
+"name:morrison construction": {
+"company_name": "MORRISON CONSTRUCTION LIMITED",
+"company_number": "SC178956",
+"company_status": "active",
+"date_of_creation": "1997-09-16",
+"looked_up": "2026-12-04",
+"registered_office": {
+"address_line_1": "2nd Floor 2 Lochside View",
+"country": "Scotland",
+"locality": "Edinburgh",
+"postal_code": "EH12 9DH"
+},
+"sic_codes": [
+"41201"
 ]
 },
 "name:morse property consultants": {
@@ -144776,6 +145022,25 @@
 },
 "sic_codes": [
 "26511"
+]
+},
+"name:oxford kitting and carting": {
+"company_name": "OXFORD KITTING AND CARTING LIMITED",
+"company_number": "16671586",
+"company_status": "active",
+"date_of_creation": "2025-08-26",
+"looked_up": "2026-12-04",
+"registered_office": {
+"address_line_1": "Office Accommodation School House Farm",
+"address_line_2": "Beamhurst",
+"country": "England",
+"locality": "Uttoxeter",
+"postal_code": "ST14 5EA",
+"region": "Staffordshire"
+},
+"sic_codes": [
+"86101",
+"86220"
 ]
 },
 "name:oxford medical simulation": {
@@ -150655,6 +150920,23 @@
 "looked_up": "2026-11-23",
 "not_found": true
 },
+"name:sanctuary personnel": {
+"company_name": "SANCTUARY PERSONNEL LIMITED",
+"company_number": "05972910",
+"company_status": "active",
+"date_of_creation": "2006-10-20",
+"looked_up": "2026-12-04",
+"registered_office": {
+"address_line_1": "15 Friars Street",
+"country": "England",
+"locality": "Ipswich",
+"postal_code": "IP1 1TD",
+"region": "Suffolk"
+},
+"sic_codes": [
+"78200"
+]
+},
 "name:sanctus": {
 "company_name": "SANCTUS LIMITED",
 "company_number": "04886688",
@@ -155326,6 +155608,24 @@
 "postal_code": "E4 6ST"
 },
 "sic_codes": []
+},
+"name:technology one": {
+"company_name": "TECHNOLOGY ONE UK LIMITED",
+"company_number": "05234413",
+"company_status": "active",
+"date_of_creation": "2004-09-17",
+"looked_up": "2026-12-04",
+"registered_office": {
+"address_line_1": "One Forbury Square",
+"address_line_2": "The Forbury",
+"country": "United Kingdom",
+"locality": "Reading",
+"postal_code": "RG1 3BB",
+"region": "Berkshire"
+},
+"sic_codes": [
+"62020"
+]
 },
 "name:techsoft 02157123": {
 "looked_up": "2026-11-23",
