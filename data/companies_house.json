@@ -19198,6 +19198,23 @@
 "43320"
 ]
 },
+"coh:02801404": {
+"company_name": "PRO INSURANCE SOLUTIONS LIMITED",
+"company_number": "02801404",
+"company_status": "active",
+"date_of_creation": "1993-03-18",
+"looked_up": "2026-12-04",
+"registered_office": {
+"address_line_1": "Southgate House",
+"address_line_2": "Southgate Street",
+"country": "England",
+"locality": "Gloucester",
+"postal_code": "GL1 1UB"
+},
+"sic_codes": [
+"66220"
+]
+},
 "coh:02802141": {
 "company_name": "NCC SERVICES LIMITED",
 "company_number": "02802141",
@@ -33815,6 +33832,23 @@
 "74909"
 ]
 },
+"coh:04331279": {
+"company_name": "PROVIDE CARE SOLUTIONS LIMITED",
+"company_number": "04331279",
+"company_status": "active",
+"date_of_creation": "2001-11-29",
+"looked_up": "2026-12-04",
+"registered_office": {
+"address_line_1": "900 The Crescent Colchester Business Park",
+"country": "England",
+"locality": "Colchester",
+"postal_code": "CO4 9YQ",
+"region": "Essex"
+},
+"sic_codes": [
+"88100"
+]
+},
 "coh:04331410": {
 "company_name": "REMEDI-RESTORATIVE SERVICES",
 "company_number": "04331410",
@@ -35187,6 +35221,24 @@
 },
 "sic_codes": [
 "41201"
+]
+},
+"coh:04487125": {
+"company_name": "THOMAS LISTER LIMITED",
+"company_number": "04487125",
+"company_status": "active",
+"date_of_creation": "2002-07-16",
+"looked_up": "2026-12-04",
+"registered_office": {
+"address_line_1": "11 The Courtyard",
+"address_line_2": "Buntsford Gate",
+"locality": "Bromsgrove",
+"postal_code": "B60 3DJ",
+"region": "Worcestershire"
+},
+"sic_codes": [
+"68310",
+"68320"
 ]
 },
 "coh:04489036": {
@@ -37155,6 +37207,42 @@
 "85600"
 ]
 },
+"coh:04746844": {
+"company_name": "CORAM HEMPSALL CONSULTANCIES LIMITED",
+"company_number": "04746844",
+"company_status": "active",
+"date_of_creation": "2003-04-28",
+"looked_up": "2026-12-04",
+"registered_office": {
+"address_line_1": "41 Coram Campus",
+"address_line_2": "41 Brunswick Square",
+"country": "United Kingdom",
+"locality": "London",
+"postal_code": "WC1N 1AZ"
+},
+"sic_codes": [
+"70229"
+]
+},
+"coh:04749638": {
+"company_name": "UNIFY BUSINESS SOLUTIONS LIMITED",
+"company_number": "04749638",
+"company_status": "active",
+"date_of_creation": "2003-04-30",
+"looked_up": "2026-12-04",
+"registered_office": {
+"address_line_1": "Dorial House 2 Hazel Court, Midland Way",
+"address_line_2": "Barlborough",
+"country": "England",
+"locality": "Chesterfield",
+"postal_code": "S43 4FD",
+"region": "Derbyshire"
+},
+"sic_codes": [
+"61100",
+"61200"
+]
+},
 "coh:04756870": {
 "company_name": "MARTIN WILLIAMS (HULL) LIMITED",
 "company_number": "04756870",
@@ -37709,6 +37797,23 @@
 "sic_codes": [
 "02400",
 "81300"
+]
+},
+"coh:04820659": {
+"company_name": "WILKINSON JAMES PARTNERSHIP LIMITED",
+"company_number": "04820659",
+"company_status": "active",
+"date_of_creation": "2003-07-03",
+"looked_up": "2026-12-04",
+"registered_office": {
+"address_line_1": "Milburn House",
+"address_line_2": "3 Oxford Street",
+"locality": "Workington",
+"postal_code": "CA14 2AL",
+"region": "Cumbria"
+},
+"sic_codes": [
+"74100"
 ]
 },
 "coh:04823110": {
@@ -43355,7 +43460,7 @@
 "company_number": "05709304",
 "company_status": "active",
 "date_of_creation": "2006-02-14",
-"looked_up": "2026-11-23",
+"looked_up": "2026-12-04",
 "registered_office": {
 "address_line_1": "2 Cygnus Court Beverley Road",
 "address_line_2": "Pegasus Business Park",
@@ -44741,6 +44846,23 @@
 },
 "sic_codes": [
 "73120"
+]
+},
+"coh:05965280": {
+"company_name": "ONEADVANCED GROUP LIMITED",
+"company_number": "05965280",
+"company_status": "active",
+"date_of_creation": "2006-10-12",
+"looked_up": "2026-12-04",
+"registered_office": {
+"address_line_1": "The Mailbox Level 3",
+"address_line_2": "101 Wharfside Street",
+"country": "United Kingdom",
+"locality": "Birmingham",
+"postal_code": "B1 1RF"
+},
+"sic_codes": [
+"64209"
 ]
 },
 "coh:05969155": {
@@ -49806,6 +49928,26 @@
 "35110"
 ]
 },
+"coh:06823225": {
+"company_name": "GROUNDWORK WEST MIDLANDS",
+"company_number": "06823225",
+"company_status": "active",
+"date_of_creation": "2009-02-18",
+"looked_up": "2026-12-04",
+"registered_office": {
+"address_line_1": "First Floor Owen House",
+"address_line_2": "17 Unity Walk",
+"country": "England",
+"locality": "Tipton",
+"postal_code": "DY4 8QL"
+},
+"sic_codes": [
+"78109",
+"81300",
+"85600",
+"88990"
+]
+},
 "coh:06823323": {
 "company_name": "MEDIA SENSE COMMUNICATIONS LIMITED",
 "company_number": "06823323",
@@ -54012,6 +54154,25 @@
 "82990"
 ]
 },
+"coh:07416017": {
+"company_name": "CATERHAM DIGITAL LTD",
+"company_number": "07416017",
+"company_status": "active",
+"date_of_creation": "2010-10-22",
+"looked_up": "2026-12-04",
+"registered_office": {
+"address_line_1": "Suite 1b Quadrant House North",
+"address_line_2": "65 Croydon Road",
+"country": "United Kingdom",
+"locality": "Caterham",
+"postal_code": "CR3 6PB",
+"region": "Surrey"
+},
+"sic_codes": [
+"53100",
+"74202"
+]
+},
 "coh:07417634": {
 "company_name": "DAWSONGROUP VANS LIMITED",
 "company_number": "07417634",
@@ -57469,6 +57630,22 @@
 },
 "sic_codes": [
 "96090"
+]
+},
+"coh:07978187": {
+"company_name": "BROADSTONE CORPORATE BENEFITS LIMITED",
+"company_number": "07978187",
+"company_status": "active",
+"date_of_creation": "2012-03-06",
+"looked_up": "2026-12-04",
+"registered_office": {
+"address_line_1": "100 Wood Street",
+"country": "England",
+"locality": "London",
+"postal_code": "EC2V 7AN"
+},
+"sic_codes": [
+"66190"
 ]
 },
 "coh:07980591": {
@@ -70233,6 +70410,24 @@
 "82990"
 ]
 },
+"coh:10524812": {
+"company_name": "MID CORNWALL LANDSCAPING LIMITED",
+"company_number": "10524812",
+"company_status": "active",
+"date_of_creation": "2016-12-14",
+"looked_up": "2026-12-04",
+"registered_office": {
+"address_line_1": "Tolgarrick Farm",
+"address_line_2": "Coombe",
+"country": "England",
+"locality": "St Austell",
+"postal_code": "PL26 7LR",
+"region": "Cornwall"
+},
+"sic_codes": [
+"81300"
+]
+},
 "coh:10531380": {
 "company_name": "CLEAN ISLAND LIMITED",
 "company_number": "10531380",
@@ -73696,6 +73891,23 @@
 "sic_codes": [
 "82190",
 "88990"
+]
+},
+"coh:11265696": {
+"company_name": "IFS ULTIMO LTD",
+"company_number": "11265696",
+"company_status": "active",
+"date_of_creation": "2018-03-20",
+"looked_up": "2026-12-04",
+"registered_office": {
+"address_line_1": "Bourne House Lotus Park",
+"address_line_2": "The Causeway",
+"country": "England",
+"locality": "Staines-Upon-Thames",
+"postal_code": "TW18 3AG"
+},
+"sic_codes": [
+"62012"
 ]
 },
 "coh:11273034": {
@@ -80809,6 +81021,23 @@
 "43910"
 ]
 },
+"coh:13080296": {
+"company_name": "BUTLER BROS ENVIRONMENTAL SOLUTIONS LTD",
+"company_number": "13080296",
+"company_status": "active",
+"date_of_creation": "2020-12-14",
+"looked_up": "2026-12-04",
+"registered_office": {
+"address_line_1": "Butler Bros Environmental Solutions",
+"address_line_2": "Hutchinson Street",
+"country": "England",
+"locality": "Stockton-On-Tees",
+"postal_code": "TS18 1RW"
+},
+"sic_codes": [
+"37000"
+]
+},
 "coh:13082290": {
 "company_name": "INFORMED GENOMICS LIMITED",
 "company_number": "13082290",
@@ -82603,6 +82832,25 @@
 },
 "sic_codes": [
 "32500"
+]
+},
+"coh:13609476": {
+"company_name": "RAGAMORA LTD",
+"company_number": "13609476",
+"company_status": "active",
+"date_of_creation": "2021-09-08",
+"looked_up": "2026-12-04",
+"registered_office": {
+"address_line_1": "Co Strivex Ltd, Beacon House,",
+"address_line_2": "Ibstone Road, Stokenchurch",
+"country": "United Kingdom",
+"locality": "High Wycombe",
+"postal_code": "HP14 3FE",
+"region": "Buckinghamshire"
+},
+"sic_codes": [
+"23700",
+"90030"
 ]
 },
 "coh:13613196": {
@@ -94991,7 +95239,7 @@
 "company_number": "NI046201",
 "company_status": "active",
 "date_of_creation": "2003-04-14",
-"looked_up": "2026-11-23",
+"looked_up": "2026-12-04",
 "registered_office": {
 "address_line_1": "6 Alexander Road",
 "country": "Northern Ireland",
@@ -110463,6 +110711,10 @@
 "looked_up": "2026-11-23",
 "not_found": true
 },
+"name:blinks labs gmbh": {
+"looked_up": "2026-12-04",
+"not_found": true
+},
 "name:blocc interiors": {
 "looked_up": "2026-11-23",
 "not_found": true
@@ -111867,6 +112119,23 @@
 "name:butch bureau": {
 "looked_up": "2026-11-23",
 "not_found": true
+},
+"name:butler bros environmental solutions": {
+"company_name": "BUTLER BROS ENVIRONMENTAL SOLUTIONS LTD",
+"company_number": "13080296",
+"company_status": "active",
+"date_of_creation": "2020-12-14",
+"looked_up": "2026-12-04",
+"registered_office": {
+"address_line_1": "Butler Bros Environmental Solutions",
+"address_line_2": "Hutchinson Street",
+"country": "England",
+"locality": "Stockton-On-Tees",
+"postal_code": "TS18 1RW"
+},
+"sic_codes": [
+"37000"
+]
 },
 "name:butler young services": {
 "company_name": "BUTLER & YOUNG SERVICES LIMITED",
@@ -126686,6 +126955,23 @@
 "looked_up": "2026-11-23",
 "not_found": true
 },
+"name:ifs ultimo": {
+"company_name": "IFS ULTIMO LTD",
+"company_number": "11265696",
+"company_status": "active",
+"date_of_creation": "2018-03-20",
+"looked_up": "2026-12-04",
+"registered_office": {
+"address_line_1": "Bourne House Lotus Park",
+"address_line_2": "The Causeway",
+"country": "England",
+"locality": "Staines-Upon-Thames",
+"postal_code": "TW18 3AG"
+},
+"sic_codes": [
+"62012"
+]
+},
 "name:ig9": {
 "company_name": "IG9 LTD",
 "company_number": "05392826",
@@ -133103,6 +133389,27 @@
 "looked_up": "2026-12-03",
 "not_found": true
 },
+"name:medstrom": {
+"company_name": "MEDSTROM LTD",
+"company_number": "05709304",
+"company_status": "active",
+"date_of_creation": "2006-02-14",
+"looked_up": "2026-12-04",
+"registered_office": {
+"address_line_1": "2 Cygnus Court Beverley Road",
+"address_line_2": "Pegasus Business Park",
+"country": "United Kingdom",
+"locality": "Castle Donington",
+"postal_code": "DE74 2SA",
+"region": "Derby"
+},
+"sic_codes": [
+"32500",
+"47749",
+"77390",
+"86101"
+]
+},
 "name:medtronic": {
 "company_name": "MEDTRONIC LIMITED",
 "company_number": "01070807",
@@ -133930,6 +134237,22 @@
 },
 "sic_codes": [
 "82990"
+]
+},
+"name:minprint holdings": {
+"company_name": "MINPRINT HOLDINGS LIMITED",
+"company_number": "NI046201",
+"company_status": "active",
+"date_of_creation": "2003-04-14",
+"looked_up": "2026-12-04",
+"registered_office": {
+"address_line_1": "6 Alexander Road",
+"country": "Northern Ireland",
+"locality": "Belfast",
+"postal_code": "BT6 9FN"
+},
+"sic_codes": [
+"58190"
 ]
 },
 "name:mirage vape stores": {
@@ -140493,6 +140816,10 @@
 "sic_codes": [
 "86900"
 ]
+},
+"name:qnc coaching": {
+"looked_up": "2026-12-04",
+"not_found": true
 },
 "name:qts group": {
 "company_name": "QTS GROUP LTD.",
@@ -148365,6 +148692,24 @@
 "46900"
 ]
 },
+"name:thomas lister": {
+"company_name": "THOMAS LISTER LIMITED",
+"company_number": "04487125",
+"company_status": "active",
+"date_of_creation": "2002-07-16",
+"looked_up": "2026-12-04",
+"registered_office": {
+"address_line_1": "11 The Courtyard",
+"address_line_2": "Buntsford Gate",
+"locality": "Bromsgrove",
+"postal_code": "B60 3DJ",
+"region": "Worcestershire"
+},
+"sic_codes": [
+"68310",
+"68320"
+]
+},
 "name:thompson commercials": {
 "company_name": "THOMPSON COMMERCIALS LIMITED",
 "company_number": "00532879",
@@ -149998,6 +150343,25 @@
 "name:unicorn products 00370646": {
 "looked_up": "2026-12-01",
 "not_found": true
+},
+"name:unify business solutions": {
+"company_name": "UNIFY BUSINESS SOLUTIONS LIMITED",
+"company_number": "04749638",
+"company_status": "active",
+"date_of_creation": "2003-04-30",
+"looked_up": "2026-12-04",
+"registered_office": {
+"address_line_1": "Dorial House 2 Hazel Court, Midland Way",
+"address_line_2": "Barlborough",
+"country": "England",
+"locality": "Chesterfield",
+"postal_code": "S43 4FD",
+"region": "Derbyshire"
+},
+"sic_codes": [
+"61100",
+"61200"
+]
 },
 "name:union advertising agency": {
 "company_name": "THE UNION ADVERTISING AGENCY LIMITED",
