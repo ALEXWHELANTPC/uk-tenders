@@ -63327,6 +63327,23 @@
 "88990"
 ]
 },
+"coh:08369787": {
+"company_name": "GAGARIN STUDIO LIMITED",
+"company_number": "08369787",
+"company_status": "active",
+"date_of_creation": "2013-01-22",
+"looked_up": "2026-12-04",
+"registered_office": {
+"address_line_1": "Unit 5 Causey Hall",
+"address_line_2": "Dispensary Walk",
+"locality": "Halifax",
+"postal_code": "HX1 1QR",
+"region": "West Yorkshire"
+},
+"sic_codes": [
+"71111"
+]
+},
 "coh:08369978": {
 "company_name": "GRIMSBY MINIBUSES LIMITED",
 "company_number": "08369978",
@@ -129494,6 +129511,23 @@
 },
 "sic_codes": [
 "80100"
+]
+},
+"name:gagarin studio": {
+"company_name": "GAGARIN STUDIO LIMITED",
+"company_number": "08369787",
+"company_status": "active",
+"date_of_creation": "2013-01-22",
+"looked_up": "2026-12-04",
+"registered_office": {
+"address_line_1": "Unit 5 Causey Hall",
+"address_line_2": "Dispensary Walk",
+"locality": "Halifax",
+"postal_code": "HX1 1QR",
+"region": "West Yorkshire"
+},
+"sic_codes": [
+"71111"
 ]
 },
 "name:gallagher": {
