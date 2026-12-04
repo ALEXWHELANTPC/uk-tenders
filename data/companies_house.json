@@ -74580,6 +74580,24 @@
 "39000"
 ]
 },
+"coh:10533122": {
+"company_name": "MERISTEM DESIGN LIMITED",
+"company_number": "10533122",
+"company_status": "active",
+"date_of_creation": "2016-12-20",
+"looked_up": "2026-12-04",
+"registered_office": {
+"address_line_1": "Spring Lodge",
+"address_line_2": "172 Chester Road",
+"country": "England",
+"locality": "Helsby",
+"postal_code": "WA6 0AR",
+"region": "Cheshire"
+},
+"sic_codes": [
+"81300"
+]
+},
 "coh:10535643": {
 "company_name": "C & R BUILDING SOLUTIONS LIMITED",
 "company_number": "10535643",
@@ -99650,6 +99668,15 @@
 "registered_office": {},
 "sic_codes": []
 },
+"coh:IP20014R": {
+"company_name": "PLACES FOR PEOPLE LIVING+ LIMITED",
+"company_number": "IP20014R",
+"company_status": "active",
+"date_of_creation": null,
+"looked_up": "2026-12-04",
+"registered_office": {},
+"sic_codes": []
+},
 "coh:IP20755R": {
 "company_name": "SOUTHDOWN HOUSING ASSOCIATION LIMITED",
 "company_number": "IP20755R",
@@ -102767,6 +102794,22 @@
 },
 "sic_codes": []
 },
+"coh:OC317545": {
+"company_name": "BIRKETTS LLP",
+"company_number": "OC317545",
+"company_status": "active",
+"date_of_creation": "2006-01-31",
+"looked_up": "2026-12-04",
+"registered_office": {
+"address_line_1": "Providence House",
+"address_line_2": "141-145 Princes Street",
+"country": "United Kingdom",
+"locality": "Ipswich",
+"postal_code": "IP1 1QJ",
+"region": "Suffolk"
+},
+"sic_codes": []
+},
 "coh:OC317852": {
 "company_name": "DAC BEACHCROFT LLP",
 "company_number": "OC317852",
@@ -103064,6 +103107,21 @@
 },
 "sic_codes": []
 },
+"coh:OC334359": {
+"company_name": "WINCKWORTH SHERWOOD LLP",
+"company_number": "OC334359",
+"company_status": "active",
+"date_of_creation": "2008-01-25",
+"looked_up": "2026-12-04",
+"registered_office": {
+"address_line_1": "Arbor",
+"address_line_2": "255 Blackfriars Rd",
+"country": "England",
+"locality": "London",
+"postal_code": "SE1 9AX"
+},
+"sic_codes": []
+},
 "coh:OC336039": {
 "company_name": "SDA CONSULTING LLP",
 "company_number": "OC336039",
@@ -103179,6 +103237,21 @@
 },
 "sic_codes": []
 },
+"coh:OC344818": {
+"company_name": "CLARKE WILLMOTT LLP",
+"company_number": "OC344818",
+"company_status": "active",
+"date_of_creation": "2009-04-08",
+"looked_up": "2026-12-04",
+"registered_office": {
+"address_line_1": "Burlington House Botleigh Grange Business Park",
+"address_line_2": "Hedge End",
+"country": "United Kingdom",
+"locality": "Southampton",
+"postal_code": "SO30 2AF"
+},
+"sic_codes": []
+},
 "coh:OC346845": {
 "company_name": "LOCAL PARTNERSHIPS LLP",
 "company_number": "OC346845",
@@ -103278,6 +103351,21 @@
 "country": "England",
 "locality": "London",
 "postal_code": "W1T 4DF"
+},
+"sic_codes": []
+},
+"coh:OC352690": {
+"company_name": "SHARRATTS (LONDON) LLP",
+"company_number": "OC352690",
+"company_status": "active",
+"date_of_creation": "2010-03-01",
+"looked_up": "2026-12-04",
+"registered_office": {
+"address_line_1": "1 The Old Yard",
+"address_line_2": "Rectory Lane Brasted",
+"locality": "Westerham",
+"postal_code": "TN16 1JP",
+"region": "Kent"
 },
 "sic_codes": []
 },
@@ -103506,6 +103594,22 @@
 "address_line_2": "25 Farringdon Street",
 "locality": "London",
 "postal_code": "EC4A 4AB"
+},
+"sic_codes": []
+},
+"coh:OC392078": {
+"company_name": "BLAKE MORGAN LLP",
+"company_number": "OC392078",
+"company_status": "active",
+"date_of_creation": "2014-03-21",
+"looked_up": "2026-12-04",
+"registered_office": {
+"address_line_1": "New Kings Court Tollgate",
+"address_line_2": "Chandler's Ford",
+"country": "United Kingdom",
+"locality": "Eastleigh",
+"postal_code": "SO53 3LG",
+"region": "Hampshire"
 },
 "sic_codes": []
 },
@@ -146664,6 +146768,15 @@
 "sic_codes": [
 "86900"
 ]
+},
+"name:places for people living": {
+"company_name": "PLACES FOR PEOPLE LIVING+ LIMITED",
+"company_number": "IP20014R",
+"company_status": "active",
+"date_of_creation": null,
+"looked_up": "2026-12-04",
+"registered_office": {},
+"sic_codes": []
 },
 "name:places for people living plus": {
 "looked_up": "2026-11-23",
