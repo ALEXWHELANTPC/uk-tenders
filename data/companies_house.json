@@ -95927,6 +95927,23 @@
 "84120"
 ]
 },
+"coh:16322425": {
+"company_name": "IT DRONE AND SOFTWARE SERVICES LTD",
+"company_number": "16322425",
+"company_status": "active",
+"date_of_creation": "2025-03-17",
+"looked_up": "2026-12-05",
+"registered_office": {
+"address_line_1": "78a Wolverton Road",
+"country": "United Kingdom",
+"locality": "Bournemouth",
+"postal_code": "BH7 6HX"
+},
+"sic_codes": [
+"47410",
+"62020"
+]
+},
 "coh:16329367": {
 "company_name": "LB SYSTEMS ELECTRICAL LTD",
 "company_number": "16329367",
@@ -135068,6 +135085,23 @@
 },
 "sic_codes": [
 "62012",
+"62020"
+]
+},
+"name:it drone and software services": {
+"company_name": "IT DRONE AND SOFTWARE SERVICES LTD",
+"company_number": "16322425",
+"company_status": "active",
+"date_of_creation": "2025-03-17",
+"looked_up": "2026-12-05",
+"registered_office": {
+"address_line_1": "78a Wolverton Road",
+"country": "United Kingdom",
+"locality": "Bournemouth",
+"postal_code": "BH7 6HX"
+},
+"sic_codes": [
+"47410",
 "62020"
 ]
 },
