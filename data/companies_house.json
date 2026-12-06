@@ -9590,6 +9590,22 @@
 "43999"
 ]
 },
+"coh:01492224": {
+"company_name": "ZEEFAX LIMITED",
+"company_number": "01492224",
+"company_status": "active",
+"date_of_creation": "1980-04-21",
+"looked_up": "2026-12-06",
+"registered_office": {
+"address_line_1": "Zeefax House",
+"address_line_2": "320 King Street",
+"locality": "London",
+"postal_code": "W6 0RR"
+},
+"sic_codes": [
+"27120"
+]
+},
 "coh:01503799": {
 "company_name": "DNV SERVICES UK LIMITED",
 "company_number": "01503799",
@@ -161422,6 +161438,22 @@
 "name:zahirkhan pathan and anish vohra t a az bargains": {
 "looked_up": "2026-12-04",
 "not_found": true
+},
+"name:zeefax": {
+"company_name": "ZEEFAX LIMITED",
+"company_number": "01492224",
+"company_status": "active",
+"date_of_creation": "1980-04-21",
+"looked_up": "2026-12-06",
+"registered_office": {
+"address_line_1": "Zeefax House",
+"address_line_2": "320 King Street",
+"locality": "London",
+"postal_code": "W6 0RR"
+},
+"sic_codes": [
+"27120"
+]
 },
 "name:zeki research": {
 "company_name": "ZEKI RESEARCH LIMITED",
