@@ -276,6 +276,24 @@
 "22110"
 ]
 },
+"coh:00085529": {
+"company_name": "J.T.DOVE,LIMITED",
+"company_number": "00085529",
+"company_status": "active",
+"date_of_creation": "1905-08-08",
+"looked_up": "2026-12-07",
+"registered_office": {
+"address_line_1": "1 Riversdale Way",
+"address_line_2": "Newburn Haugh Industrial Estate",
+"locality": "Newcastle Upon Tyne",
+"postal_code": "NE15 8SF",
+"region": "Tyne & Wear"
+},
+"sic_codes": [
+"46130",
+"46740"
+]
+},
 "coh:00093792": {
 "company_name": "INTACT INSURANCE UK LIMITED",
 "company_number": "00093792",
@@ -18367,6 +18385,23 @@
 },
 "sic_codes": [
 "26600"
+]
+},
+"coh:02591237": {
+"company_name": "VIRGIN MEDIA LIMITED",
+"company_number": "02591237",
+"company_status": "active",
+"date_of_creation": "1991-03-13",
+"looked_up": "2026-12-07",
+"registered_office": {
+"address_line_1": "500 Brook Drive",
+"country": "United Kingdom",
+"locality": "Reading",
+"postal_code": "RG2 6UU"
+},
+"sic_codes": [
+"42220",
+"61100"
 ]
 },
 "coh:02593046": {
@@ -46934,6 +46969,24 @@
 "79909"
 ]
 },
+"coh:05845701": {
+"company_name": "IN-TEND LIMITED",
+"company_number": "05845701",
+"company_status": "active",
+"date_of_creation": "2006-06-14",
+"looked_up": "2026-12-07",
+"registered_office": {
+"address_line_1": "In-Tend House 74 High Street",
+"address_line_2": "Maltby",
+"country": "England",
+"locality": "Rotherham",
+"postal_code": "S66 7BN",
+"region": "South Yorkshire"
+},
+"sic_codes": [
+"62012"
+]
+},
 "coh:05846041": {
 "company_name": "OPTEGRA UK LIMITED",
 "company_number": "05846041",
@@ -61710,6 +61763,24 @@
 "62020"
 ]
 },
+"coh:08080044": {
+"company_name": "MAYFLOWER INNOVATION LIMITED",
+"company_number": "08080044",
+"company_status": "active",
+"date_of_creation": "2012-05-23",
+"looked_up": "2026-12-07",
+"registered_office": {
+"address_line_1": "1b Blackfriars House",
+"address_line_2": "Parsonage",
+"country": "England",
+"locality": "Manchester",
+"postal_code": "M3 2JA",
+"region": "Greater Manchester"
+},
+"sic_codes": [
+"74909"
+]
+},
 "coh:08080153": {
 "company_name": "FORCE CONTRACTS LTD",
 "company_number": "08080153",
@@ -65199,6 +65270,24 @@
 },
 "sic_codes": [
 "70229"
+]
+},
+"coh:08668484": {
+"company_name": "RIVER TELECOMMUNICATIONS LIMITED",
+"company_number": "08668484",
+"company_status": "active",
+"date_of_creation": "2013-08-29",
+"looked_up": "2026-12-07",
+"registered_office": {
+"address_line_1": "Unit 38 Redcliff Road",
+"address_line_2": "Melton Business Park",
+"country": "England",
+"locality": "North Ferriby",
+"postal_code": "HU14 3RS",
+"region": "East Yorkshire"
+},
+"sic_codes": [
+"82990"
 ]
 },
 "coh:08668845": {
@@ -76736,6 +76825,22 @@
 "32990"
 ]
 },
+"coh:10987194": {
+"company_name": "SULA INNOVATION LTD",
+"company_number": "10987194",
+"company_status": "active",
+"date_of_creation": "2017-09-28",
+"looked_up": "2026-12-07",
+"registered_office": {
+"address_line_1": "2 Boxhill Road",
+"country": "United Kingdom",
+"locality": "Abingdon",
+"postal_code": "OX14 2EU"
+},
+"sic_codes": [
+"74909"
+]
+},
 "coh:10988277": {
 "company_name": "THRIVE LEARNING LIMITED",
 "company_number": "10988277",
@@ -84067,6 +84172,23 @@
 "78109"
 ]
 },
+"coh:12579062": {
+"company_name": "FELTHAM AND BEDFONT PRIMARY CARE NETWORK LIMITED",
+"company_number": "12579062",
+"company_status": "active",
+"date_of_creation": "2020-04-29",
+"looked_up": "2026-12-07",
+"registered_office": {
+"address_line_1": "Charles Rippin And Turner, Middlesex House",
+"address_line_2": "130 College Road",
+"country": "England",
+"locality": "London",
+"postal_code": "HA1 1BQ"
+},
+"sic_codes": [
+"86210"
+]
+},
 "coh:12590740": {
 "company_name": "MB MEDICAL DEVICE CONSULTING LIMITED",
 "company_number": "12590740",
@@ -86002,6 +86124,23 @@
 "coh:1315556": {
 "looked_up": "2026-11-24",
 "not_found": true
+},
+"coh:13160464": {
+"company_name": "HEALTHCARE INNOVATION CONSORTIUM LTD",
+"company_number": "13160464",
+"company_status": "active",
+"date_of_creation": "2021-01-27",
+"looked_up": "2026-12-07",
+"registered_office": {
+"address_line_1": "117 Chestergate",
+"country": "England",
+"locality": "Macclesfield",
+"postal_code": "SK11 6DP",
+"region": "Cheshire"
+},
+"sic_codes": [
+"70229"
+]
 },
 "coh:13168076": {
 "company_name": "HALESTONE RESTORATION LTD",
@@ -89604,6 +89743,24 @@
 },
 "sic_codes": [
 "43210"
+]
+},
+"coh:14182020": {
+"company_name": "ANTHONY CONSULTING LIMITED",
+"company_number": "14182020",
+"company_status": "active",
+"date_of_creation": "2022-06-20",
+"looked_up": "2026-12-07",
+"registered_office": {
+"address_line_1": "Leatherline House",
+"address_line_2": "71 Narrow Lane",
+"country": "United Kingdom",
+"locality": "Aylestone Village",
+"postal_code": "LE2 8NA",
+"region": "Leicestershire"
+},
+"sic_codes": [
+"71122"
 ]
 },
 "coh:14182998": {
@@ -94815,6 +94972,24 @@
 "70229",
 "74909",
 "82990"
+]
+},
+"coh:15790407": {
+"company_name": "WONDERFUL WAY CARE LTD",
+"company_number": "15790407",
+"company_status": "active",
+"date_of_creation": "2024-06-20",
+"looked_up": "2026-12-07",
+"registered_office": {
+"address_line_1": "10 Martindale Close",
+"country": "United Kingdom",
+"locality": "Chesterfield",
+"postal_code": "S43 3TY",
+"region": "Derbyshire"
+},
+"sic_codes": [
+"87200",
+"87900"
 ]
 },
 "coh:15791914": {
@@ -109605,6 +109780,23 @@
 },
 "sic_codes": [
 "82990"
+]
+},
+"coh:SC513620": {
+"company_name": "PARAGON PROTECTION SYSTEMS LTD",
+"company_number": "SC513620",
+"company_status": "active",
+"date_of_creation": "2015-08-20",
+"looked_up": "2026-12-07",
+"registered_office": {
+"address_line_1": "The Steading Inchcoonans",
+"address_line_2": "Errol",
+"country": "Scotland",
+"locality": "Perth",
+"postal_code": "PH2 7RB"
+},
+"sic_codes": [
+"43120"
 ]
 },
 "coh:SC513875": {
@@ -132342,6 +132534,23 @@
 "86101"
 ]
 },
+"name:healthcare innovation consortium": {
+"company_name": "HEALTHCARE INNOVATION CONSORTIUM LTD",
+"company_number": "13160464",
+"company_status": "active",
+"date_of_creation": "2021-01-27",
+"looked_up": "2026-12-07",
+"registered_office": {
+"address_line_1": "117 Chestergate",
+"country": "England",
+"locality": "Macclesfield",
+"postal_code": "SK11 6DP",
+"region": "Cheshire"
+},
+"sic_codes": [
+"70229"
+]
+},
 "name:healthcare management trust": {
 "company_name": "THE HEALTHCARE MANAGEMENT TRUST",
 "company_number": "01932882",
@@ -137946,6 +138155,10 @@
 "sic_codes": [
 "62012"
 ]
+},
+"name:lauren vale consultancy": {
+"looked_up": "2026-12-07",
+"not_found": true
 },
 "name:lawrence vehicles daf lancashire": {
 "looked_up": "2026-11-26",
@@ -159326,6 +159539,23 @@
 "name:vip taxis": {
 "looked_up": "2026-11-23",
 "not_found": true
+},
+"name:virgin media": {
+"company_name": "VIRGIN MEDIA LIMITED",
+"company_number": "02591237",
+"company_status": "active",
+"date_of_creation": "1991-03-13",
+"looked_up": "2026-12-07",
+"registered_office": {
+"address_line_1": "500 Brook Drive",
+"country": "United Kingdom",
+"locality": "Reading",
+"postal_code": "RG2 6UU"
+},
+"sic_codes": [
+"42220",
+"61100"
+]
 },
 "name:virgin media business": {
 "company_name": "VIRGIN MEDIA BUSINESS LIMITED",
