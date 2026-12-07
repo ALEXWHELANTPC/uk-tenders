@@ -19997,6 +19997,25 @@
 "45310"
 ]
 },
+"coh:02690536": {
+"company_name": "FUTURE GARMENTS LIMITED",
+"company_number": "02690536",
+"company_status": "active",
+"date_of_creation": "1992-02-25",
+"looked_up": "2026-12-07",
+"registered_office": {
+"address_line_1": "Aqua House, Buttress Way",
+"address_line_2": "Smethwick",
+"locality": "Warley",
+"postal_code": "B66 3DL",
+"region": "West Midlands"
+},
+"sic_codes": [
+"14120",
+"46420",
+"47990"
+]
+},
 "coh:02695133": {
 "company_name": "OPUS BUSINESS SYSTEMS LIMITED",
 "company_number": "02695133",
@@ -83420,6 +83439,23 @@
 "41202"
 ]
 },
+"coh:11533858": {
+"company_name": "CORNERSTONE HEALTHCARE GROUP LTD",
+"company_number": "11533858",
+"company_status": "active",
+"date_of_creation": "2018-08-23",
+"looked_up": "2026-12-07",
+"registered_office": {
+"address_line_1": "Unit 2, First Floor, The Briars",
+"address_line_2": "Waterberry Drive",
+"country": "England",
+"locality": "Waterlooville",
+"postal_code": "PO7 7YH"
+},
+"sic_codes": [
+"64209"
+]
+},
 "coh:11535661": {
 "company_name": "ABTRACE LIMITED",
 "company_number": "11535661",
@@ -135824,6 +135860,25 @@
 },
 "sic_codes": [
 "47599"
+]
+},
+"name:future garments": {
+"company_name": "FUTURE GARMENTS LIMITED",
+"company_number": "02690536",
+"company_status": "active",
+"date_of_creation": "1992-02-25",
+"looked_up": "2026-12-07",
+"registered_office": {
+"address_line_1": "Aqua House, Buttress Way",
+"address_line_2": "Smethwick",
+"locality": "Warley",
+"postal_code": "B66 3DL",
+"region": "West Midlands"
+},
+"sic_codes": [
+"14120",
+"46420",
+"47990"
 ]
 },
 "name:future of london 2011": {
