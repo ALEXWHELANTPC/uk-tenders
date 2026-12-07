@@ -4342,6 +4342,24 @@
 "23990"
 ]
 },
+"coh:00782078": {
+"company_name": "J.HARPER & SONS(LEOMINSTER)LIMITED",
+"company_number": "00782078",
+"company_status": "active",
+"date_of_creation": "1963-11-25",
+"looked_up": "2026-12-07",
+"registered_office": {
+"address_line_1": "Units 1 & 2 Bevan Industrial Estate",
+"locality": "Brierley Hill",
+"postal_code": "DY5 3TF",
+"region": "West Midlands"
+},
+"sic_codes": [
+"41100",
+"41201",
+"41202"
+]
+},
 "coh:00786404": {
 "company_name": "LLOYD LIMITED",
 "company_number": "00786404",
@@ -11305,6 +11323,24 @@
 "41100",
 "47782",
 "68320"
+]
+},
+"coh:01721842": {
+"company_name": "STONBURY LIMITED",
+"company_number": "01721842",
+"company_status": "active",
+"date_of_creation": "1983-05-10",
+"looked_up": "2026-12-07",
+"registered_office": {
+"address_line_1": "Chawston House Chawston Lane",
+"address_line_2": "Chawston",
+"country": "England",
+"locality": "Bedford",
+"postal_code": "MK44 3BH",
+"region": "Bedfordshire"
+},
+"sic_codes": [
+"43999"
 ]
 },
 "coh:01726773": {
@@ -26355,6 +26391,23 @@
 },
 "sic_codes": [
 "71200"
+]
+},
+"coh:03298617": {
+"company_name": "AIR SALVAGE INTERNATIONAL LIMITED",
+"company_number": "03298617",
+"company_status": "active",
+"date_of_creation": "1997-01-02",
+"looked_up": "2026-12-07",
+"registered_office": {
+"address_line_1": "Hangar H1 Cotswold Airport",
+"address_line_2": "Kemble",
+"locality": "Cirencester",
+"postal_code": "GL7 6BA",
+"region": "Gloucestershire"
+},
+"sic_codes": [
+"51102"
 ]
 },
 "coh:03298975": {
@@ -48424,6 +48477,22 @@
 "86900"
 ]
 },
+"coh:05919011": {
+"company_name": "MOVEWRITE LIMITED",
+"company_number": "05919011",
+"company_status": "active",
+"date_of_creation": "2006-08-30",
+"looked_up": "2026-12-07",
+"registered_office": {
+"address_line_1": "21 Hunt Drive",
+"locality": "Melton Mowbray",
+"postal_code": "LE13 1PB",
+"region": "Leicestershire"
+},
+"sic_codes": [
+"62020"
+]
+},
 "coh:05928200": {
 "company_name": "SAYES SERVICE LIMITED",
 "company_number": "05928200",
@@ -49518,6 +49587,23 @@
 },
 "sic_codes": [
 "86900"
+]
+},
+"coh:06198366": {
+"company_name": "LABMODE LIMITED",
+"company_number": "06198366",
+"company_status": "active",
+"date_of_creation": "2007-04-02",
+"looked_up": "2026-12-07",
+"registered_office": {
+"address_line_1": "Unit 25 Dwight Road",
+"address_line_2": "Orbital 25 Business Park",
+"country": "England",
+"locality": "Watford",
+"postal_code": "WD18 9DA"
+},
+"sic_codes": [
+"74909"
 ]
 },
 "coh:06199277": {
@@ -54226,6 +54312,24 @@
 "32990"
 ]
 },
+"coh:06841310": {
+"company_name": "THE CURRICULUM FOUNDATION",
+"company_number": "06841310",
+"company_status": "active",
+"date_of_creation": "2009-03-10",
+"looked_up": "2026-12-07",
+"registered_office": {
+"address_line_1": "Unit 3 Ambrose House",
+"address_line_2": "Meteor Court, Barnett Way, Barnwood",
+"country": "United Kingdom",
+"locality": "Gloucester,",
+"postal_code": "GL4 3GG",
+"region": "Gloucestershire"
+},
+"sic_codes": [
+"85320"
+]
+},
 "coh:06841737": {
 "company_name": "GOVTECH SOLUTIONS LIMITED",
 "company_number": "06841737",
@@ -58842,6 +58946,25 @@
 "43342"
 ]
 },
+"coh:07449618": {
+"company_name": "GABLE HEALTHCARE SERVICES LIMITED",
+"company_number": "07449618",
+"company_status": "active",
+"date_of_creation": "2010-11-24",
+"looked_up": "2026-12-07",
+"registered_office": {
+"address_line_1": "Alfa House",
+"address_line_2": "Molesey Road",
+"locality": "Walton-On-Thames",
+"postal_code": "KT12 3PD",
+"region": "Surrey"
+},
+"sic_codes": [
+"55900",
+"86900",
+"88990"
+]
+},
 "coh:07456637": {
 "company_name": "SHAW CONSULTING LTD",
 "company_number": "07456637",
@@ -60597,6 +60720,22 @@
 "74901"
 ]
 },
+"coh:07716705": {
+"company_name": "SCIENCE DEVELOPMENTS LTD",
+"company_number": "07716705",
+"company_status": "active",
+"date_of_creation": "2011-07-25",
+"looked_up": "2026-12-07",
+"registered_office": {
+"address_line_1": "Flat 5, 36 Beverley Terrace",
+"country": "England",
+"locality": "North Shields",
+"postal_code": "NE30 4NU"
+},
+"sic_codes": [
+"70229"
+]
+},
 "coh:07717083": {
 "company_name": "MELLORS CATERING SERVICES LIMITED",
 "company_number": "07717083",
@@ -61401,6 +61540,23 @@
 },
 "sic_codes": [
 "53201"
+]
+},
+"coh:07848318": {
+"company_name": "MASTERNAUT LIMITED",
+"company_number": "07848318",
+"company_status": "active",
+"date_of_creation": "2011-11-15",
+"looked_up": "2026-12-07",
+"registered_office": {
+"address_line_1": "Priory Park Great North Road",
+"address_line_2": "Aberford",
+"locality": "Leeds",
+"postal_code": "LS25 3DF",
+"region": "West Yorkshire"
+},
+"sic_codes": [
+"62012"
 ]
 },
 "coh:07850018": {
@@ -70639,6 +70795,25 @@
 "85590"
 ]
 },
+"coh:09430671": {
+"company_name": "BLUELIGHTSDIGITAL LTD",
+"company_number": "09430671",
+"company_status": "active",
+"date_of_creation": "2015-02-10",
+"looked_up": "2026-12-07",
+"registered_office": {
+"address_line_1": "The Officers Mess Royston Road",
+"address_line_2": "Duxford",
+"care_of": "BUSINESS CENTRE",
+"country": "England",
+"locality": "Cambridge",
+"postal_code": "CB22 4QH"
+},
+"sic_codes": [
+"72190",
+"74909"
+]
+},
 "coh:09432720": {
 "company_name": "GJM SOUTHERN GROUP LTD",
 "company_number": "09432720",
@@ -75613,6 +75788,23 @@
 "43320"
 ]
 },
+"coh:10438075": {
+"company_name": "T-JUNCTION CHILDRENS SERVICES LTD",
+"company_number": "10438075",
+"company_status": "active",
+"date_of_creation": "2016-10-20",
+"looked_up": "2026-12-07",
+"registered_office": {
+"address_line_1": "27 The Pastures",
+"country": "England",
+"locality": "Narborough",
+"postal_code": "LE19 3DS",
+"region": "Leicestershire"
+},
+"sic_codes": [
+"87900"
+]
+},
 "coh:10439811": {
 "company_name": "DRLC LTD",
 "company_number": "10439811",
@@ -76318,6 +76510,23 @@
 },
 "sic_codes": [
 "62012"
+]
+},
+"coh:10592680": {
+"company_name": "HOMES 2 INSPIRE LIMITED",
+"company_number": "10592680",
+"company_status": "active",
+"date_of_creation": "2017-01-31",
+"looked_up": "2026-12-07",
+"registered_office": {
+"address_line_1": "Black Country House",
+"address_line_2": "Rounds Green Road",
+"country": "England",
+"locality": "Oldbury",
+"postal_code": "B69 2DG"
+},
+"sic_codes": [
+"87900"
 ]
 },
 "coh:10595798": {
@@ -90736,6 +90945,22 @@
 "41100"
 ]
 },
+"coh:14033176": {
+"company_name": "EZY GATWICK LTD",
+"company_number": "14033176",
+"company_status": "active",
+"date_of_creation": "2022-04-07",
+"looked_up": "2026-12-07",
+"registered_office": {
+"address_line_1": "55 Hollybush Road",
+"country": "England",
+"locality": "Crawley",
+"postal_code": "RH10 8ED"
+},
+"sic_codes": [
+"49390"
+]
+},
 "coh:14036557": {
 "company_name": "OSHEN LTD",
 "company_number": "14036557",
@@ -93898,6 +94123,23 @@
 "42910"
 ]
 },
+"coh:14883609": {
+"company_name": "BIOHELIX SOLUTIONS LIMITED",
+"company_number": "14883609",
+"company_status": "active",
+"date_of_creation": "2023-05-22",
+"looked_up": "2026-12-07",
+"registered_office": {
+"address_line_1": "Aston House",
+"address_line_2": "The Avenue",
+"country": "England",
+"locality": "Bishops Waltham",
+"postal_code": "SO32 1BN"
+},
+"sic_codes": [
+"74909"
+]
+},
 "coh:14885450": {
 "company_name": "REDFERN STUDIOS LIMITED",
 "company_number": "14885450",
@@ -95754,6 +95996,22 @@
 "84230"
 ]
 },
+"coh:15471987": {
+"company_name": "SAFEWAY CARS CRAWLEY LTD",
+"company_number": "15471987",
+"company_status": "active",
+"date_of_creation": "2024-02-07",
+"looked_up": "2026-12-07",
+"registered_office": {
+"address_line_1": "121 Ashdown Drive",
+"country": "England",
+"locality": "Crawley",
+"postal_code": "RH10 5EF"
+},
+"sic_codes": [
+"49320"
+]
+},
 "coh:15499573": {
 "company_name": "BMC PLASTERING AND DRYLINING LTD",
 "company_number": "15499573",
@@ -96201,6 +96459,23 @@
 "sic_codes": [
 "45112",
 "49390"
+]
+},
+"coh:15611851": {
+"company_name": "FOSSE CHILDREN SERVICES LIMITED",
+"company_number": "15611851",
+"company_status": "active",
+"date_of_creation": "2024-04-03",
+"looked_up": "2026-12-07",
+"registered_office": {
+"address_line_1": "59-61 Charlotte Street",
+"address_line_2": "St Paul's Square",
+"country": "United Kingdom",
+"locality": "Birmingham",
+"postal_code": "B3 1PX"
+},
+"sic_codes": [
+"87200"
 ]
 },
 "coh:15632903": {
@@ -97212,6 +97487,24 @@
 },
 "sic_codes": [
 "70229"
+]
+},
+"coh:16027671": {
+"company_name": "AGINCARE CHILDREN'S SERVICES LIMITED",
+"company_number": "16027671",
+"company_status": "active",
+"date_of_creation": "2024-10-18",
+"looked_up": "2026-12-07",
+"registered_office": {
+"address_line_1": "Agincare House Admiralty Buildings",
+"address_line_2": "Castletown",
+"locality": "Portland",
+"postal_code": "DT5 1BB",
+"region": "Dorset"
+},
+"sic_codes": [
+"87900",
+"88990"
 ]
 },
 "coh:16038466": {
@@ -124913,6 +125206,10 @@
 "registered_office": {},
 "sic_codes": []
 },
+"name:cranfield university school of management": {
+"looked_up": "2026-12-07",
+"not_found": true
+},
 "name:crawford scientific": {
 "company_name": "CRAWFORD SCIENTIFIC (UK) LTD",
 "company_number": "SC146235",
@@ -125420,6 +125717,24 @@
 },
 "sic_codes": [
 "49320"
+]
+},
+"name:curriculum foundation": {
+"company_name": "THE CURRICULUM FOUNDATION",
+"company_number": "06841310",
+"company_status": "active",
+"date_of_creation": "2009-03-10",
+"looked_up": "2026-12-07",
+"registered_office": {
+"address_line_1": "Unit 3 Ambrose House",
+"address_line_2": "Meteor Court, Barnett Way, Barnwood",
+"country": "United Kingdom",
+"locality": "Gloucester,",
+"postal_code": "GL4 3GG",
+"region": "Gloucestershire"
+},
+"sic_codes": [
+"85320"
 ]
 },
 "name:currie brown": {
@@ -129709,6 +130024,22 @@
 "name:eyespy products": {
 "looked_up": "2026-11-23",
 "not_found": true
+},
+"name:ezy gatwick": {
+"company_name": "EZY GATWICK LTD",
+"company_number": "14033176",
+"company_status": "active",
+"date_of_creation": "2022-04-07",
+"looked_up": "2026-12-07",
+"registered_office": {
+"address_line_1": "55 Hollybush Road",
+"country": "England",
+"locality": "Crawley",
+"postal_code": "RH10 8ED"
+},
+"sic_codes": [
+"49390"
+]
 },
 "name:f j chalke": {
 "company_name": "F.J. CHALKE LIMITED",
@@ -137835,6 +138166,24 @@
 "43320"
 ]
 },
+"name:j harper sons leominster": {
+"company_name": "J.HARPER & SONS(LEOMINSTER)LIMITED",
+"company_number": "00782078",
+"company_status": "active",
+"date_of_creation": "1963-11-25",
+"looked_up": "2026-12-07",
+"registered_office": {
+"address_line_1": "Units 1 & 2 Bevan Industrial Estate",
+"locality": "Brierley Hill",
+"postal_code": "DY5 3TF",
+"region": "West Midlands"
+},
+"sic_codes": [
+"41100",
+"41201",
+"41202"
+]
+},
 "name:j k contracts": {
 "company_name": "J & K CONTRACTS LIMITED",
 "company_number": "NI622146",
@@ -142626,6 +142975,23 @@
 "looked_up": "2026-12-02",
 "not_found": true
 },
+"name:masternaut": {
+"company_name": "MASTERNAUT LIMITED",
+"company_number": "07848318",
+"company_status": "active",
+"date_of_creation": "2011-11-15",
+"looked_up": "2026-12-07",
+"registered_office": {
+"address_line_1": "Priory Park Great North Road",
+"address_line_2": "Aberford",
+"locality": "Leeds",
+"postal_code": "LS25 3DF",
+"region": "West Yorkshire"
+},
+"sic_codes": [
+"62012"
+]
+},
 "name:mathys and squire": {
 "looked_up": "2026-12-03",
 "not_found": true
@@ -144649,6 +145015,10 @@
 "64209"
 ]
 },
+"name:mr ansar akbar": {
+"looked_up": "2026-12-07",
+"not_found": true
+},
 "name:mrc holland": {
 "looked_up": "2026-11-23",
 "not_found": true
@@ -146106,6 +146476,10 @@
 "sic_codes": [
 "43999"
 ]
+},
+"name:nikon branch of nikon europe bv": {
+"looked_up": "2026-12-07",
+"not_found": true
 },
 "name:nilfisk": {
 "company_name": "NILFISK LTD.",
@@ -148488,6 +148862,10 @@
 "sic_codes": [
 "62020"
 ]
+},
+"name:paul moorhead": {
+"looked_up": "2026-12-07",
+"not_found": true
 },
 "name:paul walke technology consultancy": {
 "looked_up": "2026-11-27",
@@ -153690,6 +154068,22 @@
 "94990"
 ]
 },
+"name:safeway cars crawley": {
+"company_name": "SAFEWAY CARS CRAWLEY LTD",
+"company_number": "15471987",
+"company_status": "active",
+"date_of_creation": "2024-02-07",
+"looked_up": "2026-12-07",
+"registered_office": {
+"address_line_1": "121 Ashdown Drive",
+"country": "England",
+"locality": "Crawley",
+"postal_code": "RH10 5EF"
+},
+"sic_codes": [
+"49320"
+]
+},
 "name:safpro industrial supply": {
 "looked_up": "2026-11-23",
 "not_found": true
@@ -157222,6 +157616,24 @@
 },
 "sic_codes": [
 "29201"
+]
+},
+"name:stonbury": {
+"company_name": "STONBURY LIMITED",
+"company_number": "01721842",
+"company_status": "active",
+"date_of_creation": "1983-05-10",
+"looked_up": "2026-12-07",
+"registered_office": {
+"address_line_1": "Chawston House Chawston Lane",
+"address_line_2": "Chawston",
+"country": "England",
+"locality": "Bedford",
+"postal_code": "MK44 3BH",
+"region": "Bedfordshire"
+},
+"sic_codes": [
+"43999"
 ]
 },
 "name:stonehouse building contractors": {
@@ -161816,6 +162228,10 @@
 "74909"
 ]
 },
+"name:vernacare": {
+"looked_up": "2026-12-07",
+"not_found": true
+},
 "name:vernacare international": {
 "company_name": "VERNACARE INTERNATIONAL LIMITED",
 "company_number": "06449040",
@@ -163921,6 +164337,10 @@
 "sic_codes": [
 "71122"
 ]
+},
+"name:wsp and ireland": {
+"looked_up": "2026-12-07",
+"not_found": true
 },
 "name:www reed com learning": {
 "looked_up": "2026-11-23",
