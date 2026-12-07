@@ -419,6 +419,22 @@
 "45310"
 ]
 },
+"coh:00115834": {
+"company_name": "LEGRAND ELECTRIC LIMITED",
+"company_number": "00115834",
+"company_status": "active",
+"date_of_creation": "1911-05-16",
+"looked_up": "2026-12-07",
+"registered_office": {
+"address_line_1": "Great King Street North",
+"address_line_2": "Birmingham",
+"postal_code": "B19 2LF"
+},
+"sic_codes": [
+"25610",
+"27900"
+]
+},
 "coh:00119006": {
 "company_name": "NOVARTIS PHARMACEUTICALS UK LIMITED",
 "company_number": "00119006",
@@ -7188,6 +7204,10 @@
 "41201"
 ]
 },
+"coh:0114716": {
+"looked_up": "2026-12-07",
+"not_found": true
+},
 "coh:01147167": {
 "company_name": "EXPLEO UK LIMITED",
 "company_number": "01147167",
@@ -10768,7 +10788,7 @@
 "company_number": "01647362",
 "company_status": "active",
 "date_of_creation": "1982-06-29",
-"looked_up": "2026-11-24",
+"looked_up": "2026-12-07",
 "registered_office": {
 "address_line_1": "Merchant House, Binley Business Park",
 "address_line_2": "Harry Weston Road",
@@ -11667,6 +11687,22 @@
 },
 "sic_codes": [
 "42990"
+]
+},
+"coh:01751156": {
+"company_name": "CONJAY COLLECTORS AMMUNITION CO. LIMITED",
+"company_number": "01751156",
+"company_status": "active",
+"date_of_creation": "1983-09-08",
+"looked_up": "2026-12-07",
+"registered_office": {
+"address_line_1": "Brentmead House",
+"address_line_2": "Britannia Road",
+"locality": "London",
+"postal_code": "N12 9RU"
+},
+"sic_codes": [
+"47990"
 ]
 },
 "coh:01752393": {
@@ -19706,6 +19742,21 @@
 "46439"
 ]
 },
+"coh:02668971": {
+"company_name": "BLACKBURN WITH DARWEN COUNCIL FOR VOLUNTARY SERVICE",
+"company_number": "02668971",
+"company_status": "active",
+"date_of_creation": "1991-12-06",
+"looked_up": "2026-12-07",
+"registered_office": {
+"address_line_1": "Boulevard Centre - 45 Railway Road",
+"locality": "Blackburn",
+"postal_code": "BB1 1EZ"
+},
+"sic_codes": [
+"94990"
+]
+},
 "coh:02672522": {
 "company_name": "TECHNICAL TEXTILE SERVICES LIMITED",
 "company_number": "02672522",
@@ -25048,6 +25099,23 @@
 },
 "sic_codes": [
 "82990"
+]
+},
+"coh:03144957": {
+"company_name": "SGH CIVILS AND SURFACING LIMITED",
+"company_number": "03144957",
+"company_status": "active",
+"date_of_creation": "1996-01-11",
+"looked_up": "2026-12-07",
+"registered_office": {
+"address_line_1": "Unit 1 Pitman Road",
+"address_line_2": "Denaby Main",
+"country": "England",
+"locality": "Doncaster",
+"postal_code": "DN12 4LJ"
+},
+"sic_codes": [
+"42990"
 ]
 },
 "coh:03147253": {
@@ -35799,6 +35867,23 @@
 "63110"
 ]
 },
+"coh:04163300": {
+"company_name": "TRIBAL EDUCATION LIMITED",
+"company_number": "04163300",
+"company_status": "active",
+"date_of_creation": "2001-02-20",
+"looked_up": "2026-12-07",
+"registered_office": {
+"address_line_1": "St Mary’S Court",
+"address_line_2": "55 St. Marys Road",
+"country": "United Kingdom",
+"locality": "Sheffield",
+"postal_code": "S2 4AN"
+},
+"sic_codes": [
+"85600"
+]
+},
 "coh:04168225": {
 "company_name": "CERTAS ENERGY UK LIMITED",
 "company_number": "04168225",
@@ -37843,6 +37928,23 @@
 "sic_codes": [
 "81299",
 "82990"
+]
+},
+"coh:04396524": {
+"company_name": "M J GRANGER GROUNDS MAINTENANCE LIMITED",
+"company_number": "04396524",
+"company_status": "active",
+"date_of_creation": "2002-03-18",
+"looked_up": "2026-12-07",
+"registered_office": {
+"address_line_1": "52 Church Street",
+"address_line_2": "Shillington",
+"locality": "Hitchin",
+"postal_code": "SG5 3LJ",
+"region": "Hertfordshire"
+},
+"sic_codes": [
+"81300"
 ]
 },
 "coh:04397169": {
@@ -42969,6 +43071,24 @@
 "87900"
 ]
 },
+"coh:05026641": {
+"company_name": "PHX TRAINING LIMITED",
+"company_number": "05026641",
+"company_status": "active",
+"date_of_creation": "2004-01-27",
+"looked_up": "2026-12-07",
+"registered_office": {
+"address_line_1": "Phx Training Ltd Hq,Units 11-15 Enterprise Centre",
+"address_line_2": "291-301 Lytham Road",
+"country": "England",
+"locality": "Blackpool",
+"postal_code": "FY4 1EW",
+"region": "Lancashire"
+},
+"sic_codes": [
+"85590"
+]
+},
 "coh:05028349": {
 "company_name": "MECHON LIMITED",
 "company_number": "05028349",
@@ -45008,6 +45128,22 @@
 "43210"
 ]
 },
+"coh:05310211": {
+"company_name": "TRANSPORT TRAINING ACADEMY LIMITED",
+"company_number": "05310211",
+"company_status": "active",
+"date_of_creation": "2004-12-10",
+"looked_up": "2026-12-07",
+"registered_office": {
+"address_line_1": "Academy House 255 Gloucester Street",
+"address_line_2": "Atherton",
+"locality": "Manchester",
+"postal_code": "M46 0JD"
+},
+"sic_codes": [
+"82990"
+]
+},
 "coh:05310718": {
 "company_name": "THURLOW NUNN STANDEN LIMITED",
 "company_number": "05310718",
@@ -46669,6 +46805,23 @@
 "sic_codes": [
 "80100",
 "82990"
+]
+},
+"coh:05523782": {
+"company_name": "HYBRID TECHNICAL SERVICES LIMITED",
+"company_number": "05523782",
+"company_status": "active",
+"date_of_creation": "2005-08-01",
+"looked_up": "2026-12-07",
+"registered_office": {
+"address_line_1": "Unit 3 Heysham Road",
+"country": "United Kingdom",
+"locality": "Bootle",
+"postal_code": "L30 6UR",
+"region": "Merseyside"
+},
+"sic_codes": [
+"85590"
 ]
 },
 "coh:05524406": {
@@ -59450,6 +59603,24 @@
 "70229"
 ]
 },
+"coh:07369351": {
+"company_name": "GROUNDWATER SCIENCE LTD",
+"company_number": "07369351",
+"company_status": "active",
+"date_of_creation": "2010-09-08",
+"looked_up": "2026-12-07",
+"registered_office": {
+"address_line_1": "Windsor House",
+"address_line_2": "Windsor Place",
+"country": "United Kingdom",
+"locality": "Shrewsbury",
+"postal_code": "SY1 2BY"
+},
+"sic_codes": [
+"74901",
+"74909"
+]
+},
 "coh:07371020": {
 "company_name": "GSCI CONSULTANTS LIMITED",
 "company_number": "07371020",
@@ -66517,6 +66688,24 @@
 "70229"
 ]
 },
+"coh:08442069": {
+"company_name": "SB SKILLS SOLUTIONS LTD",
+"company_number": "08442069",
+"company_status": "active",
+"date_of_creation": "2013-03-13",
+"looked_up": "2026-12-07",
+"registered_office": {
+"address_line_1": "Unit 4c Selby Place",
+"address_line_2": "Stanley Industrial Estate",
+"country": "England",
+"locality": "Skelmersdale",
+"postal_code": "WN8 8EF",
+"region": "Lancashire"
+},
+"sic_codes": [
+"85320"
+]
+},
 "coh:08442755": {
 "company_name": "AURORA ENERGY RESEARCH LIMITED",
 "company_number": "08442755",
@@ -72219,6 +72408,23 @@
 "43220"
 ]
 },
+"coh:09408979": {
+"company_name": "HP INC UK LIMITED",
+"company_number": "09408979",
+"company_status": "active",
+"date_of_creation": "2015-01-27",
+"looked_up": "2026-12-07",
+"registered_office": {
+"address_line_1": "Earley West",
+"address_line_2": "300 Thames Valley Park Drive",
+"country": "United Kingdom",
+"locality": "Reading",
+"postal_code": "RG6 1PT"
+},
+"sic_codes": [
+"26200"
+]
+},
 "coh:09409861": {
 "company_name": "BROMLEY GP ALLIANCE LIMITED",
 "company_number": "09409861",
@@ -77654,6 +77860,23 @@
 },
 "sic_codes": [
 "62012"
+]
+},
+"coh:10441882": {
+"company_name": "COMMUNITY LINKS TRAINING & ENTERPRISE LTD",
+"company_number": "10441882",
+"company_status": "active",
+"date_of_creation": "2016-10-24",
+"looked_up": "2026-12-07",
+"registered_office": {
+"address_line_1": "The Meadows Holmeswood Road",
+"address_line_2": "Rufford",
+"country": "England",
+"locality": "Ormskirk",
+"postal_code": "L40 1UA"
+},
+"sic_codes": [
+"82990"
 ]
 },
 "coh:10442035": {
@@ -84279,6 +84502,26 @@
 },
 "sic_codes": [
 "71111"
+]
+},
+"coh:11773049": {
+"company_name": "AUSTIN-SMITH:LORD LIMITED",
+"company_number": "11773049",
+"company_status": "active",
+"date_of_creation": "2019-01-17",
+"looked_up": "2026-12-07",
+"registered_office": {
+"address_line_1": "Suite 22a Port Of Liverpool Building",
+"address_line_2": "Pier Head",
+"country": "England",
+"locality": "Liverpool",
+"postal_code": "L3 1BY"
+},
+"sic_codes": [
+"71111",
+"71112",
+"74100",
+"74909"
 ]
 },
 "coh:11773955": {
@@ -97007,6 +97250,22 @@
 "70229"
 ]
 },
+"coh:15010427": {
+"company_name": "LOCAL EXPRESS CABS LTD",
+"company_number": "15010427",
+"company_status": "active",
+"date_of_creation": "2023-07-18",
+"looked_up": "2026-12-07",
+"registered_office": {
+"address_line_1": "14 Pembroke Close",
+"country": "England",
+"locality": "Ipswich",
+"postal_code": "IP2 8PD"
+},
+"sic_codes": [
+"49320"
+]
+},
 "coh:15010430": {
 "company_name": "WOODALL-NICHOLSON LTD",
 "company_number": "15010430",
@@ -97464,6 +97723,22 @@
 },
 "sic_codes": [
 "70229"
+]
+},
+"coh:15146224": {
+"company_name": "ANT TRAVEL LIMITED",
+"company_number": "15146224",
+"company_status": "active",
+"date_of_creation": "2023-09-18",
+"looked_up": "2026-12-07",
+"registered_office": {
+"address_line_1": "10 Sutton Close",
+"country": "England",
+"locality": "Bury St. Edmunds",
+"postal_code": "IP32 7EP"
+},
+"sic_codes": [
+"49320"
 ]
 },
 "coh:15156810": {
@@ -102875,6 +103150,23 @@
 },
 "sic_codes": [
 "72200"
+]
+},
+"coh:17398796": {
+"company_name": "GLOBALRADPATH LIMITED",
+"company_number": "17398796",
+"company_status": "active",
+"date_of_creation": "2026-08-13",
+"looked_up": "2026-12-07",
+"registered_office": {
+"address_line_1": "6 Wellesley Court",
+"address_line_2": "Maida Vale",
+"country": "England",
+"locality": "London",
+"postal_code": "W9 1RG"
+},
+"sic_codes": [
+"86900"
 ]
 },
 "coh:17430224": {
@@ -111601,6 +111893,24 @@
 "74909"
 ]
 },
+"coh:SC216070": {
+"company_name": "STORM (ID) LTD.",
+"company_number": "SC216070",
+"company_status": "active",
+"date_of_creation": "2001-02-22",
+"looked_up": "2026-12-07",
+"registered_office": {
+"address_line_1": "Leith Assembly Rooms",
+"address_line_2": "43 Constitution Street",
+"locality": "Edinburgh",
+"postal_code": "EH6 7BG"
+},
+"sic_codes": [
+"62012",
+"62020",
+"62090"
+]
+},
 "coh:SC216426": {
 "company_name": "BLUESKY EXPERIENCES LTD",
 "company_number": "SC216426",
@@ -114875,6 +115185,23 @@
 "49320"
 ]
 },
+"coh:SC568615": {
+"company_name": "MICHAEL RAMAGE FORESTRY LTD",
+"company_number": "SC568615",
+"company_status": "active",
+"date_of_creation": "2017-06-13",
+"looked_up": "2026-12-07",
+"registered_office": {
+"address_line_1": "47-49 The Square",
+"country": "United Kingdom",
+"locality": "Kelso",
+"postal_code": "TD5 7HW",
+"region": "Roxburghshire"
+},
+"sic_codes": [
+"02400"
+]
+},
 "coh:SC573233": {
 "company_name": "LIGHT & ENERGY DISTRIBUTION LIMITED",
 "company_number": "SC573233",
@@ -114995,6 +115322,22 @@
 },
 "sic_codes": [
 "93199"
+]
+},
+"coh:SC590104": {
+"company_name": "MCCONNACHIE LAND & FORESTRY SERVICES LTD",
+"company_number": "SC590104",
+"company_status": "active",
+"date_of_creation": "2018-02-28",
+"looked_up": "2026-12-07",
+"registered_office": {
+"address_line_1": "55-57 West High Street",
+"country": "Scotland",
+"locality": "Inverurie",
+"postal_code": "AB51 3QQ"
+},
+"sic_codes": [
+"02100"
 ]
 },
 "coh:SC592928": {
@@ -115859,6 +116202,23 @@
 "39000"
 ]
 },
+"coh:SC841576": {
+"company_name": "MYBINS LTD",
+"company_number": "SC841576",
+"company_status": "active",
+"date_of_creation": "2025-03-17",
+"looked_up": "2026-12-07",
+"registered_office": {
+"address_line_1": "Albion House",
+"address_line_2": "1 Damside",
+"country": "United Kingdom",
+"locality": "Ayr",
+"postal_code": "KA8 8ER"
+},
+"sic_codes": [
+"62090"
+]
+},
 "coh:SC847891": {
 "company_name": "CHEMICAL INJECTION UTILITIES LIMITED",
 "company_number": "SC847891",
@@ -116431,6 +116791,10 @@
 "sic_codes": [
 "43210"
 ]
+},
+"name:a k cars": {
+"looked_up": "2026-12-07",
+"not_found": true
 },
 "name:a n wallis": {
 "company_name": "A N WALLIS & COMPANY LIMITED",
@@ -119419,6 +119783,22 @@
 "70229"
 ]
 },
+"name:ant travel": {
+"company_name": "ANT TRAVEL LIMITED",
+"company_number": "15146224",
+"company_status": "active",
+"date_of_creation": "2023-09-18",
+"looked_up": "2026-12-07",
+"registered_office": {
+"address_line_1": "10 Sutton Close",
+"country": "England",
+"locality": "Bury St. Edmunds",
+"postal_code": "IP32 7EP"
+},
+"sic_codes": [
+"49320"
+]
+},
 "name:anthony bush": {
 "looked_up": "2026-11-24",
 "not_found": true
@@ -120793,6 +121173,26 @@
 "name:aussiz education and training": {
 "looked_up": "2026-12-07",
 "not_found": true
+},
+"name:austin smith lord": {
+"company_name": "AUSTIN-SMITH:LORD LIMITED",
+"company_number": "11773049",
+"company_status": "active",
+"date_of_creation": "2019-01-17",
+"looked_up": "2026-12-07",
+"registered_office": {
+"address_line_1": "Suite 22a Port Of Liverpool Building",
+"address_line_2": "Pier Head",
+"country": "England",
+"locality": "Liverpool",
+"postal_code": "L3 1BY"
+},
+"sic_codes": [
+"71111",
+"71112",
+"74100",
+"74909"
+]
 },
 "name:austral education group": {
 "looked_up": "2026-11-23",
@@ -124008,6 +124408,10 @@
 "sic_codes": [
 "56290"
 ]
+},
+"name:burnley college": {
+"looked_up": "2026-12-07",
+"not_found": true
 },
 "name:burns construction aberdeen": {
 "company_name": "BURNS CONSTRUCTION (ABERDEEN) LIMITED",
@@ -127528,6 +127932,22 @@
 },
 "sic_codes": [
 "72110"
+]
+},
+"name:conjay collectors ammunition": {
+"company_name": "CONJAY COLLECTORS AMMUNITION CO. LIMITED",
+"company_number": "01751156",
+"company_status": "active",
+"date_of_creation": "1983-09-08",
+"looked_up": "2026-12-07",
+"registered_office": {
+"address_line_1": "Brentmead House",
+"address_line_2": "Britannia Road",
+"locality": "London",
+"postal_code": "N12 9RU"
+},
+"sic_codes": [
+"47990"
 ]
 },
 "name:conlon construction": {
@@ -137097,6 +137517,24 @@
 "82990"
 ]
 },
+"name:groundwater science": {
+"company_name": "GROUNDWATER SCIENCE LTD",
+"company_number": "07369351",
+"company_status": "active",
+"date_of_creation": "2010-09-08",
+"looked_up": "2026-12-07",
+"registered_office": {
+"address_line_1": "Windsor House",
+"address_line_2": "Windsor Place",
+"country": "United Kingdom",
+"locality": "Shrewsbury",
+"postal_code": "SY1 2BY"
+},
+"sic_codes": [
+"74901",
+"74909"
+]
+},
 "name:groundwork london": {
 "company_name": "GROUNDWORK LONDON",
 "company_number": "04212532",
@@ -139523,6 +139961,23 @@
 "62012"
 ]
 },
+"name:hp": {
+"company_name": "HP INC UK LIMITED",
+"company_number": "09408979",
+"company_status": "active",
+"date_of_creation": "2015-01-27",
+"looked_up": "2026-12-07",
+"registered_office": {
+"address_line_1": "Earley West",
+"address_line_2": "300 Thames Valley Park Drive",
+"country": "United Kingdom",
+"locality": "Reading",
+"postal_code": "RG6 1PT"
+},
+"sic_codes": [
+"26200"
+]
+},
 "name:hp architects": {
 "company_name": "HP ARCHITECTS LIMITED",
 "company_number": "08686051",
@@ -140169,6 +140624,10 @@
 },
 "name:iff research": {
 "looked_up": "2026-11-23",
+"not_found": true
+},
+"name:ifs canda": {
+"looked_up": "2026-12-07",
 "not_found": true
 },
 "name:ifs ultimo": {
@@ -145100,6 +145559,22 @@
 "62090"
 ]
 },
+"name:local express cabs": {
+"company_name": "LOCAL EXPRESS CABS LTD",
+"company_number": "15010427",
+"company_status": "active",
+"date_of_creation": "2023-07-18",
+"looked_up": "2026-12-07",
+"registered_office": {
+"address_line_1": "14 Pembroke Close",
+"country": "England",
+"locality": "Ipswich",
+"postal_code": "IP2 8PD"
+},
+"sic_codes": [
+"49320"
+]
+},
 "name:local partnerships": {
 "company_name": "LOCAL PARTNERSHIPS LLP",
 "company_number": "OC346845",
@@ -145643,6 +146118,23 @@
 },
 "sic_codes": [
 "74902"
+]
+},
+"name:m j granger grounds maintenance": {
+"company_name": "M J GRANGER GROUNDS MAINTENANCE LIMITED",
+"company_number": "04396524",
+"company_status": "active",
+"date_of_creation": "2002-03-18",
+"looked_up": "2026-12-07",
+"registered_office": {
+"address_line_1": "52 Church Street",
+"address_line_2": "Shillington",
+"locality": "Hitchin",
+"postal_code": "SG5 3LJ",
+"region": "Hertfordshire"
+},
+"sic_codes": [
+"81300"
 ]
 },
 "name:m j t davies demolition group": {
@@ -146626,6 +147118,22 @@
 "sic_codes": [
 "42990",
 "43390"
+]
+},
+"name:mcconnachie land forestry services": {
+"company_name": "MCCONNACHIE LAND & FORESTRY SERVICES LTD",
+"company_number": "SC590104",
+"company_status": "active",
+"date_of_creation": "2018-02-28",
+"looked_up": "2026-12-07",
+"registered_office": {
+"address_line_1": "55-57 West High Street",
+"country": "Scotland",
+"locality": "Inverurie",
+"postal_code": "AB51 3QQ"
+},
+"sic_codes": [
+"02100"
 ]
 },
 "name:mcconnell": {
@@ -147643,6 +148151,23 @@
 },
 "sic_codes": [
 "78109"
+]
+},
+"name:michael ramage forestry": {
+"company_name": "MICHAEL RAMAGE FORESTRY LTD",
+"company_number": "SC568615",
+"company_status": "active",
+"date_of_creation": "2017-06-13",
+"looked_up": "2026-12-07",
+"registered_office": {
+"address_line_1": "47-49 The Square",
+"country": "United Kingdom",
+"locality": "Kelso",
+"postal_code": "TD5 7HW",
+"region": "Roxburghshire"
+},
+"sic_codes": [
+"02400"
 ]
 },
 "name:michelin tyre public": {
@@ -148723,6 +149248,23 @@
 "sic_codes": [
 "46900",
 "47910"
+]
+},
+"name:mybins": {
+"company_name": "MYBINS LTD",
+"company_number": "SC841576",
+"company_status": "active",
+"date_of_creation": "2025-03-17",
+"looked_up": "2026-12-07",
+"registered_office": {
+"address_line_1": "Albion House",
+"address_line_2": "1 Damside",
+"country": "United Kingdom",
+"locality": "Ayr",
+"postal_code": "KA8 8ER"
+},
+"sic_codes": [
+"62090"
 ]
 },
 "name:myerscough college": {
@@ -159761,6 +160303,10 @@
 "08110"
 ]
 },
+"name:sm foresty": {
+"looked_up": "2026-12-07",
+"not_found": true
+},
 "name:smart information technologies": {
 "company_name": "SMART INFORMATION TECHNOLOGIES LIMITED",
 "company_number": "07142010",
@@ -161194,6 +161740,23 @@
 "96090"
 ]
 },
+"name:stark building materials": {
+"company_name": "STARK BUILDING MATERIALS UK LIMITED",
+"company_number": "01647362",
+"company_status": "active",
+"date_of_creation": "1982-06-29",
+"looked_up": "2026-12-07",
+"registered_office": {
+"address_line_1": "Merchant House, Binley Business Park",
+"address_line_2": "Harry Weston Road",
+"country": "England",
+"locality": "Coventry",
+"postal_code": "CV3 2TT"
+},
+"sic_codes": [
+"46730"
+]
+},
 "name:stark software international": {
 "company_name": "STARK SOFTWARE INTERNATIONAL LTD.",
 "company_number": "02911704",
@@ -161607,6 +162170,24 @@
 "sic_codes": [
 "25990",
 "46900"
+]
+},
+"name:storm id": {
+"company_name": "STORM (ID) LTD.",
+"company_number": "SC216070",
+"company_status": "active",
+"date_of_creation": "2001-02-22",
+"looked_up": "2026-12-07",
+"registered_office": {
+"address_line_1": "Leith Assembly Rooms",
+"address_line_2": "43 Constitution Street",
+"locality": "Edinburgh",
+"postal_code": "EH6 7BG"
+},
+"sic_codes": [
+"62012",
+"62020",
+"62090"
 ]
 },
 "name:stormnet media": {
