@@ -20287,6 +20287,23 @@
 "63990"
 ]
 },
+"coh:02720809": {
+"company_name": "EVERSHOLT RAIL LEASING LIMITED",
+"company_number": "02720809",
+"company_status": "active",
+"date_of_creation": "1992-06-05",
+"looked_up": "2026-12-07",
+"registered_office": {
+"address_line_1": "First Floor Chancery House",
+"address_line_2": "53-64 Chancery Lane",
+"country": "England",
+"locality": "London",
+"postal_code": "WC2A 1QS"
+},
+"sic_codes": [
+"64910"
+]
+},
 "coh:02722343": {
 "company_name": "HOLOGIC LTD.",
 "company_number": "02722343",
@@ -35588,6 +35605,22 @@
 },
 "sic_codes": [
 "46190"
+]
+},
+"coh:04152366": {
+"company_name": "DAWKES & CO LIMITED",
+"company_number": "04152366",
+"company_status": "active",
+"date_of_creation": "2001-02-01",
+"looked_up": "2026-12-07",
+"registered_office": {
+"address_line_1": "1 Astonfields Road",
+"country": "England",
+"locality": "Stafford",
+"postal_code": "ST16 3UF"
+},
+"sic_codes": [
+"42990"
 ]
 },
 "coh:04153928": {
@@ -103607,6 +103640,10 @@
 },
 "coh:4050972": {
 "looked_up": "2026-11-26",
+"not_found": true
+},
+"coh:4118020": {
+"looked_up": "2026-12-07",
 "not_found": true
 },
 "coh:4169879": {
