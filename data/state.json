@@ -1,8 +1,8 @@
 {
   "sources": {
     "contracts_finder": {
-      "last_success": "2026-12-08T18:15:19",
-      "covered_to": "2026-12-08T18:15:19",
+      "last_success": "2026-12-08T19:15:16",
+      "covered_to": "2026-12-08T19:15:16",
       "last_failure": "2026-12-04T11:15:15"
     },
     "public_contracts_scotland": {
@@ -10,32 +10,24 @@
       "covered_to": "2026-12-08T18:15:19"
     },
     "sell2wales": {
-      "last_failure": "2026-12-08T18:15:19"
+      "last_failure": "2026-12-08T19:15:16"
     },
     "find_a_tender": {
-      "last_success": "2026-12-08T18:15:19",
-      "covered_to": "2026-12-08T18:15:19",
+      "last_success": "2026-12-08T19:15:16",
+      "covered_to": "2026-12-08T19:15:16",
       "last_failure": "2026-12-04T16:15:15"
     }
   },
-  "last_run": "2026-12-08T18:15:19",
+  "last_run": "2026-12-08T19:15:16",
   "last_totals": {
     "Contracts Finder": {
       "pages": 1,
       "errors": 0,
-      "releases": 20,
-      "new": 6,
+      "releases": 6,
+      "new": 0,
       "updated": 0,
       "partial": false,
-      "covered_to": "2026-12-08T18:15:19"
-    },
-    "Public Contracts Scotland": {
-      "pages": 17,
-      "errors": 0,
-      "releases": 180,
-      "new": 122,
-      "updated": 0,
-      "partial": false
+      "covered_to": "2026-12-08T19:15:16"
     },
     "Sell2Wales": {
       "pages": 0,
@@ -48,16 +40,16 @@
     "Find a Tender": {
       "pages": 1,
       "errors": 0,
-      "releases": 76,
-      "new": 0,
+      "releases": 38,
+      "new": 29,
       "updated": 0,
       "partial": false,
-      "covered_to": "2026-12-08T18:15:19"
+      "covered_to": "2026-12-08T19:15:16"
     }
   },
   "last_portal": {
     "enabled": true,
-    "notices": 128,
+    "notices": 29,
     "profiles": 35,
     "matches": 1
   }
