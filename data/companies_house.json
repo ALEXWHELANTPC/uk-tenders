@@ -5991,6 +5991,22 @@
 "58142"
 ]
 },
+"coh:01018220": {
+"company_name": "ROLAND HILL (PARSONBY) LIMITED",
+"company_number": "01018220",
+"company_status": "active",
+"date_of_creation": "1971-07-20",
+"looked_up": "2026-12-08",
+"registered_office": {
+"address_line_1": "Brayton Domain",
+"address_line_2": "Aspatria",
+"locality": "Wigton",
+"postal_code": "CA7 2BD"
+},
+"sic_codes": [
+"42990"
+]
+},
 "coh:01019263": {
 "company_name": "DURHAM WILDLIFE TRUST",
 "company_number": "01019263",
@@ -22806,6 +22822,26 @@
 "86900"
 ]
 },
+"coh:02916087": {
+"company_name": "ACUMEN WASTE SERVICES LIMITED",
+"company_number": "02916087",
+"company_status": "active",
+"date_of_creation": "1994-04-06",
+"looked_up": "2026-12-08",
+"registered_office": {
+"address_line_1": "Acumen House",
+"address_line_2": "Headlands Lane",
+"locality": "Knottingley",
+"postal_code": "WF11 0LA",
+"region": "West Yorkshire"
+},
+"sic_codes": [
+"38110",
+"38120",
+"39000",
+"49410"
+]
+},
 "coh:02917405": {
 "company_name": "NORTHERN COMMUNITY CARE LINE LIMITED",
 "company_number": "02917405",
@@ -23865,6 +23901,24 @@
 "52219",
 "71129",
 "84110"
+]
+},
+"coh:02996443": {
+"company_name": "IKM NETWORK COMMUNICATIONS LIMITED",
+"company_number": "02996443",
+"company_status": "active",
+"date_of_creation": "1994-11-30",
+"looked_up": "2026-12-08",
+"registered_office": {
+"address_line_1": "14 Coningsbury Lane",
+"address_line_2": "Shortstown",
+"country": "England",
+"locality": "Bedford",
+"postal_code": "MK42 0PW"
+},
+"sic_codes": [
+"61900",
+"62090"
 ]
 },
 "coh:02999121": {
@@ -27057,7 +27111,7 @@
 "company_number": "03306337",
 "company_status": "active",
 "date_of_creation": "1997-01-23",
-"looked_up": "2026-11-27",
+"looked_up": "2026-12-08",
 "registered_office": {
 "address_line_1": "Tuition House 1st Floor North Wing",
 "address_line_2": "27-37 St George's Road",
@@ -40623,6 +40677,24 @@
 "25990"
 ]
 },
+"coh:04696376": {
+"company_name": "REMONDIS LIMITED",
+"company_number": "04696376",
+"company_status": "active",
+"date_of_creation": "2003-03-13",
+"looked_up": "2026-12-08",
+"registered_office": {
+"address_line_1": "Stephenson Way",
+"address_line_2": "Barrington Industrial Estate",
+"locality": "Bedlington",
+"postal_code": "NE22 7DL",
+"region": "Northumberland"
+},
+"sic_codes": [
+"38210",
+"38320"
+]
+},
 "coh:04697211": {
 "company_name": "TALLIS AMOS GROUP LIMITED",
 "company_number": "04697211",
@@ -49634,6 +49706,26 @@
 "41201"
 ]
 },
+"coh:05937380": {
+"company_name": "SAGOSS LIMITED",
+"company_number": "05937380",
+"company_status": "active",
+"date_of_creation": "2006-09-15",
+"looked_up": "2026-12-08",
+"registered_office": {
+"address_line_1": "Garden Cottage",
+"address_line_2": "Badgemore Park",
+"country": "England",
+"locality": "Henley-On-Thames",
+"postal_code": "RG9 4NR",
+"region": "Oxon"
+},
+"sic_codes": [
+"62012",
+"63110",
+"63120"
+]
+},
 "coh:05941429": {
 "company_name": "DUVINE LIMITED",
 "company_number": "05941429",
@@ -52733,6 +52825,23 @@
 "43999"
 ]
 },
+"coh:06454959": {
+"company_name": "HORIZON CARE AND EDUCATION GROUP LIMITED",
+"company_number": "06454959",
+"company_status": "active",
+"date_of_creation": "2007-12-17",
+"looked_up": "2026-12-08",
+"registered_office": {
+"address_line_1": "C/O Dwf Company Secretarial Services Limited 1 Scott Place",
+"address_line_2": "2 Hardman Street",
+"country": "United Kingdom",
+"locality": "Manchester",
+"postal_code": "M3 3AA"
+},
+"sic_codes": [
+"87900"
+]
+},
 "coh:06458527": {
 "company_name": "TURNER & TOWNSEND COST MANAGEMENT LIMITED",
 "company_number": "06458527",
@@ -53367,6 +53476,23 @@
 },
 "sic_codes": [
 "42110"
+]
+},
+"coh:06528218": {
+"company_name": "LOUTH TAXIS LIMITED",
+"company_number": "06528218",
+"company_status": "active",
+"date_of_creation": "2008-03-08",
+"looked_up": "2026-12-08",
+"registered_office": {
+"address_line_1": "Unit 1 Albion Court Tattershall Way",
+"address_line_2": "Fairfield Industrial Estate",
+"locality": "Louth",
+"postal_code": "LN11 0YZ",
+"region": "Lincolnshire"
+},
+"sic_codes": [
+"49320"
 ]
 },
 "coh:06529514": {
@@ -55629,6 +55755,24 @@
 "85320"
 ]
 },
+"coh:06841377": {
+"company_name": "SANDHILLS MANAGEMENT CONSULTANCY LIMITED",
+"company_number": "06841377",
+"company_status": "active",
+"date_of_creation": "2009-03-10",
+"looked_up": "2026-12-08",
+"registered_office": {
+"address_line_1": "Exchange House",
+"address_line_2": "St Cross Lane",
+"country": "United Kingdom",
+"locality": "Newport",
+"postal_code": "PO30 5BZ",
+"region": "Isle Of Wight"
+},
+"sic_codes": [
+"96090"
+]
+},
 "coh:06841737": {
 "company_name": "GOVTECH SOLUTIONS LIMITED",
 "company_number": "06841737",
@@ -57285,6 +57429,23 @@
 "82990"
 ]
 },
+"coh:07023438": {
+"company_name": "GROUNDED INNOVATION LTD",
+"company_number": "07023438",
+"company_status": "active",
+"date_of_creation": "2009-09-18",
+"looked_up": "2026-12-08",
+"registered_office": {
+"address_line_1": "8 Manor Park Church Road",
+"address_line_2": "Great Barton",
+"country": "England",
+"locality": "Bury St. Edmunds",
+"postal_code": "IP31 2QR"
+},
+"sic_codes": [
+"70229"
+]
+},
 "coh:07033238": {
 "company_name": "ALMOND CARE LIMITED",
 "company_number": "07033238",
@@ -58896,6 +59057,24 @@
 "71129"
 ]
 },
+"coh:07233298": {
+"company_name": "THE O.T. PRACTICE LIMITED",
+"company_number": "07233298",
+"company_status": "active",
+"date_of_creation": "2010-04-23",
+"looked_up": "2026-12-08",
+"registered_office": {
+"address_line_1": "Unit 3 Meridian Office Park",
+"address_line_2": "Osborn Way",
+"country": "England",
+"locality": "Hook",
+"postal_code": "RG27 9HY",
+"region": "Hampshire"
+},
+"sic_codes": [
+"86900"
+]
+},
 "coh:07234994": {
 "company_name": "INIT INNOVATIONS IN TRANSPORTATION LIMITED",
 "company_number": "07234994",
@@ -60432,6 +60611,24 @@
 "55900",
 "86900",
 "88990"
+]
+},
+"coh:07453211": {
+"company_name": "S.A.R. METALS LIMITED",
+"company_number": "07453211",
+"company_status": "active",
+"date_of_creation": "2010-11-29",
+"looked_up": "2026-12-08",
+"registered_office": {
+"address_line_1": "Rja House",
+"address_line_2": "Manby Road",
+"country": "England",
+"locality": "Immingham",
+"postal_code": "DN40 2DW",
+"region": "North East Lincolnshire"
+},
+"sic_codes": [
+"38110"
 ]
 },
 "coh:07456637": {
@@ -68311,6 +68508,23 @@
 "71111"
 ]
 },
+"coh:08645159": {
+"company_name": "IMPRIVATA UK LIMITED",
+"company_number": "08645159",
+"company_status": "active",
+"date_of_creation": "2013-08-09",
+"looked_up": "2026-12-08",
+"registered_office": {
+"address_line_1": "4 Longwalk",
+"address_line_2": "Stockley Park",
+"country": "United Kingdom",
+"locality": "Uxbridge",
+"postal_code": "UB11 1FE"
+},
+"sic_codes": [
+"82990"
+]
+},
 "coh:08648966": {
 "company_name": "SKYLINE TAXIS LIMITED",
 "company_number": "08648966",
@@ -75636,7 +75850,7 @@
 "company_number": "09969408",
 "company_status": "active",
 "date_of_creation": "2016-01-26",
-"looked_up": "2026-11-23",
+"looked_up": "2026-12-08",
 "registered_office": {
 "address_line_1": "Optima Park",
 "address_line_2": "Unit 4 Thomas Road",
@@ -76893,6 +77107,25 @@
 },
 "sic_codes": [
 "71112"
+]
+},
+"coh:10192806": {
+"company_name": "RES ENERGY SERVICES LIMITED",
+"company_number": "10192806",
+"company_status": "active",
+"date_of_creation": "2016-05-21",
+"looked_up": "2026-12-08",
+"registered_office": {
+"address_line_1": "Beaufort Court",
+"address_line_2": "Egg Farm Lane",
+"country": "United Kingdom",
+"locality": "Kings Langley",
+"postal_code": "WD4 8LR",
+"region": "Hertfordshire"
+},
+"sic_codes": [
+"33140",
+"33190"
 ]
 },
 "coh:10194696": {
@@ -99809,6 +100042,22 @@
 "41100"
 ]
 },
+"coh:15717601": {
+"company_name": "BUDGET TAXIS (DEEPING) LTD",
+"company_number": "15717601",
+"company_status": "active",
+"date_of_creation": "2024-05-13",
+"looked_up": "2026-12-08",
+"registered_office": {
+"address_line_1": "115 Spalding Road",
+"country": "England",
+"locality": "Deeping St James",
+"postal_code": "PE6 8SD"
+},
+"sic_codes": [
+"49320"
+]
+},
 "coh:15719738": {
 "company_name": "KINGSTEAD HOMES LTD",
 "company_number": "15719738",
@@ -103985,6 +104234,10 @@
 "looked_up": "2026-11-23",
 "not_found": true
 },
+"coh:4410202": {
+"looked_up": "2026-12-08",
+"not_found": true
+},
 "coh:4503934": {
 "looked_up": "2026-12-03",
 "not_found": true
@@ -104889,6 +105142,19 @@
 "country": "Ireland",
 "locality": "Bray",
 "region": "Co. Wicklow A98k763"
+},
+"sic_codes": []
+},
+"coh:FC034676": {
+"company_name": "ENTERPRISEJUNGLE, INC.",
+"company_number": "FC034676",
+"company_status": "active",
+"date_of_creation": "2017-08-16",
+"looked_up": "2026-12-08",
+"registered_office": {
+"address_line_1": "1521 Concord Pike Suite 301,",
+"locality": "Wilmington",
+"region": "De19803"
 },
 "sic_codes": []
 },
@@ -117063,6 +117329,10 @@
 "70100"
 ]
 },
+"name:a gunn consulting": {
+"looked_up": "2026-12-08",
+"not_found": true
+},
 "name:a i care services": {
 "company_name": "A.I. CARE SERVICES LTD",
 "company_number": "10176631",
@@ -118062,6 +118332,26 @@
 },
 "sic_codes": [
 "82990"
+]
+},
+"name:acumen waste services": {
+"company_name": "ACUMEN WASTE SERVICES LIMITED",
+"company_number": "02916087",
+"company_status": "active",
+"date_of_creation": "1994-04-06",
+"looked_up": "2026-12-08",
+"registered_office": {
+"address_line_1": "Acumen House",
+"address_line_2": "Headlands Lane",
+"locality": "Knottingley",
+"postal_code": "WF11 0LA",
+"region": "West Yorkshire"
+},
+"sic_codes": [
+"38110",
+"38120",
+"39000",
+"49410"
 ]
 },
 "name:acute new elevators": {
@@ -125596,6 +125886,10 @@
 },
 "sic_codes": []
 },
+"name:car hire day of swansea t a day s fleet day s rental": {
+"looked_up": "2026-12-08",
+"not_found": true
+},
 "name:car service": {
 "company_name": "UK CAR SERVICE LTD",
 "company_number": "05501379",
@@ -129109,6 +129403,25 @@
 "looked_up": "2026-12-07",
 "not_found": true
 },
+"name:cranstoun": {
+"company_name": "CRANSTOUN",
+"company_number": "03306337",
+"company_status": "active",
+"date_of_creation": "1997-01-23",
+"looked_up": "2026-12-08",
+"registered_office": {
+"address_line_1": "Tuition House 1st Floor North Wing",
+"address_line_2": "27-37 St George's Road",
+"country": "United Kingdom",
+"locality": "London",
+"postal_code": "SW19 4EU"
+},
+"sic_codes": [
+"86900",
+"87200",
+"88990"
+]
+},
 "name:crawford scientific": {
 "company_name": "CRAWFORD SCIENTIFIC (UK) LTD",
 "company_number": "SC146235",
@@ -130778,6 +131091,10 @@
 },
 "name:desktop publishing group": {
 "looked_up": "2026-11-23",
+"not_found": true
+},
+"name:devon county council": {
+"looked_up": "2026-12-08",
 "not_found": true
 },
 "name:devon partnership nhs trust": {
@@ -133094,6 +133411,19 @@
 "sic_codes": [
 "77110"
 ]
+},
+"name:enterprisejungle": {
+"company_name": "ENTERPRISEJUNGLE, INC.",
+"company_number": "FC034676",
+"company_status": "active",
+"date_of_creation": "2017-08-16",
+"looked_up": "2026-12-08",
+"registered_office": {
+"address_line_1": "1521 Concord Pike Suite 301,",
+"locality": "Wilmington",
+"region": "De19803"
+},
+"sic_codes": []
 },
 "name:entrust europe": {
 "company_name": "ENTRUST (EUROPE) LIMITED",
@@ -141334,6 +141664,23 @@
 },
 "sic_codes": [
 "22290"
+]
+},
+"name:imprivata": {
+"company_name": "IMPRIVATA UK LIMITED",
+"company_number": "08645159",
+"company_status": "active",
+"date_of_creation": "2013-08-09",
+"looked_up": "2026-12-08",
+"registered_office": {
+"address_line_1": "4 Longwalk",
+"address_line_2": "Stockley Park",
+"country": "United Kingdom",
+"locality": "Uxbridge",
+"postal_code": "UB11 1FE"
+},
+"sic_codes": [
+"82990"
 ]
 },
 "name:in line safety": {
@@ -157297,6 +157644,24 @@
 "74902"
 ]
 },
+"name:remondis": {
+"company_name": "REMONDIS LIMITED",
+"company_number": "04696376",
+"company_status": "active",
+"date_of_creation": "2003-03-13",
+"looked_up": "2026-12-08",
+"registered_office": {
+"address_line_1": "Stephenson Way",
+"address_line_2": "Barrington Industrial Estate",
+"locality": "Bedlington",
+"postal_code": "NE22 7DL",
+"region": "Northumberland"
+},
+"sic_codes": [
+"38210",
+"38320"
+]
+},
 "name:renaissance learning": {
 "company_name": "RENAISSANCE LEARNING UK LIMITED",
 "company_number": "03645180",
@@ -157393,6 +157758,25 @@
 "name:reptons coaches": {
 "looked_up": "2026-11-23",
 "not_found": true
+},
+"name:res energy services": {
+"company_name": "RES ENERGY SERVICES LIMITED",
+"company_number": "10192806",
+"company_status": "active",
+"date_of_creation": "2016-05-21",
+"looked_up": "2026-12-08",
+"registered_office": {
+"address_line_1": "Beaufort Court",
+"address_line_2": "Egg Farm Lane",
+"country": "United Kingdom",
+"locality": "Kings Langley",
+"postal_code": "WD4 8LR",
+"region": "Hertfordshire"
+},
+"sic_codes": [
+"33140",
+"33190"
+]
 },
 "name:rescue jet": {
 "company_name": "RESCUE JET LTD",
@@ -157545,6 +157929,23 @@
 },
 "sic_codes": [
 "86220"
+]
+},
+"name:restore datashred": {
+"company_name": "RESTORE DATASHRED LIMITED",
+"company_number": "09969408",
+"company_status": "active",
+"date_of_creation": "2016-01-26",
+"looked_up": "2026-12-08",
+"registered_office": {
+"address_line_1": "Optima Park",
+"address_line_2": "Unit 4 Thomas Road",
+"country": "England",
+"locality": "Dartford",
+"postal_code": "DA1 4QX"
+},
+"sic_codes": [
+"82990"
 ]
 },
 "name:restruct": {
@@ -158658,6 +159059,24 @@
 "49320"
 ]
 },
+"name:s a r metals": {
+"company_name": "S.A.R. METALS LIMITED",
+"company_number": "07453211",
+"company_status": "active",
+"date_of_creation": "2010-11-29",
+"looked_up": "2026-12-08",
+"registered_office": {
+"address_line_1": "Rja House",
+"address_line_2": "Manby Road",
+"country": "England",
+"locality": "Immingham",
+"postal_code": "DN40 2DW",
+"region": "North East Lincolnshire"
+},
+"sic_codes": [
+"38110"
+]
+},
 "name:s and sa architects": {
 "company_name": "S AND SA ARCHITECTS LTD",
 "company_number": "08850737",
@@ -158907,6 +159326,26 @@
 "name:saga truck and van": {
 "looked_up": "2026-11-23",
 "not_found": true
+},
+"name:sagoss": {
+"company_name": "SAGOSS LIMITED",
+"company_number": "05937380",
+"company_status": "active",
+"date_of_creation": "2006-09-15",
+"looked_up": "2026-12-08",
+"registered_office": {
+"address_line_1": "Garden Cottage",
+"address_line_2": "Badgemore Park",
+"country": "England",
+"locality": "Henley-On-Thames",
+"postal_code": "RG9 4NR",
+"region": "Oxon"
+},
+"sic_codes": [
+"62012",
+"63110",
+"63120"
+]
 },
 "name:saltire facilities management": {
 "company_name": "SALTIRE FACILITIES MANAGEMENT LIMITED",
@@ -163389,6 +163828,10 @@
 },
 "name:swift sc": {
 "looked_up": "2026-11-25",
+"not_found": true
+},
+"name:swindon borough council": {
+"looked_up": "2026-12-08",
 "not_found": true
 },
 "name:swiss laundry": {
