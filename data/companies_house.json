@@ -62030,6 +62030,22 @@
 "70229"
 ]
 },
+"coh:07700391": {
+"company_name": "FIRA SOFTWARE LTD",
+"company_number": "07700391",
+"company_status": "active",
+"date_of_creation": "2011-07-11",
+"looked_up": "2026-12-08",
+"registered_office": {
+"address_line_1": "49 Station Road",
+"locality": "Polegate",
+"postal_code": "BN26 6EA",
+"region": "East Sussex"
+},
+"sic_codes": [
+"62012"
+]
+},
 "coh:07700799": {
 "company_name": "HEALTH DATA INSIGHT C.I.C.",
 "company_number": "07700799",
@@ -134340,6 +134356,22 @@
 },
 "sic_codes": [
 "74909"
+]
+},
+"name:fira software": {
+"company_name": "FIRA SOFTWARE LTD",
+"company_number": "07700391",
+"company_status": "active",
+"date_of_creation": "2011-07-11",
+"looked_up": "2026-12-08",
+"registered_office": {
+"address_line_1": "49 Station Road",
+"locality": "Polegate",
+"postal_code": "BN26 6EA",
+"region": "East Sussex"
+},
+"sic_codes": [
+"62012"
 ]
 },
 "name:firemark": {
