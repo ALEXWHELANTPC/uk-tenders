@@ -5348,7 +5348,7 @@
 "company_number": "00946107",
 "company_status": "active",
 "date_of_creation": "1969-01-16",
-"looked_up": "2026-11-23",
+"looked_up": "2026-12-08",
 "registered_office": {
 "address_line_1": "Coronation Road",
 "address_line_2": "Cressex",
@@ -10620,6 +10620,24 @@
 },
 "sic_codes": [
 "49410"
+]
+},
+"coh:01626564": {
+"company_name": "A.C. ENTERTAINMENT TECHNOLOGIES LIMITED",
+"company_number": "01626564",
+"company_status": "active",
+"date_of_creation": "1982-04-02",
+"looked_up": "2026-12-08",
+"registered_office": {
+"address_line_1": "Centauri House",
+"address_line_2": "Hillbottom Road",
+"locality": "High Wycombe",
+"postal_code": "HP12 4HQ",
+"region": "Buckinghamshire"
+},
+"sic_codes": [
+"46900",
+"90020"
 ]
 },
 "coh:01626869": {
@@ -18788,6 +18806,25 @@
 "62090"
 ]
 },
+"coh:02580377": {
+"company_name": "WE ARE WITH YOU",
+"company_number": "02580377",
+"company_status": "active",
+"date_of_creation": "1991-02-06",
+"looked_up": "2026-12-08",
+"registered_office": {
+"address_line_1": "79 Clerkenwell Road,",
+"address_line_2": "5th Floor,",
+"country": "England",
+"locality": "London",
+"postal_code": "EC1R 5AR"
+},
+"sic_codes": [
+"86900",
+"87900",
+"88990"
+]
+},
 "coh:02580953": {
 "company_name": "CINDERFORD ARTSPACE",
 "company_number": "02580953",
@@ -26206,6 +26243,24 @@
 },
 "sic_codes": [
 "90040"
+]
+},
+"coh:03224064": {
+"company_name": "DELTA CARE LTD",
+"company_number": "03224064",
+"company_status": "active",
+"date_of_creation": "1996-07-12",
+"looked_up": "2026-12-08",
+"registered_office": {
+"address_line_1": "Charlotte House",
+"address_line_2": "17 Charlotte Street",
+"locality": "Preston",
+"postal_code": "PR1 3RE",
+"region": "Lancashire"
+},
+"sic_codes": [
+"78200",
+"86900"
 ]
 },
 "coh:03225158": {
@@ -50158,6 +50213,22 @@
 "84250"
 ]
 },
+"coh:06036900": {
+"company_name": "CARE 4 U HOMECARE AGENCY LIMITED",
+"company_number": "06036900",
+"company_status": "active",
+"date_of_creation": "2006-12-22",
+"looked_up": "2026-12-08",
+"registered_office": {
+"address_line_1": "4a Breck Road, Poulton-Le-Fylde",
+"address_line_2": "Blackpool",
+"locality": "Lancashire",
+"postal_code": "FY6 7AA"
+},
+"sic_codes": [
+"88100"
+]
+},
 "coh:06045519": {
 "company_name": "STAFFVETTING.COM LIMITED",
 "company_number": "06045519",
@@ -53094,6 +53165,24 @@
 "43210"
 ]
 },
+"coh:06500900": {
+"company_name": "KITEWAY LIMITED",
+"company_number": "06500900",
+"company_status": "active",
+"date_of_creation": "2008-02-12",
+"looked_up": "2026-12-08",
+"registered_office": {
+"address_line_1": "2 Blenheim Villas",
+"address_line_2": "Mount Pleasant Road",
+"locality": "Tewkesbury",
+"postal_code": "GL20 5RA",
+"region": "Gloucestershire"
+},
+"sic_codes": [
+"70229",
+"85590"
+]
+},
 "coh:06503969": {
 "company_name": "DRUGGITT & HARDING LIMITED",
 "company_number": "06503969",
@@ -55086,6 +55175,24 @@
 "60100"
 ]
 },
+"coh:06786300": {
+"company_name": "CALDERDALE HOME CARE LIMITED",
+"company_number": "06786300",
+"company_status": "active",
+"date_of_creation": "2009-01-08",
+"looked_up": "2026-12-08",
+"registered_office": {
+"address_line_1": "Unit 10 John Buddle Work Village",
+"address_line_2": "Buddle Road",
+"country": "England",
+"locality": "Newcastle Upon Tyne",
+"postal_code": "NE4 8AW",
+"region": "Tyne And Wear"
+},
+"sic_codes": [
+"88990"
+]
+},
 "coh:06789099": {
 "company_name": "KINGDOM ACADEMY LIMITED",
 "company_number": "06789099",
@@ -56801,6 +56908,23 @@
 },
 "sic_codes": [
 "82990"
+]
+},
+"coh:06989069": {
+"company_name": "OPENGAMMA LIMITED",
+"company_number": "06989069",
+"company_status": "active",
+"date_of_creation": "2009-08-12",
+"looked_up": "2026-12-08",
+"registered_office": {
+"address_line_1": "Capital House 8th Floor",
+"address_line_2": "85 King William Street",
+"country": "England",
+"locality": "London",
+"postal_code": "EC4N 7BL"
+},
+"sic_codes": [
+"62020"
 ]
 },
 "coh:06989601": {
@@ -60566,6 +60690,24 @@
 "sic_codes": [
 "70229",
 "74909"
+]
+},
+"coh:07492612": {
+"company_name": "CHOICES HOMECARE (OLDHAM) LIMITED",
+"company_number": "07492612",
+"company_status": "active",
+"date_of_creation": "2011-01-14",
+"looked_up": "2026-12-08",
+"registered_office": {
+"address_line_1": "Maple House Maple Estate",
+"address_line_2": "Stocks Lane",
+"country": "England",
+"locality": "Barnsley",
+"postal_code": "S75 2BL",
+"region": "South Yorkshire"
+},
+"sic_codes": [
+"86900"
 ]
 },
 "coh:07496834": {
@@ -69524,6 +69666,23 @@
 "62090"
 ]
 },
+"coh:08827331": {
+"company_name": "CHENAI HOLISTIC HOME CARE AGENCY LTD",
+"company_number": "08827331",
+"company_status": "active",
+"date_of_creation": "2013-12-30",
+"looked_up": "2026-12-08",
+"registered_office": {
+"address_line_1": "5-7 Heralds Way",
+"address_line_2": "South Woodham Ferrers",
+"country": "England",
+"locality": "Chelmsford",
+"postal_code": "CM3 5TQ"
+},
+"sic_codes": [
+"86900"
+]
+},
 "coh:08830957": {
 "company_name": "CLARUS SOFTWARE LTD",
 "company_number": "08830957",
@@ -75834,6 +75993,24 @@
 "85590"
 ]
 },
+"coh:10042729": {
+"company_name": "1 HOMECARE LTD",
+"company_number": "10042729",
+"company_status": "active",
+"date_of_creation": "2016-03-04",
+"looked_up": "2026-12-08",
+"registered_office": {
+"address_line_1": "5 Hardy Close",
+"address_line_2": "Nelson Court Business Centre",
+"country": "England",
+"locality": "Preston",
+"postal_code": "PR2 2XP",
+"region": "Lancashire"
+},
+"sic_codes": [
+"96090"
+]
+},
 "coh:10043675": {
 "company_name": "BARLEY COMMUNICATIONS LIMITED",
 "company_number": "10043675",
@@ -81419,6 +81596,23 @@
 "78300"
 ]
 },
+"coh:11116866": {
+"company_name": "FANCO LTD",
+"company_number": "11116866",
+"company_status": "active",
+"date_of_creation": "2017-12-19",
+"looked_up": "2026-12-08",
+"registered_office": {
+"address_line_1": "Hyde Park House,",
+"address_line_2": "Cartwright Street",
+"country": "England",
+"locality": "Hyde",
+"postal_code": "SK14 4EH"
+},
+"sic_codes": [
+"88100"
+]
+},
 "coh:11122483": {
 "company_name": "HARINGEY EDUCATION PARTNERSHIP",
 "company_number": "11122483",
@@ -84179,6 +84373,24 @@
 "70229"
 ]
 },
+"coh:11696513": {
+"company_name": "CARE QUALITY SERVICES LIMITED",
+"company_number": "11696513",
+"company_status": "active",
+"date_of_creation": "2018-11-26",
+"looked_up": "2026-12-08",
+"registered_office": {
+"address_line_1": "Cavendish House Lakhpur Court",
+"address_line_2": "Staffordshire Technology Park",
+"country": "England",
+"locality": "Stafford",
+"postal_code": "ST18 0FX"
+},
+"sic_codes": [
+"86900",
+"88990"
+]
+},
 "coh:11696887": {
 "company_name": "4CS CARE LTD",
 "company_number": "11696887",
@@ -86887,6 +87099,24 @@
 "49390"
 ]
 },
+"coh:12311595": {
+"company_name": "CHOICE INDEPENDENT LIVING LIMITED",
+"company_number": "12311595",
+"company_status": "active",
+"date_of_creation": "2019-11-12",
+"looked_up": "2026-12-08",
+"registered_office": {
+"address_line_1": "Onward Chambers",
+"address_line_2": "34 Market Street",
+"country": "England",
+"locality": "Hyde",
+"postal_code": "SK14 1AH",
+"region": "Cheshire"
+},
+"sic_codes": [
+"87900"
+]
+},
 "coh:12313944": {
 "company_name": "CRANSTOUN SERVICES LIMITED",
 "company_number": "12313944",
@@ -88315,6 +88545,22 @@
 "86210"
 ]
 },
+"coh:12581280": {
+"company_name": "CARE CONNECT BURY LTD",
+"company_number": "12581280",
+"company_status": "active",
+"date_of_creation": "2020-05-01",
+"looked_up": "2026-12-08",
+"registered_office": {
+"address_line_1": "158 Bolton Road",
+"country": "England",
+"locality": "Bury",
+"postal_code": "BL8 2NP"
+},
+"sic_codes": [
+"86900"
+]
+},
 "coh:12590740": {
 "company_name": "MB MEDICAL DEVICE CONSULTING LIMITED",
 "company_number": "12590740",
@@ -88630,6 +88876,23 @@
 },
 "sic_codes": [
 "62012"
+]
+},
+"coh:12673724": {
+"company_name": "CARE4US HEALTH CARE LIMITED",
+"company_number": "12673724",
+"company_status": "active",
+"date_of_creation": "2020-06-16",
+"looked_up": "2026-12-08",
+"registered_office": {
+"address_line_1": "Sulaw House Suite 9 Chapel Street",
+"address_line_2": "Prestwich",
+"country": "England",
+"locality": "Manchester",
+"postal_code": "M25 1AE"
+},
+"sic_codes": [
+"84120"
 ]
 },
 "coh:12676167": {
@@ -116761,6 +117024,24 @@
 "looked_up": "2026-12-04",
 "not_found": true
 },
+"name:a c entertainment technologies": {
+"company_name": "A.C. ENTERTAINMENT TECHNOLOGIES LIMITED",
+"company_number": "01626564",
+"company_status": "active",
+"date_of_creation": "1982-04-02",
+"looked_up": "2026-12-08",
+"registered_office": {
+"address_line_1": "Centauri House",
+"address_line_2": "Hillbottom Road",
+"locality": "High Wycombe",
+"postal_code": "HP12 4HQ",
+"region": "Buckinghamshire"
+},
+"sic_codes": [
+"46900",
+"90020"
+]
+},
 "name:a e elkins": {
 "looked_up": "2026-11-23",
 "not_found": true
@@ -119428,6 +119709,10 @@
 "43910",
 "43999"
 ]
+},
+"name:ambercare northwest": {
+"looked_up": "2026-12-08",
+"not_found": true
 },
 "name:ambition community heathcare": {
 "looked_up": "2026-12-01",
@@ -122818,6 +123103,26 @@
 "name:biaera technologies": {
 "looked_up": "2026-12-04",
 "not_found": true
+},
+"name:biffa waste services": {
+"company_name": "BIFFA WASTE SERVICES LIMITED",
+"company_number": "00946107",
+"company_status": "active",
+"date_of_creation": "1969-01-16",
+"looked_up": "2026-12-08",
+"registered_office": {
+"address_line_1": "Coronation Road",
+"address_line_2": "Cressex",
+"locality": "High Wycombe",
+"postal_code": "HP12 3TZ",
+"region": "Bucks"
+},
+"sic_codes": [
+"38110",
+"38120",
+"38210",
+"38220"
+]
 },
 "name:binesh mathew": {
 "looked_up": "2026-11-23",
@@ -139906,6 +140211,10 @@
 "77299"
 ]
 },
+"name:homecare for you": {
+"looked_up": "2026-12-08",
+"not_found": true
+},
 "name:homecaredirect": {
 "looked_up": "2026-12-07",
 "not_found": true
@@ -141529,6 +141838,10 @@
 "sic_codes": [
 "85590"
 ]
+},
+"name:inside ecommerce academy": {
+"looked_up": "2026-12-08",
+"not_found": true
 },
 "name:insight direct": {
 "company_name": "INSIGHT DIRECT (UK) LTD",
@@ -157655,6 +157968,10 @@
 "looked_up": "2026-11-23",
 "not_found": true
 },
+"name:rmf construction training academy": {
+"looked_up": "2026-12-08",
+"not_found": true
+},
 "name:rmp": {
 "company_name": "RMP LTD",
 "company_number": "17092703",
@@ -168185,6 +168502,25 @@
 "sic_codes": [
 "41201",
 "41202"
+]
+},
+"name:we are with you": {
+"company_name": "WE ARE WITH YOU",
+"company_number": "02580377",
+"company_status": "active",
+"date_of_creation": "1991-02-06",
+"looked_up": "2026-12-08",
+"registered_office": {
+"address_line_1": "79 Clerkenwell Road,",
+"address_line_2": "5th Floor,",
+"country": "England",
+"locality": "London",
+"postal_code": "EC1R 5AR"
+},
+"sic_codes": [
+"86900",
+"87900",
+"88990"
 ]
 },
 "name:we made that": {
