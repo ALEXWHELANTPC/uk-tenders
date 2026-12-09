@@ -10078,6 +10078,22 @@
 "43220"
 ]
 },
+"coh:01459115": {
+"company_name": "EURO COMMERCIALS LIMITED",
+"company_number": "01459115",
+"company_status": "active",
+"date_of_creation": "1979-11-05",
+"looked_up": "2026-12-09",
+"registered_office": {
+"address_line_1": "Ipswich Road",
+"country": "United Kingdom",
+"locality": "Cardiff",
+"postal_code": "CF23 9AQ"
+},
+"sic_codes": [
+"45111"
+]
+},
 "coh:01459141": {
 "company_name": "LEEC LIMITED",
 "company_number": "01459141",
@@ -10693,6 +10709,24 @@
 "47190"
 ]
 },
+"coh:01555423": {
+"company_name": "KANE INTERNATIONAL LIMITED",
+"company_number": "01555423",
+"company_status": "active",
+"date_of_creation": "1981-04-09",
+"looked_up": "2026-12-09",
+"registered_office": {
+"address_line_1": "Kane House Kane House",
+"address_line_2": "11 Bessemer Road",
+"country": "England",
+"locality": "Welwyn Garden City",
+"postal_code": "AL7 1GF",
+"region": "Herts"
+},
+"sic_codes": [
+"26511"
+]
+},
 "coh:01555444": {
 "company_name": "CIS SECURITY LTD",
 "company_number": "01555444",
@@ -10846,6 +10880,23 @@
 },
 "sic_codes": [
 "82990"
+]
+},
+"coh:01579291": {
+"company_name": "DEVA MEDICAL ELECTRONICS LIMITED",
+"company_number": "01579291",
+"company_status": "active",
+"date_of_creation": "1981-08-11",
+"looked_up": "2026-12-09",
+"registered_office": {
+"address_line_1": "1 Chandlers Court",
+"address_line_2": "Picow Farm Road",
+"locality": "Runcorn",
+"postal_code": "WA7 4UH",
+"region": "Cheshire"
+},
+"sic_codes": [
+"86900"
 ]
 },
 "coh:01579602": {
@@ -18715,6 +18766,22 @@
 "71122",
 "72190",
 "84220"
+]
+},
+"coh:02462697": {
+"company_name": "15BILLIONEBP",
+"company_number": "02462697",
+"company_status": "active",
+"date_of_creation": "1990-01-24",
+"looked_up": "2026-12-09",
+"registered_office": {
+"address_line_1": "Unit Mi.220 12 Marshgate Lane",
+"country": "England",
+"locality": "London",
+"postal_code": "E15 2NH"
+},
+"sic_codes": [
+"85600"
 ]
 },
 "coh:02465350": {
@@ -31303,6 +31370,22 @@
 "88990"
 ]
 },
+"coh:03594475": {
+"company_name": "EASTSIDE EDUCATIONAL TRUST",
+"company_number": "03594475",
+"company_status": "active",
+"date_of_creation": "1998-07-08",
+"looked_up": "2026-12-09",
+"registered_office": {
+"address_line_1": "Suite 16 Perseverance Works",
+"address_line_2": "37 Hackney Road",
+"locality": "London",
+"postal_code": "E2 7NX"
+},
+"sic_codes": [
+"85520"
+]
+},
 "coh:03597625": {
 "company_name": "J J GILLERAN LIMITED",
 "company_number": "03597625",
@@ -41117,6 +41200,26 @@
 "86220"
 ]
 },
+"coh:04461612": {
+"company_name": "CONSTRUCTION INDUSTRY TRUST FOR YOUTH",
+"company_number": "04461612",
+"company_status": "active",
+"date_of_creation": "2002-06-14",
+"looked_up": "2026-12-09",
+"registered_office": {
+"address_line_1": "London Scottish House",
+"address_line_2": "95 Horseferry Road",
+"country": "England",
+"locality": "London",
+"postal_code": "SW1P 2DX"
+},
+"sic_codes": [
+"43999",
+"85410",
+"85590",
+"85600"
+]
+},
 "coh:04466929": {
 "company_name": "DUE DILIGENCE CHECKING LIMITED",
 "company_number": "04466929",
@@ -49730,6 +49833,23 @@
 "82990"
 ]
 },
+"coh:05521879": {
+"company_name": "HEALES HEALTH SERVICES LTD.",
+"company_number": "05521879",
+"company_status": "active",
+"date_of_creation": "2005-07-28",
+"looked_up": "2026-12-09",
+"registered_office": {
+"address_line_1": "29 Bridge Street",
+"country": "England",
+"locality": "Hitchin",
+"postal_code": "SG5 2DF",
+"region": "Hertfordshire"
+},
+"sic_codes": [
+"86900"
+]
+},
 "coh:05523782": {
 "company_name": "HYBRID TECHNICAL SERVICES LIMITED",
 "company_number": "05523782",
@@ -52282,6 +52402,23 @@
 },
 "sic_codes": [
 "35140"
+]
+},
+"coh:05894075": {
+"company_name": "TATE ELECTRICAL LIMITED",
+"company_number": "05894075",
+"company_status": "active",
+"date_of_creation": "2006-08-02",
+"looked_up": "2026-12-09",
+"registered_office": {
+"address_line_1": "32a Carr Grange Works",
+"address_line_2": "White Rose Way",
+"locality": "Doncaster",
+"postal_code": "DN4 5HY",
+"region": "South Yorkshire"
+},
+"sic_codes": [
+"43210"
 ]
 },
 "coh:05895080": {
@@ -57219,6 +57356,23 @@
 "56210"
 ]
 },
+"coh:06627531": {
+"company_name": "A NEW DIRECTION LONDON LIMITED",
+"company_number": "06627531",
+"company_status": "active",
+"date_of_creation": "2008-06-23",
+"looked_up": "2026-12-09",
+"registered_office": {
+"address_line_1": "Good Growth Hub, Unit 1-28 Echo Building, East Bay",
+"address_line_2": "East Bay Lane",
+"country": "England",
+"locality": "London",
+"postal_code": "E15 2SJ"
+},
+"sic_codes": [
+"85520"
+]
+},
 "coh:06628075": {
 "company_name": "ITSUS CONSULTING LTD",
 "company_number": "06628075",
@@ -59330,6 +59484,22 @@
 },
 "sic_codes": [
 "86900"
+]
+},
+"coh:06852919": {
+"company_name": "THE TALENT FOUNDRY TRUST",
+"company_number": "06852919",
+"company_status": "active",
+"date_of_creation": "2009-03-19",
+"looked_up": "2026-12-09",
+"registered_office": {
+"address_line_1": "40-50 Tottenham Street",
+"country": "England",
+"locality": "London",
+"postal_code": "W1T 4RN"
+},
+"sic_codes": [
+"94990"
 ]
 },
 "coh:0685303": {
@@ -64013,6 +64183,23 @@
 },
 "sic_codes": [
 "43310"
+]
+},
+"coh:07425286": {
+"company_name": "CARAMEL ROCK LTD",
+"company_number": "07425286",
+"company_status": "active",
+"date_of_creation": "2010-11-01",
+"looked_up": "2026-12-09",
+"registered_office": {
+"address_line_1": "17-18 Lower Dock Walk",
+"country": "England",
+"locality": "London",
+"postal_code": "E16 2GT",
+"region": "England"
+},
+"sic_codes": [
+"82990"
 ]
 },
 "coh:07425649": {
@@ -73016,6 +73203,24 @@
 "70229"
 ]
 },
+"coh:08666224": {
+"company_name": "VOLMECH LIMITED",
+"company_number": "08666224",
+"company_status": "active",
+"date_of_creation": "2013-08-28",
+"looked_up": "2026-12-09",
+"registered_office": {
+"address_line_1": "Unit 1d Mereworth Business Centre Danns Lane",
+"address_line_2": "Wateringbury",
+"country": "England",
+"locality": "Maidstone",
+"postal_code": "ME18 5LW",
+"region": "Kent"
+},
+"sic_codes": [
+"43210"
+]
+},
 "coh:08668484": {
 "company_name": "RIVER TELECOMMUNICATIONS LIMITED",
 "company_number": "08668484",
@@ -75603,6 +75808,21 @@
 "71122",
 "71129",
 "72190"
+]
+},
+"coh:09032149": {
+"company_name": "ROCKPOOL LICENSING LTD",
+"company_number": "09032149",
+"company_status": "active",
+"date_of_creation": "2014-05-09",
+"looked_up": "2026-12-09",
+"registered_office": {
+"address_line_1": "64 Southwark Bridge Road",
+"locality": "London",
+"postal_code": "SE1 0AS"
+},
+"sic_codes": [
+"77400"
 ]
 },
 "coh:09035664": {
@@ -86355,6 +86575,22 @@
 "84250"
 ]
 },
+"coh:10978225": {
+"company_name": "NICK HASTINGS CONSULTING LTD",
+"company_number": "10978225",
+"company_status": "active",
+"date_of_creation": "2017-09-23",
+"looked_up": "2026-12-09",
+"registered_office": {
+"address_line_1": "22 Coppins Close",
+"country": "England",
+"locality": "Berkhamsted",
+"postal_code": "HP4 3NZ"
+},
+"sic_codes": [
+"86900"
+]
+},
 "coh:10978450": {
 "company_name": "FIRE SHIELD SYSTEMS LIMITED",
 "company_number": "10978450",
@@ -96414,6 +96650,23 @@
 "85600"
 ]
 },
+"coh:12947847": {
+"company_name": "THE LADDER GROUP LIMITED",
+"company_number": "12947847",
+"company_status": "active",
+"date_of_creation": "2020-10-13",
+"looked_up": "2026-12-09",
+"registered_office": {
+"address_line_1": "The Copper Room Deva City Office Park,",
+"address_line_2": "Trinity Way",
+"country": "England",
+"locality": "Manchester",
+"postal_code": "M3 7BG"
+},
+"sic_codes": [
+"82990"
+]
+},
 "coh:12958566": {
 "company_name": "UNIQUE PERSONNEL LTD",
 "company_number": "12958566",
@@ -99465,6 +99718,25 @@
 "sic_codes": [
 "62012",
 "96090"
+]
+},
+"coh:13696238": {
+"company_name": "BEYOND THE BOX CONSULTANTS CIC",
+"company_number": "13696238",
+"company_status": "active",
+"date_of_creation": "2021-10-21",
+"looked_up": "2026-12-09",
+"registered_office": {
+"address_line_1": "Flat 1 18 Mosslea Road",
+"country": "England",
+"locality": "London",
+"postal_code": "SE20 7BW"
+},
+"sic_codes": [
+"70229",
+"85520",
+"85600",
+"90030"
 ]
 },
 "coh:13704561": {
@@ -108980,6 +109252,23 @@
 "49320"
 ]
 },
+"coh:16505145": {
+"company_name": "WILMOND WASTE LIMITED",
+"company_number": "16505145",
+"company_status": "active",
+"date_of_creation": "2025-06-09",
+"looked_up": "2026-12-09",
+"registered_office": {
+"address_line_1": "Hillcroft",
+"address_line_2": "Much Birch",
+"country": "United Kingdom",
+"locality": "Hereford",
+"postal_code": "HR2 8HU"
+},
+"sic_codes": [
+"39000"
+]
+},
 "coh:16507143": {
 "company_name": "SPARKLES CLEANING SERVICES LTD",
 "company_number": "16507143",
@@ -115065,6 +115354,24 @@
 "42990"
 ]
 },
+"coh:NI649216": {
+"company_name": "UK POWER NETWORKS LTD",
+"company_number": "NI649216",
+"company_status": "dissolved",
+"date_of_creation": "2017-11-10",
+"looked_up": "2026-12-09",
+"registered_office": {
+"address_line_1": "Dnt Chartered Accountants Ormeau House",
+"address_line_2": "91-97 Ormeau Road",
+"country": "Northern Ireland",
+"locality": "Belfast",
+"postal_code": "BT7 1SH",
+"region": "County Antrim"
+},
+"sic_codes": [
+"99999"
+]
+},
 "coh:NI650371": {
 "company_name": "T-SAFE UK LTD",
 "company_number": "NI650371",
@@ -116244,6 +116551,21 @@
 "address_line_1": "No. 1 St. Paul's Square",
 "locality": "Liverpool",
 "postal_code": "L3 9SJ"
+},
+"sic_codes": []
+},
+"coh:OC315280": {
+"company_name": "STONE KING LLP",
+"company_number": "OC315280",
+"company_status": "active",
+"date_of_creation": "2005-09-20",
+"looked_up": "2026-12-09",
+"registered_office": {
+"address_line_1": "Upper Borough Court",
+"address_line_2": "Upper Borough Walls",
+"country": "England",
+"locality": "Bath",
+"postal_code": "BA1 1RG"
 },
 "sic_codes": []
 },
@@ -131171,6 +131493,10 @@
 "sic_codes": [
 "96020"
 ]
+},
+"name:badu community": {
+"looked_up": "2026-12-09",
+"not_found": true
 },
 "name:baily garner": {
 "company_name": "BAILY GARNER LLP",
@@ -149791,6 +150117,23 @@
 "86900"
 ]
 },
+"name:heales health services": {
+"company_name": "HEALES HEALTH SERVICES LTD.",
+"company_number": "05521879",
+"company_status": "active",
+"date_of_creation": "2005-07-28",
+"looked_up": "2026-12-09",
+"registered_office": {
+"address_line_1": "29 Bridge Street",
+"country": "England",
+"locality": "Hitchin",
+"postal_code": "SG5 2DF",
+"region": "Hertfordshire"
+},
+"sic_codes": [
+"86900"
+]
+},
 "name:health and education operative": {
 "company_name": "HEALTH AND EDUCATION CO-OPERATIVE LIMITED",
 "company_number": "IP031867",
@@ -154678,6 +155021,24 @@
 "name:kampakis and trading as tesseract academy": {
 "looked_up": "2026-11-25",
 "not_found": true
+},
+"name:kane international": {
+"company_name": "KANE INTERNATIONAL LIMITED",
+"company_number": "01555423",
+"company_status": "active",
+"date_of_creation": "1981-04-09",
+"looked_up": "2026-12-09",
+"registered_office": {
+"address_line_1": "Kane House Kane House",
+"address_line_2": "11 Bessemer Road",
+"country": "England",
+"locality": "Welwyn Garden City",
+"postal_code": "AL7 1GF",
+"region": "Herts"
+},
+"sic_codes": [
+"26511"
+]
 },
 "name:karakusevic carson architects": {
 "company_name": "KARAKUSEVIC CARSON ARCHITECTS LIMITED",
@@ -166738,6 +167099,24 @@
 "74902"
 ]
 },
+"name:power networks": {
+"company_name": "UK POWER NETWORKS LTD",
+"company_number": "NI649216",
+"company_status": "dissolved",
+"date_of_creation": "2017-11-10",
+"looked_up": "2026-12-09",
+"registered_office": {
+"address_line_1": "Dnt Chartered Accountants Ormeau House",
+"address_line_2": "91-97 Ormeau Road",
+"country": "Northern Ireland",
+"locality": "Belfast",
+"postal_code": "BT7 1SH",
+"region": "County Antrim"
+},
+"sic_codes": [
+"99999"
+]
+},
 "name:power networks services commercial": {
 "company_name": "UK POWER NETWORKS SERVICES (COMMERCIAL) LIMITED",
 "company_number": "02965182",
@@ -170309,6 +170688,21 @@
 },
 "sic_codes": [
 "82990"
+]
+},
+"name:rockpool licensing": {
+"company_name": "ROCKPOOL LICENSING LTD",
+"company_number": "09032149",
+"company_status": "active",
+"date_of_creation": "2014-05-09",
+"looked_up": "2026-12-09",
+"registered_office": {
+"address_line_1": "64 Southwark Bridge Road",
+"locality": "London",
+"postal_code": "SE1 0AS"
+},
+"sic_codes": [
+"77400"
 ]
 },
 "name:rocol a division of itw": {
@@ -181918,6 +182312,23 @@
 "sic_codes": [
 "58110",
 "58142"
+]
+},
+"name:wilmond waste": {
+"company_name": "WILMOND WASTE LIMITED",
+"company_number": "16505145",
+"company_status": "active",
+"date_of_creation": "2025-06-09",
+"looked_up": "2026-12-09",
+"registered_office": {
+"address_line_1": "Hillcroft",
+"address_line_2": "Much Birch",
+"country": "United Kingdom",
+"locality": "Hereford",
+"postal_code": "HR2 8HU"
+},
+"sic_codes": [
+"39000"
 ]
 },
 "name:wilson facility management services": {
