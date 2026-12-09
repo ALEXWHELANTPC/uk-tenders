@@ -45022,6 +45022,23 @@
 "33170"
 ]
 },
+"coh:04931031": {
+"company_name": "ADVANCE HE",
+"company_number": "04931031",
+"company_status": "active",
+"date_of_creation": "2003-10-14",
+"looked_up": "2026-12-09",
+"registered_office": {
+"address_line_1": "Advance He Innovation Way",
+"address_line_2": "York Science Park",
+"country": "England",
+"locality": "York",
+"postal_code": "YO10 5BR"
+},
+"sic_codes": [
+"85600"
+]
+},
 "coh:04933418": {
 "company_name": "DRAIN LINE SOUTHERN LIMITED",
 "company_number": "04933418",
@@ -99027,6 +99044,24 @@
 "32500"
 ]
 },
+"coh:13606318": {
+"company_name": "BEAMTREE UK LIMITED",
+"company_number": "13606318",
+"company_status": "active",
+"date_of_creation": "2021-09-07",
+"looked_up": "2026-12-09",
+"registered_office": {
+"address_line_1": "Newland House The Point",
+"address_line_2": "Weaver Road",
+"country": "United Kingdom",
+"locality": "Lincoln",
+"postal_code": "LN6 3QN",
+"region": "Lincolnshire"
+},
+"sic_codes": [
+"71200"
+]
+},
 "coh:13609286": {
 "company_name": "THE CATCH UP ACADEMY LTD",
 "company_number": "13609286",
@@ -127181,6 +127216,23 @@
 },
 "sic_codes": [
 "86900"
+]
+},
+"name:advance he": {
+"company_name": "ADVANCE HE",
+"company_number": "04931031",
+"company_status": "active",
+"date_of_creation": "2003-10-14",
+"looked_up": "2026-12-09",
+"registered_office": {
+"address_line_1": "Advance He Innovation Way",
+"address_line_2": "York Science Park",
+"country": "England",
+"locality": "York",
+"postal_code": "YO10 5BR"
+},
+"sic_codes": [
+"85600"
 ]
 },
 "name:advanced autoclave technologies": {
