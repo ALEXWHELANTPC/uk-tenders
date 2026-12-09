@@ -3071,6 +3071,24 @@
 "43220"
 ]
 },
+"coh:00555195": {
+"company_name": "RAOUL(HAIRDRESSERS)LIMITED",
+"company_number": "00555195",
+"company_status": "active",
+"date_of_creation": "1955-09-28",
+"looked_up": "2026-12-09",
+"registered_office": {
+"address_line_1": "Raoul (Hairdressers) Ltd",
+"address_line_2": "34 Craven Road",
+"country": "England",
+"locality": "London",
+"postal_code": "W2 3QA"
+},
+"sic_codes": [
+"96020",
+"96090"
+]
+},
 "coh:00557725": {
 "company_name": "AEBI SCHMIDT UK LIMITED",
 "company_number": "00557725",
@@ -3129,7 +3147,7 @@
 "company_number": "00571025",
 "company_status": "active",
 "date_of_creation": "1956-08-31",
-"looked_up": "2026-11-23",
+"looked_up": "2026-12-09",
 "registered_office": {
 "address_line_1": "Swansea Road",
 "address_line_2": "Gorseinon",
@@ -6046,6 +6064,24 @@
 "71122"
 ]
 },
+"coh:00972488": {
+"company_name": "BANBURY POSTICHE LIMITED",
+"company_number": "00972488",
+"company_status": "active",
+"date_of_creation": "1970-02-16",
+"looked_up": "2026-12-09",
+"registered_office": {
+"address_line_1": "Unit 10-14 Apollo Business Park Ironstone Lane",
+"address_line_2": "Wroxton",
+"country": "England",
+"locality": "Banbury",
+"postal_code": "OX15 6FE",
+"region": "Oxfordshire"
+},
+"sic_codes": [
+"32990"
+]
+},
 "coh:00973271": {
 "company_name": "CANADA LIFE LIMITED",
 "company_number": "00973271",
@@ -7206,6 +7242,23 @@
 "39000",
 "43110",
 "43120"
+]
+},
+"coh:01102211": {
+"company_name": "DEREK LEWIS LIMITED",
+"company_number": "01102211",
+"company_status": "active",
+"date_of_creation": "1973-03-16",
+"looked_up": "2026-12-09",
+"registered_office": {
+"address_line_1": "Derek Lewis Limited",
+"address_line_2": "Balby Carr Bank",
+"country": "United Kingdom",
+"locality": "Doncaster",
+"postal_code": "DN4 8DE"
+},
+"sic_codes": [
+"43999"
 ]
 },
 "coh:01103855": {
@@ -15926,6 +15979,24 @@
 "49319"
 ]
 },
+"coh:02141942": {
+"company_name": "PULSE FITNESS HOLDINGS LIMITED",
+"company_number": "02141942",
+"company_status": "active",
+"date_of_creation": "1987-06-23",
+"looked_up": "2026-12-09",
+"registered_office": {
+"address_line_1": "Radnor Park",
+"address_line_2": "Greenfield Road",
+"country": "United Kingdom",
+"locality": "Congleton",
+"postal_code": "CW12 4TW",
+"region": "Cheshire"
+},
+"sic_codes": [
+"74990"
+]
+},
 "coh:02147328": {
 "company_name": "ACCOMPLISH GROUP LIMITED",
 "company_number": "02147328",
@@ -16804,6 +16875,21 @@
 },
 "sic_codes": [
 "70229"
+]
+},
+"coh:02209019": {
+"company_name": "DHL EXEL SUPPLY CHAIN LIMITED",
+"company_number": "02209019",
+"company_status": "dissolved",
+"date_of_creation": "1987-12-29",
+"looked_up": "2026-12-09",
+"registered_office": {
+"address_line_1": "Lynton House 7-12 Tavistock Square",
+"locality": "London",
+"postal_code": "WC1H 9LT"
+},
+"sic_codes": [
+"70100"
 ]
 },
 "coh:02209114": {
@@ -19526,6 +19612,23 @@
 "78200"
 ]
 },
+"coh:02519234": {
+"company_name": "MEARS LIMITED",
+"company_number": "02519234",
+"company_status": "active",
+"date_of_creation": "1990-07-06",
+"looked_up": "2026-12-09",
+"registered_office": {
+"address_line_1": "2nd Floor Unit 5220 Valiant Court",
+"address_line_2": "Gloucester Business Park, Brockworth",
+"country": "United Kingdom",
+"locality": "Gloucester",
+"postal_code": "GL3 4FE"
+},
+"sic_codes": [
+"81100"
+]
+},
 "coh:02519887": {
 "company_name": "FINE PRINT (STOCKPORT) LIMITED",
 "company_number": "02519887",
@@ -21322,6 +21425,23 @@
 },
 "sic_codes": [
 "77320"
+]
+},
+"coh:02678011": {
+"company_name": "FREESTYLE HAIR COMPANY LTD.",
+"company_number": "02678011",
+"company_status": "active",
+"date_of_creation": "1992-01-15",
+"looked_up": "2026-12-09",
+"registered_office": {
+"address_line_1": "23 Haigh Park",
+"address_line_2": "Whitehill Industrial Estate",
+"locality": "Reddish",
+"postal_code": "SK4 1QR",
+"region": "Stockport"
+},
+"sic_codes": [
+"96020"
 ]
 },
 "coh:02678809": {
@@ -29676,6 +29796,22 @@
 "46900"
 ]
 },
+"coh:03354902": {
+"company_name": "MOORE-WILSON NEW MEDIA LTD.",
+"company_number": "03354902",
+"company_status": "active",
+"date_of_creation": "1997-04-17",
+"looked_up": "2026-12-09",
+"registered_office": {
+"address_line_1": "Portway Centre Old Sarum Park",
+"address_line_2": "Old Sarum",
+"locality": "Salisbury",
+"postal_code": "SP4 6EB"
+},
+"sic_codes": [
+"62090"
+]
+},
 "coh:03357539": {
 "company_name": "KINGSFIELD COMPUTER PRODUCTS LIMITED",
 "company_number": "03357539",
@@ -29877,6 +30013,26 @@
 },
 "sic_codes": [
 "85590"
+]
+},
+"coh:03369640": {
+"company_name": "DAXBOURNE INTERNATIONAL LIMITED",
+"company_number": "03369640",
+"company_status": "active",
+"date_of_creation": "1997-05-13",
+"looked_up": "2026-12-09",
+"registered_office": {
+"address_line_1": "3 Lombard Street",
+"address_line_2": "C/O Mercer And Hole",
+"country": "England",
+"locality": "London",
+"postal_code": "EC3V 9AA"
+},
+"sic_codes": [
+"46900",
+"47190",
+"47789",
+"47910"
 ]
 },
 "coh:03370225": {
@@ -31698,6 +31854,24 @@
 "sic_codes": [
 "87300",
 "88990"
+]
+},
+"coh:03571736": {
+"company_name": "CLASSIC LIFTS (SCOTLAND) LIMITED",
+"company_number": "03571736",
+"company_status": "active",
+"date_of_creation": "1998-05-28",
+"looked_up": "2026-12-09",
+"registered_office": {
+"address_line_1": "Complii House Avonbury Business Park",
+"address_line_2": "Howes Lane",
+"country": "United Kingdom",
+"locality": "Bicester",
+"postal_code": "OX26 2UA",
+"region": "Oxfordshire"
+},
+"sic_codes": [
+"71129"
 ]
 },
 "coh:03575436": {
@@ -34682,6 +34856,23 @@
 },
 "sic_codes": [
 "86900"
+]
+},
+"coh:03866683": {
+"company_name": "SKILLS FOR CARE LTD",
+"company_number": "03866683",
+"company_status": "active",
+"date_of_creation": "1999-10-27",
+"looked_up": "2026-12-09",
+"registered_office": {
+"address_line_1": "West Village",
+"address_line_2": "Wellington Street",
+"country": "England",
+"locality": "Leeds",
+"postal_code": "LS1 4LT"
+},
+"sic_codes": [
+"85590"
 ]
 },
 "coh:03866732": {
@@ -44737,6 +44928,24 @@
 "32990"
 ]
 },
+"coh:04772229": {
+"company_name": "CYCLIFE UK LTD",
+"company_number": "04772229",
+"company_status": "active",
+"date_of_creation": "2003-05-20",
+"looked_up": "2026-12-09",
+"registered_office": {
+"address_line_1": "1 Joseph Noble Road Joseph Noble Road, Lillyhall Industrial Estate",
+"address_line_2": "Lillyhall",
+"country": "England",
+"locality": "Workington",
+"postal_code": "CA14 4JX",
+"region": "Cumbria"
+},
+"sic_codes": [
+"38220"
+]
+},
 "coh:04773536": {
 "company_name": "DATA8 LIMITED",
 "company_number": "04773536",
@@ -48525,6 +48734,24 @@
 "70229"
 ]
 },
+"coh:05250672": {
+"company_name": "BROWNS MORE HAIR NOW LIMITED",
+"company_number": "05250672",
+"company_status": "active",
+"date_of_creation": "2004-10-05",
+"looked_up": "2026-12-09",
+"registered_office": {
+"address_line_1": "Lindsey House Brunel Way",
+"address_line_2": "Severalls Industrial Park",
+"country": "United Kingdom",
+"locality": "Colchester",
+"postal_code": "CO4 9QX",
+"region": "Essex"
+},
+"sic_codes": [
+"96090"
+]
+},
 "coh:05252571": {
 "company_name": "DIRECT HEALTHCARE GROUP LIMITED",
 "company_number": "05252571",
@@ -49809,6 +50036,23 @@
 },
 "sic_codes": [
 "43991"
+]
+},
+"coh:05396062": {
+"company_name": "TOPDESK UK LIMITED",
+"company_number": "05396062",
+"company_status": "active",
+"date_of_creation": "2005-03-17",
+"looked_up": "2026-12-09",
+"registered_office": {
+"address_line_1": "5 Elstree Gate",
+"address_line_2": "Elstree Way",
+"locality": "Borehamwood",
+"postal_code": "WD6 1JD",
+"region": "Hertfordshire"
+},
+"sic_codes": [
+"62020"
 ]
 },
 "coh:05398303": {
@@ -54399,6 +54643,22 @@
 "84250"
 ]
 },
+"coh:06036730": {
+"company_name": "DIGNITY WIGS LTD",
+"company_number": "06036730",
+"company_status": "active",
+"date_of_creation": "2006-12-22",
+"looked_up": "2026-12-09",
+"registered_office": {
+"address_line_1": "2 Charter Lane, Charnock Richard",
+"address_line_2": "Chorley",
+"locality": "Lancashire",
+"postal_code": "PR7 5LZ"
+},
+"sic_codes": [
+"47789"
+]
+},
 "coh:06036900": {
 "company_name": "CARE 4 U HOMECARE AGENCY LIMITED",
 "company_number": "06036900",
@@ -54431,6 +54691,23 @@
 "sic_codes": [
 "02400",
 "70229"
+]
+},
+"coh:06044244": {
+"company_name": "THEATRE AND ENDOSCOPY SERVICE TECHNICIANS LIMITED",
+"company_number": "06044244",
+"company_status": "active",
+"date_of_creation": "2007-01-08",
+"looked_up": "2026-12-09",
+"registered_office": {
+"address_line_1": "Test House",
+"address_line_2": "Unit 8 Whieldon Road",
+"locality": "Stoke-On-Trent",
+"postal_code": "ST4 4JP",
+"region": "Staffordshire"
+},
+"sic_codes": [
+"86900"
 ]
 },
 "coh:06045519": {
@@ -56306,6 +56583,23 @@
 },
 "sic_codes": [
 "86220"
+]
+},
+"coh:06373035": {
+"company_name": "TIME 4 SPORT UK LTD",
+"company_number": "06373035",
+"company_status": "active",
+"date_of_creation": "2007-09-17",
+"looked_up": "2026-12-09",
+"registered_office": {
+"address_line_1": "Michelin Sports Centre Rosetree Avenue",
+"address_line_2": "Trent Vale",
+"country": "England",
+"locality": "Stoke On Trent",
+"postal_code": "ST4 6NL"
+},
+"sic_codes": [
+"93199"
 ]
 },
 "coh:06373652": {
@@ -60294,6 +60588,24 @@
 "70229"
 ]
 },
+"coh:06816037": {
+"company_name": "WILLS WIGS LIMITED",
+"company_number": "06816037",
+"company_status": "active",
+"date_of_creation": "2009-02-11",
+"looked_up": "2026-12-09",
+"registered_office": {
+"address_line_1": "The Courtyard",
+"address_line_2": "19 High Street",
+"country": "England",
+"locality": "Pershore",
+"postal_code": "WR10 1AA",
+"region": "Worcestershire"
+},
+"sic_codes": [
+"96020"
+]
+},
 "coh:06823225": {
 "company_name": "GROUNDWORK WEST MIDLANDS",
 "company_number": "06823225",
@@ -60396,6 +60708,23 @@
 },
 "sic_codes": [
 "42110"
+]
+},
+"coh:06831163": {
+"company_name": "CRAVENCROFT LIMITED",
+"company_number": "06831163",
+"company_status": "active",
+"date_of_creation": "2009-02-26",
+"looked_up": "2026-12-09",
+"registered_office": {
+"address_line_1": "41 High Street",
+"country": "England",
+"locality": "Rochester",
+"postal_code": "ME1 1LN",
+"region": "Kent"
+},
+"sic_codes": [
+"96090"
 ]
 },
 "coh:06831840": {
@@ -61162,7 +61491,7 @@
 "company_number": "06903140",
 "company_status": "active",
 "date_of_creation": "2009-05-12",
-"looked_up": "2026-11-26",
+"looked_up": "2026-12-09",
 "registered_office": {
 "address_line_1": "Academy Court",
 "address_line_2": "94 Chancery Lane",
@@ -62367,6 +62696,25 @@
 "87200",
 "88100",
 "88990"
+]
+},
+"coh:07035754": {
+"company_name": "BETTY BROWN WIGS LIMITED",
+"company_number": "07035754",
+"company_status": "active",
+"date_of_creation": "2009-09-30",
+"looked_up": "2026-12-09",
+"registered_office": {
+"address_line_1": "Ground Floor Osborne House",
+"address_line_2": "20 Victoria Avenue",
+"country": "United Kingdom",
+"locality": "Harrogate",
+"postal_code": "HG1 5QY",
+"region": "North Yorkshire"
+},
+"sic_codes": [
+"47789",
+"86900"
 ]
 },
 "coh:07036553": {
@@ -65228,6 +65576,22 @@
 },
 "sic_codes": []
 },
+"coh:07378511": {
+"company_name": "FROBISHERS WIGS LTD",
+"company_number": "07378511",
+"company_status": "active",
+"date_of_creation": "2010-09-16",
+"looked_up": "2026-12-09",
+"registered_office": {
+"address_line_1": "23 St. Helens Street",
+"country": "England",
+"locality": "Ipswich",
+"postal_code": "IP4 1HH"
+},
+"sic_codes": [
+"47190"
+]
+},
 "coh:07379830": {
 "company_name": "MINICAB SERVICES (COLCHESTER) LIMITED",
 "company_number": "07379830",
@@ -66461,6 +66825,23 @@
 "94990"
 ]
 },
+"coh:07538359": {
+"company_name": "WYCHWOOD PLAY SERVICES LIMITED",
+"company_number": "07538359",
+"company_status": "active",
+"date_of_creation": "2011-02-22",
+"looked_up": "2026-12-09",
+"registered_office": {
+"address_line_1": "Martland Mill Mart Lane",
+"address_line_2": "Burscough",
+"locality": "Ormskirk",
+"postal_code": "L40 0SD",
+"region": "Lancashire"
+},
+"sic_codes": [
+"42210"
+]
+},
 "coh:07540473": {
 "company_name": "TSPRO LTD",
 "company_number": "07540473",
@@ -66733,6 +67114,23 @@
 },
 "sic_codes": [
 "62090"
+]
+},
+"coh:07557877": {
+"company_name": "HCRG CARE SERVICES LTD",
+"company_number": "07557877",
+"company_status": "active",
+"date_of_creation": "2011-03-09",
+"looked_up": "2026-12-09",
+"registered_office": {
+"address_line_1": "The Heath Business And Technical Park",
+"country": "United Kingdom",
+"locality": "Runcorn",
+"postal_code": "WA7 4QX",
+"region": "Cheshire"
+},
+"sic_codes": [
+"86210"
 ]
 },
 "coh:07558439": {
@@ -67202,6 +67600,23 @@
 },
 "sic_codes": [
 "93290"
+]
+},
+"coh:07598299": {
+"company_name": "ACTUA SOLUTIONS LTD",
+"company_number": "07598299",
+"company_status": "active",
+"date_of_creation": "2011-04-11",
+"looked_up": "2026-12-09",
+"registered_office": {
+"address_line_1": "Suite 7e The Plaza",
+"address_line_2": "Old Hall Street",
+"country": "England",
+"locality": "Liverpool",
+"postal_code": "L3 9QJ"
+},
+"sic_codes": [
+"74909"
 ]
 },
 "coh:07598990": {
@@ -67719,6 +68134,24 @@
 },
 "sic_codes": [
 "46342"
+]
+},
+"coh:07679839": {
+"company_name": "HAIR TO WARE LTD",
+"company_number": "07679839",
+"company_status": "active",
+"date_of_creation": "2011-06-23",
+"looked_up": "2026-12-09",
+"registered_office": {
+"address_line_1": "Belfry House",
+"address_line_2": "Bell Lane",
+"country": "England",
+"locality": "Hertford",
+"postal_code": "SG14 1BP",
+"region": "Hertfordshire"
+},
+"sic_codes": [
+"47789"
 ]
 },
 "coh:07684840": {
@@ -68630,6 +69063,21 @@
 },
 "sic_codes": [
 "74901"
+]
+},
+"coh:07807311": {
+"company_name": "MAX BIKES PR LIMITED",
+"company_number": "07807311",
+"company_status": "active",
+"date_of_creation": "2011-10-12",
+"looked_up": "2026-12-09",
+"registered_office": {
+"address_line_1": "36 Percy Street",
+"locality": "Shrewsbury",
+"postal_code": "SY1 2QQ"
+},
+"sic_codes": [
+"47640"
 ]
 },
 "coh:07809606": {
@@ -73767,6 +74215,22 @@
 "41100"
 ]
 },
+"coh:08526127": {
+"company_name": "EMBRACE (CHELTENHAM) LIMITED",
+"company_number": "08526127",
+"company_status": "active",
+"date_of_creation": "2013-05-13",
+"looked_up": "2026-12-09",
+"registered_office": {
+"address_line_1": "23 Reindeer Court",
+"address_line_2": "Off Mealcheapen Street",
+"locality": "Worcester",
+"postal_code": "WR1 2DS"
+},
+"sic_codes": [
+"47710"
+]
+},
 "coh:08534898": {
 "company_name": "RE-GEN (UK) CONSTRUCTION LIMITED",
 "company_number": "08534898",
@@ -75125,6 +75589,23 @@
 },
 "sic_codes": [
 "85590"
+]
+},
+"coh:08707155": {
+"company_name": "RAPID CONSULTING ENGINEERS LIMITED",
+"company_number": "08707155",
+"company_status": "active",
+"date_of_creation": "2013-09-26",
+"looked_up": "2026-12-09",
+"registered_office": {
+"address_line_1": "Unit G3 Leafbridge Business Park",
+"address_line_2": "North Hykeham",
+"country": "England",
+"locality": "Lincoln",
+"postal_code": "LN6 9WG"
+},
+"sic_codes": [
+"71122"
 ]
 },
 "coh:08707642": {
@@ -76570,6 +77051,23 @@
 "71122"
 ]
 },
+"coh:08869734": {
+"company_name": "MORGANS WIGS LTD",
+"company_number": "08869734",
+"company_status": "active",
+"date_of_creation": "2014-01-30",
+"looked_up": "2026-12-09",
+"registered_office": {
+"address_line_1": "Prior House",
+"address_line_2": "129 High Street",
+"country": "Wales",
+"locality": "Prestatyn",
+"postal_code": "LL19 9AS"
+},
+"sic_codes": [
+"96020"
+]
+},
 "coh:08873191": {
 "company_name": "GLD TECHNICAL CONSULTING LIMITED",
 "company_number": "08873191",
@@ -77647,6 +78145,23 @@
 "45190",
 "45200",
 "70229"
+]
+},
+"coh:09045514": {
+"company_name": "WIGGIT LTD",
+"company_number": "09045514",
+"company_status": "active",
+"date_of_creation": "2014-05-19",
+"looked_up": "2026-12-09",
+"registered_office": {
+"address_line_1": "Unit 4 Ronald Rolph Court",
+"address_line_2": "Wadloes Road",
+"country": "England",
+"locality": "Cambridge",
+"postal_code": "CB5 8PX"
+},
+"sic_codes": [
+"47910"
 ]
 },
 "coh:09049302": {
@@ -79980,6 +80495,25 @@
 "71129"
 ]
 },
+"coh:09481960": {
+"company_name": "WIGS BOUTIQUE LTD",
+"company_number": "09481960",
+"company_status": "active",
+"date_of_creation": "2015-03-10",
+"looked_up": "2026-12-09",
+"registered_office": {
+"address_line_1": "34 Boulevard",
+"country": "United Kingdom",
+"locality": "Weston-Super-Mare",
+"postal_code": "BS23 1NF",
+"region": "Somerset"
+},
+"sic_codes": [
+"47789",
+"47910",
+"96020"
+]
+},
 "coh:09483451": {
 "company_name": "CTRL HUB LIMITED",
 "company_number": "09483451",
@@ -81190,6 +81724,22 @@
 "43120"
 ]
 },
+"coh:09685712": {
+"company_name": "NORTH STAFFORDSHIRE GP FEDERATION LIMITED",
+"company_number": "09685712",
+"company_status": "active",
+"date_of_creation": "2015-07-14",
+"looked_up": "2026-12-09",
+"registered_office": {
+"address_line_1": "511 Etruria Road",
+"country": "England",
+"locality": "Stoke-On-Trent",
+"postal_code": "ST4 6HT"
+},
+"sic_codes": [
+"94120"
+]
+},
 "coh:09686622": {
 "company_name": "UNITY MEDIA EASTERN LIMITED",
 "company_number": "09686622",
@@ -81784,6 +82334,23 @@
 "sic_codes": [
 "62020",
 "70229"
+]
+},
+"coh:09767951": {
+"company_name": "HOMELINK HEALTHCARE LIMITED",
+"company_number": "09767951",
+"company_status": "active",
+"date_of_creation": "2015-09-08",
+"looked_up": "2026-12-09",
+"registered_office": {
+"address_line_1": "Mimet House",
+"address_line_2": "5a Praed Street",
+"country": "England",
+"locality": "London",
+"postal_code": "W2 1NJ"
+},
+"sic_codes": [
+"86210"
 ]
 },
 "coh:09774296": {
@@ -85341,6 +85908,24 @@
 "71111"
 ]
 },
+"coh:10359851": {
+"company_name": "TOTAL INSIGNIA LTD",
+"company_number": "10359851",
+"company_status": "active",
+"date_of_creation": "2016-09-05",
+"looked_up": "2026-12-09",
+"registered_office": {
+"address_line_1": "The Gatehouse Imperial Mill",
+"address_line_2": "Gorse Street",
+"country": "England",
+"locality": "Blackburn",
+"postal_code": "BB1 3EU",
+"region": "Lancashire"
+},
+"sic_codes": [
+"47990"
+]
+},
 "coh:10360543": {
 "company_name": "ROCK RAIL EAST ANGLIA PLC",
 "company_number": "10360543",
@@ -86039,6 +86624,23 @@
 },
 "sic_codes": [
 "74901"
+]
+},
+"coh:10490448": {
+"company_name": "THE WONDERFUL WIG COMPANY LIMITED",
+"company_number": "10490448",
+"company_status": "active",
+"date_of_creation": "2016-11-22",
+"looked_up": "2026-12-09",
+"registered_office": {
+"address_line_1": "28 Lime Street Ouseburn",
+"country": "England",
+"locality": "Newcastle Upon Tyne",
+"postal_code": "NE1 2PL",
+"region": "Tyne & Wear"
+},
+"sic_codes": [
+"47750"
 ]
 },
 "coh:10498997": {
@@ -86998,6 +87600,23 @@
 "sic_codes": [
 "64209",
 "70100"
+]
+},
+"coh:10660712": {
+"company_name": "CLOUD GATEWAY LIMITED",
+"company_number": "10660712",
+"company_status": "active",
+"date_of_creation": "2017-03-09",
+"looked_up": "2026-12-09",
+"registered_office": {
+"address_line_1": "7th & 8th Floors 24 King William Street",
+"country": "United Kingdom",
+"locality": "London",
+"postal_code": "EC4R 9AT"
+},
+"sic_codes": [
+"62012",
+"62020"
 ]
 },
 "coh:10664777": {
@@ -89674,6 +90293,23 @@
 "88100"
 ]
 },
+"coh:11120462": {
+"company_name": "WIGSTON PAPER LIMITED",
+"company_number": "11120462",
+"company_status": "active",
+"date_of_creation": "2017-12-20",
+"looked_up": "2026-12-09",
+"registered_office": {
+"address_line_1": "Jubilee House Whitwick Business Park",
+"address_line_2": "Stenson Road",
+"country": "United Kingdom",
+"locality": "Coalville",
+"postal_code": "LE67 4NA"
+},
+"sic_codes": [
+"46760"
+]
+},
 "coh:11122483": {
 "company_name": "HARINGEY EDUCATION PARTNERSHIP",
 "company_number": "11122483",
@@ -91939,6 +92575,23 @@
 "98000"
 ]
 },
+"coh:11497298": {
+"company_name": "TO ALL MY BLACK GIRLS LTD",
+"company_number": "11497298",
+"company_status": "active",
+"date_of_creation": "2018-08-02",
+"looked_up": "2026-12-09",
+"registered_office": {
+"address_line_1": "The Quad One Lexicon",
+"address_line_2": "High Street",
+"country": "England",
+"locality": "Bracknell",
+"postal_code": "RG12 1DG"
+},
+"sic_codes": [
+"47910"
+]
+},
 "coh:11501743": {
 "company_name": "RELM GROUP LTD",
 "company_number": "11501743",
@@ -93323,6 +93976,22 @@
 },
 "sic_codes": [
 "68320"
+]
+},
+"coh:11762819": {
+"company_name": "FUZZY LABS LIMITED",
+"company_number": "11762819",
+"company_status": "active",
+"date_of_creation": "2019-01-11",
+"looked_up": "2026-12-09",
+"registered_office": {
+"address_line_1": "123 Wellington Road South",
+"country": "United Kingdom",
+"locality": "Stockport",
+"postal_code": "SK1 3TH"
+},
+"sic_codes": [
+"62020"
 ]
 },
 "coh:11765304": {
@@ -96626,6 +97295,24 @@
 "82110"
 ]
 },
+"coh:12449008": {
+"company_name": "KNIBBS & CO. LTD",
+"company_number": "12449008",
+"company_status": "active",
+"date_of_creation": "2020-02-07",
+"looked_up": "2026-12-09",
+"registered_office": {
+"address_line_1": "Verve Hair Loss, No 2 Warehouse",
+"address_line_2": "The Wharf",
+"country": "England",
+"locality": "Sowerby Bridge",
+"postal_code": "HX6 2AG",
+"region": "West Yorkshire"
+},
+"sic_codes": [
+"86900"
+]
+},
 "coh:12449405": {
 "company_name": "THE ROADRUNNERS GROUP LIMITED",
 "company_number": "12449405",
@@ -97330,6 +98017,22 @@
 },
 "sic_codes": [
 "43999"
+]
+},
+"coh:12561377": {
+"company_name": "SMARTER CARE PROVISION LIMITED",
+"company_number": "12561377",
+"company_status": "active",
+"date_of_creation": "2020-04-17",
+"looked_up": "2026-12-09",
+"registered_office": {
+"address_line_1": "6-10 Dunston Street",
+"country": "England",
+"locality": "London",
+"postal_code": "E8 4EB"
+},
+"sic_codes": [
+"86900"
 ]
 },
 "coh:12565515": {
@@ -102262,6 +102965,22 @@
 "96090"
 ]
 },
+"coh:13726707": {
+"company_name": "THE ROCHE HAIR EXPERIENCE LTD",
+"company_number": "13726707",
+"company_status": "active",
+"date_of_creation": "2021-11-05",
+"looked_up": "2026-12-09",
+"registered_office": {
+"address_line_1": "59 Sidmouth Avenue",
+"country": "England",
+"locality": "Stafford",
+"postal_code": "ST17 0HF"
+},
+"sic_codes": [
+"47789"
+]
+},
 "coh:13730994": {
 "company_name": "ST IVES BARRISTERS LIMITED",
 "company_number": "13730994",
@@ -106206,6 +106925,22 @@
 "41100"
 ]
 },
+"coh:14664807": {
+"company_name": "BLACKWATER ENGINEERING CONSULTANCY AND MARINE TRAINING LIMITED",
+"company_number": "14664807",
+"company_status": "active",
+"date_of_creation": "2023-02-15",
+"looked_up": "2026-12-09",
+"registered_office": {
+"address_line_1": "44 Mayflower Drive",
+"country": "England",
+"locality": "Maldon",
+"postal_code": "CM9 6XX"
+},
+"sic_codes": [
+"71122"
+]
+},
 "coh:14666255": {
 "company_name": "NEXUS TAXIS LIMITED",
 "company_number": "14666255",
@@ -106434,6 +107169,22 @@
 "sic_codes": [
 "42990",
 "71129"
+]
+},
+"coh:14708410": {
+"company_name": "ME AGAIN HAIR LTD",
+"company_number": "14708410",
+"company_status": "active",
+"date_of_creation": "2023-03-06",
+"looked_up": "2026-12-09",
+"registered_office": {
+"address_line_1": "309-311 Ecclesall Road",
+"country": "England",
+"locality": "Sheffield",
+"postal_code": "S11 8NX"
+},
+"sic_codes": [
+"96020"
 ]
 },
 "coh:14713411": {
@@ -108143,6 +108894,24 @@
 "sic_codes": [
 "84120",
 "86900"
+]
+},
+"coh:15140561": {
+"company_name": "SOFEMME LTD",
+"company_number": "15140561",
+"company_status": "active",
+"date_of_creation": "2023-09-15",
+"looked_up": "2026-12-09",
+"registered_office": {
+"address_line_1": "Bartle House",
+"address_line_2": "9 Oxford Court",
+"country": "England",
+"locality": "Manchester",
+"postal_code": "M2 3WQ"
+},
+"sic_codes": [
+"47789",
+"47910"
 ]
 },
 "coh:15145192": {
@@ -111483,6 +112252,24 @@
 "47749"
 ]
 },
+"coh:16268472": {
+"company_name": "VICTORIA GRANT (MAB) LIMITED",
+"company_number": "16268472",
+"company_status": "active",
+"date_of_creation": "2025-02-21",
+"looked_up": "2026-12-09",
+"registered_office": {
+"address_line_1": "Waterways High Street",
+"address_line_2": "Uppermill",
+"country": "United Kingdom",
+"locality": "Oldham",
+"postal_code": "OL3 6HT",
+"region": "Lancashire"
+},
+"sic_codes": [
+"32990"
+]
+},
 "coh:16274174": {
 "company_name": "CLINICAL DI LIMITED",
 "company_number": "16274174",
@@ -111568,6 +112355,22 @@
 },
 "sic_codes": [
 "64209"
+]
+},
+"coh:16295348": {
+"company_name": "LUXURY CO. HAIR LIMITED",
+"company_number": "16295348",
+"company_status": "active",
+"date_of_creation": "2025-03-05",
+"looked_up": "2026-12-09",
+"registered_office": {
+"address_line_1": "9 Park Road",
+"country": "England",
+"locality": "Cannock",
+"postal_code": "WS11 1JN"
+},
+"sic_codes": [
+"47990"
 ]
 },
 "coh:16299916": {
@@ -114938,6 +115741,10 @@
 },
 "coh:6802155": {
 "looked_up": "2026-11-23",
+"not_found": true
+},
+"coh:6835794": {
+"looked_up": "2026-12-09",
 "not_found": true
 },
 "coh:688424": {
@@ -128498,6 +129305,22 @@
 "64203"
 ]
 },
+"coh:SC809325": {
+"company_name": "GMA AIR CONDITIONING LTD",
+"company_number": "SC809325",
+"company_status": "active",
+"date_of_creation": "2024-05-02",
+"looked_up": "2026-12-09",
+"registered_office": {
+"address_line_1": "1 Thorburn Walk",
+"country": "Scotland",
+"locality": "Bonnyrigg",
+"postal_code": "EH19 3TB"
+},
+"sic_codes": [
+"43220"
+]
+},
 "coh:SC812678": {
 "company_name": "TEVIOT TAXI LIMITED",
 "company_number": "SC812678",
@@ -129697,6 +130520,10 @@
 "49320"
 ]
 },
+"name:aberconwy car hire": {
+"looked_up": "2026-12-09",
+"not_found": true
+},
 "name:abi hunt consultancy enabled archaeology foundation": {
 "looked_up": "2026-11-23",
 "not_found": true
@@ -130592,6 +131419,10 @@
 "sic_codes": [
 "43390"
 ]
+},
+"name:aderans t a trendco": {
+"looked_up": "2026-12-09",
+"not_found": true
 },
 "name:adeson cabs": {
 "company_name": "ADESON CABS LIMITED",
@@ -131759,6 +132590,10 @@
 "68209"
 ]
 },
+"name:allen carr s easyway": {
+"looked_up": "2026-12-09",
+"not_found": true
+},
 "name:allen speech language": {
 "company_name": "ALLEN SPEECH & LANGUAGE LTD",
 "company_number": "08706348",
@@ -132666,6 +133501,10 @@
 },
 "name:anglian water": {
 "looked_up": "2026-11-23",
+"not_found": true
+},
+"name:ann sterling": {
+"looked_up": "2026-12-09",
 "not_found": true
 },
 "name:anna freud centre": {
@@ -135019,6 +135858,24 @@
 "29100"
 ]
 },
+"name:banbury postiche": {
+"company_name": "BANBURY POSTICHE LIMITED",
+"company_number": "00972488",
+"company_status": "active",
+"date_of_creation": "1970-02-16",
+"looked_up": "2026-12-09",
+"registered_office": {
+"address_line_1": "Unit 10-14 Apollo Business Park Ironstone Lane",
+"address_line_2": "Wroxton",
+"country": "England",
+"locality": "Banbury",
+"postal_code": "OX15 6FE",
+"region": "Oxfordshire"
+},
+"sic_codes": [
+"32990"
+]
+},
 "name:bandera agency": {
 "company_name": "BANDERA AGENCY LIMITED",
 "company_number": "14578014",
@@ -135946,6 +136803,25 @@
 },
 "sic_codes": [
 "96090"
+]
+},
+"name:betty brown wigs": {
+"company_name": "BETTY BROWN WIGS LIMITED",
+"company_number": "07035754",
+"company_status": "active",
+"date_of_creation": "2009-09-30",
+"looked_up": "2026-12-09",
+"registered_office": {
+"address_line_1": "Ground Floor Osborne House",
+"address_line_2": "20 Victoria Avenue",
+"country": "United Kingdom",
+"locality": "Harrogate",
+"postal_code": "HG1 5QY",
+"region": "North Yorkshire"
+},
+"sic_codes": [
+"47789",
+"86900"
 ]
 },
 "name:bevan brittan": {
@@ -137430,6 +138306,24 @@
 "45200"
 ]
 },
+"name:browns more hair now": {
+"company_name": "BROWNS MORE HAIR NOW LIMITED",
+"company_number": "05250672",
+"company_status": "active",
+"date_of_creation": "2004-10-05",
+"looked_up": "2026-12-09",
+"registered_office": {
+"address_line_1": "Lindsey House Brunel Way",
+"address_line_2": "Severalls Industrial Park",
+"country": "United Kingdom",
+"locality": "Colchester",
+"postal_code": "CO4 9QX",
+"region": "Essex"
+},
+"sic_codes": [
+"96090"
+]
+},
 "name:broxap": {
 "company_name": "BROXAP LIMITED",
 "company_number": "02583752",
@@ -138725,6 +139619,23 @@
 "postal_code": "SW19 7PA"
 },
 "sic_codes": []
+},
+"name:car hire day of swansea": {
+"company_name": "CAR HIRE (DAY OF SWANSEA) LIMITED",
+"company_number": "00571025",
+"company_status": "active",
+"date_of_creation": "1956-08-31",
+"looked_up": "2026-12-09",
+"registered_office": {
+"address_line_1": "Swansea Road",
+"address_line_2": "Gorseinon",
+"care_of": "C E M DAY LIMITED",
+"locality": "Swansea",
+"postal_code": "SA4 4LL"
+},
+"sic_codes": [
+"77110"
+]
 },
 "name:car hire day of swansea t a day s fleet day s rental": {
 "looked_up": "2026-12-08",
@@ -140338,6 +141249,10 @@
 "43120"
 ]
 },
+"name:chemical treatment services ireland": {
+"looked_up": "2026-12-09",
+"not_found": true
+},
 "name:cherry specialised transport services": {
 "company_name": "CHERRY SPECIALISED TRANSPORT SERVICES LTD",
 "company_number": "09725796",
@@ -141129,6 +142044,23 @@
 },
 "sic_codes": [
 "70229"
+]
+},
+"name:cloud gateway": {
+"company_name": "CLOUD GATEWAY LIMITED",
+"company_number": "10660712",
+"company_status": "active",
+"date_of_creation": "2017-03-09",
+"looked_up": "2026-12-09",
+"registered_office": {
+"address_line_1": "7th & 8th Floors 24 King William Street",
+"country": "United Kingdom",
+"locality": "London",
+"postal_code": "EC4R 9AT"
+},
+"sic_codes": [
+"62012",
+"62020"
 ]
 },
 "name:cloudera": {
@@ -143433,6 +144365,24 @@
 "looked_up": "2026-12-03",
 "not_found": true
 },
+"name:cyclife": {
+"company_name": "CYCLIFE UK LTD",
+"company_number": "04772229",
+"company_status": "active",
+"date_of_creation": "2003-05-20",
+"looked_up": "2026-12-09",
+"registered_office": {
+"address_line_1": "1 Joseph Noble Road Joseph Noble Road, Lillyhall Industrial Estate",
+"address_line_2": "Lillyhall",
+"country": "England",
+"locality": "Workington",
+"postal_code": "CA14 4JX",
+"region": "Cumbria"
+},
+"sic_codes": [
+"38220"
+]
+},
 "name:cygnet mids ld asd": {
 "looked_up": "2026-12-08",
 "not_found": true
@@ -143946,6 +144896,26 @@
 },
 "sic_codes": [
 "77110"
+]
+},
+"name:daxbourne international": {
+"company_name": "DAXBOURNE INTERNATIONAL LIMITED",
+"company_number": "03369640",
+"company_status": "active",
+"date_of_creation": "1997-05-13",
+"looked_up": "2026-12-09",
+"registered_office": {
+"address_line_1": "3 Lombard Street",
+"address_line_2": "C/O Mercer And Hole",
+"country": "England",
+"locality": "London",
+"postal_code": "EC3V 9AA"
+},
+"sic_codes": [
+"46900",
+"47190",
+"47789",
+"47910"
 ]
 },
 "name:day architectural": {
@@ -144743,6 +145713,22 @@
 },
 "sic_codes": [
 "86900"
+]
+},
+"name:dignity wigs": {
+"company_name": "DIGNITY WIGS LTD",
+"company_number": "06036730",
+"company_status": "active",
+"date_of_creation": "2006-12-22",
+"looked_up": "2026-12-09",
+"registered_office": {
+"address_line_1": "2 Charter Lane, Charnock Richard",
+"address_line_2": "Chorley",
+"locality": "Lancashire",
+"postal_code": "PR7 5LZ"
+},
+"sic_codes": [
+"47789"
 ]
 },
 "name:digventures": {
@@ -146739,6 +147725,22 @@
 "sic_codes": [
 "39000",
 "43999"
+]
+},
+"name:embrace cheltenham": {
+"company_name": "EMBRACE (CHELTENHAM) LIMITED",
+"company_number": "08526127",
+"company_status": "active",
+"date_of_creation": "2013-05-13",
+"looked_up": "2026-12-09",
+"registered_office": {
+"address_line_1": "23 Reindeer Court",
+"address_line_2": "Off Mealcheapen Street",
+"locality": "Worcester",
+"postal_code": "WR1 2DS"
+},
+"sic_codes": [
+"47710"
 ]
 },
 "name:emcon services": {
@@ -150178,6 +151180,23 @@
 "looked_up": "2026-11-23",
 "not_found": true
 },
+"name:freestyle hair": {
+"company_name": "FREESTYLE HAIR COMPANY LTD.",
+"company_number": "02678011",
+"company_status": "active",
+"date_of_creation": "1992-01-15",
+"looked_up": "2026-12-09",
+"registered_office": {
+"address_line_1": "23 Haigh Park",
+"address_line_2": "Whitehill Industrial Estate",
+"locality": "Reddish",
+"postal_code": "SK4 1QR",
+"region": "Stockport"
+},
+"sic_codes": [
+"96020"
+]
+},
 "name:fresenius kabi": {
 "company_name": "FRESENIUS KABI LIMITED",
 "company_number": "02182135",
@@ -150255,6 +151274,22 @@
 "47749",
 "86210",
 "86220"
+]
+},
+"name:frobishers wigs": {
+"company_name": "FROBISHERS WIGS LTD",
+"company_number": "07378511",
+"company_status": "active",
+"date_of_creation": "2010-09-16",
+"looked_up": "2026-12-09",
+"registered_office": {
+"address_line_1": "23 St. Helens Street",
+"country": "England",
+"locality": "Ipswich",
+"postal_code": "IP4 1HH"
+},
+"sic_codes": [
+"47190"
 ]
 },
 "name:frontier bus hire": {
@@ -150676,6 +151711,22 @@
 "sic_codes": [
 "62012",
 "63110"
+]
+},
+"name:fuzzy labs": {
+"company_name": "FUZZY LABS LIMITED",
+"company_number": "11762819",
+"company_status": "active",
+"date_of_creation": "2019-01-11",
+"looked_up": "2026-12-09",
+"registered_office": {
+"address_line_1": "123 Wellington Road South",
+"country": "United Kingdom",
+"locality": "Stockport",
+"postal_code": "SK1 3TH"
+},
+"sic_codes": [
+"62020"
 ]
 },
 "name:g a barnie group": {
@@ -153043,6 +154094,28 @@
 "looked_up": "2026-11-30",
 "not_found": true
 },
+"name:hair to ware": {
+"company_name": "HAIR TO WARE LTD",
+"company_number": "07679839",
+"company_status": "active",
+"date_of_creation": "2011-06-23",
+"looked_up": "2026-12-09",
+"registered_office": {
+"address_line_1": "Belfry House",
+"address_line_2": "Bell Lane",
+"country": "England",
+"locality": "Hertford",
+"postal_code": "SG14 1BP",
+"region": "Hertfordshire"
+},
+"sic_codes": [
+"47789"
+]
+},
+"name:hairloss hq": {
+"looked_up": "2026-12-09",
+"not_found": true
+},
 "name:hako machines": {
 "company_name": "HAKO MACHINES LIMITED",
 "company_number": "01414225",
@@ -155107,6 +156180,23 @@
 },
 "sic_codes": [
 "94990"
+]
+},
+"name:homelink healthcare": {
+"company_name": "HOMELINK HEALTHCARE LIMITED",
+"company_number": "09767951",
+"company_status": "active",
+"date_of_creation": "2015-09-08",
+"looked_up": "2026-12-09",
+"registered_office": {
+"address_line_1": "Mimet House",
+"address_line_2": "5a Praed Street",
+"country": "England",
+"locality": "London",
+"postal_code": "W2 1NJ"
+},
+"sic_codes": [
+"86210"
 ]
 },
 "name:homerton health care nhs foundation trust": {
@@ -159848,6 +160938,24 @@
 "47990"
 ]
 },
+"name:knibbs": {
+"company_name": "KNIBBS & CO. LTD",
+"company_number": "12449008",
+"company_status": "active",
+"date_of_creation": "2020-02-07",
+"looked_up": "2026-12-09",
+"registered_office": {
+"address_line_1": "Verve Hair Loss, No 2 Warehouse",
+"address_line_2": "The Wharf",
+"country": "England",
+"locality": "Sowerby Bridge",
+"postal_code": "HX6 2AG",
+"region": "West Yorkshire"
+},
+"sic_codes": [
+"86900"
+]
+},
 "name:knight frank": {
 "company_name": "KNIGHT FRANK LLP",
 "company_number": "OC305934",
@@ -161950,6 +163058,22 @@
 "73110"
 ]
 },
+"name:luxury hair": {
+"company_name": "LUXURY CO. HAIR LIMITED",
+"company_number": "16295348",
+"company_status": "active",
+"date_of_creation": "2025-03-05",
+"looked_up": "2026-12-09",
+"registered_office": {
+"address_line_1": "9 Park Road",
+"country": "England",
+"locality": "Cannock",
+"postal_code": "WS11 1JN"
+},
+"sic_codes": [
+"47990"
+]
+},
 "name:luxury taxi": {
 "looked_up": "2026-11-27",
 "not_found": true
@@ -162749,6 +163873,10 @@
 "looked_up": "2026-12-09",
 "not_found": true
 },
+"name:manx precision optics ltf": {
+"looked_up": "2026-12-09",
+"not_found": true
+},
 "name:marble power": {
 "company_name": "MARBLE POWER LIMITED",
 "company_number": "08474535",
@@ -163427,6 +164555,22 @@
 "name:mdi medical ni": {
 "looked_up": "2026-11-30",
 "not_found": true
+},
+"name:me again hair": {
+"company_name": "ME AGAIN HAIR LTD",
+"company_number": "14708410",
+"company_status": "active",
+"date_of_creation": "2023-03-06",
+"looked_up": "2026-12-09",
+"registered_office": {
+"address_line_1": "309-311 Ecclesall Road",
+"country": "England",
+"locality": "Sheffield",
+"postal_code": "S11 8NX"
+},
+"sic_codes": [
+"96020"
+]
 },
 "name:me learning": {
 "company_name": "ME LEARNING LIMITED",
@@ -164926,6 +166070,10 @@
 "looked_up": "2026-12-08",
 "not_found": true
 },
+"name:monday com": {
+"looked_up": "2026-12-09",
+"not_found": true
+},
 "name:mongodb": {
 "company_name": "MONGODB UK LIMITED",
 "company_number": "07830865",
@@ -165017,6 +166165,22 @@
 "registered_office": {},
 "sic_codes": []
 },
+"name:moore wilson new media": {
+"company_name": "MOORE-WILSON NEW MEDIA LTD.",
+"company_number": "03354902",
+"company_status": "active",
+"date_of_creation": "1997-04-17",
+"looked_up": "2026-12-09",
+"registered_office": {
+"address_line_1": "Portway Centre Old Sarum Park",
+"address_line_2": "Old Sarum",
+"locality": "Salisbury",
+"postal_code": "SP4 6EB"
+},
+"sic_codes": [
+"62090"
+]
+},
 "name:moorfields eye hospital nhs foundation trust": {
 "looked_up": "2026-11-23",
 "not_found": true
@@ -165024,6 +166188,23 @@
 "name:morgan sindall construction and infrastructure": {
 "looked_up": "2026-11-26",
 "not_found": true
+},
+"name:morgans wigs": {
+"company_name": "MORGANS WIGS LTD",
+"company_number": "08869734",
+"company_status": "active",
+"date_of_creation": "2014-01-30",
+"looked_up": "2026-12-09",
+"registered_office": {
+"address_line_1": "Prior House",
+"address_line_2": "129 High Street",
+"country": "Wales",
+"locality": "Prestatyn",
+"postal_code": "LL19 9AS"
+},
+"sic_codes": [
+"96020"
+]
 },
 "name:morleys bicester": {
 "company_name": "MORLEYS (BICESTER) LTD",
@@ -173519,6 +174700,24 @@
 "45320"
 ]
 },
+"name:raoul hairdressers": {
+"company_name": "RAOUL(HAIRDRESSERS)LIMITED",
+"company_number": "00555195",
+"company_status": "active",
+"date_of_creation": "1955-09-28",
+"looked_up": "2026-12-09",
+"registered_office": {
+"address_line_1": "Raoul (Hairdressers) Ltd",
+"address_line_2": "34 Craven Road",
+"country": "England",
+"locality": "London",
+"postal_code": "W2 3QA"
+},
+"sic_codes": [
+"96020",
+"96090"
+]
+},
 "name:rapid transport": {
 "company_name": "RAPID TRANSPORT LIMITED",
 "company_number": "03421524",
@@ -173796,6 +174995,10 @@
 "looked_up": "2026-12-01",
 "not_found": true
 },
+"name:recovery consultant t a dear albert": {
+"looked_up": "2026-12-09",
+"not_found": true
+},
 "name:red engineering": {
 "company_name": "RED ENGINEERING LIMITED",
 "company_number": "06651202",
@@ -173974,6 +175177,23 @@
 },
 "sic_codes": []
 },
+"name:reed specialist recruitment": {
+"company_name": "REED SPECIALIST RECRUITMENT LIMITED",
+"company_number": "06903140",
+"company_status": "active",
+"date_of_creation": "2009-05-12",
+"looked_up": "2026-12-09",
+"registered_office": {
+"address_line_1": "Academy Court",
+"address_line_2": "94 Chancery Lane",
+"locality": "London",
+"postal_code": "WC2A 1DT"
+},
+"sic_codes": [
+"78109",
+"78200"
+]
+},
 "name:reflect education": {
 "company_name": "REFLECT EDUCATION LIMITED",
 "company_number": "07097725",
@@ -174064,6 +175284,10 @@
 "sic_codes": [
 "46170"
 ]
+},
+"name:regents park healthcare": {
+"looked_up": "2026-12-09",
+"not_found": true
 },
 "name:reliance high tech": {
 "company_name": "RELIANCE HIGH-TECH LIMITED",
@@ -174653,6 +175877,10 @@
 "74902"
 ]
 },
+"name:richards hair fashions": {
+"looked_up": "2026-12-09",
+"not_found": true
+},
 "name:richards partington architects": {
 "company_name": "RICHARDS PARTINGTON ARCHITECTS LIMITED",
 "company_number": "05589546",
@@ -175097,6 +176325,22 @@
 },
 "sic_codes": [
 "96090"
+]
+},
+"name:roche hair experience": {
+"company_name": "THE ROCHE HAIR EXPERIENCE LTD",
+"company_number": "13726707",
+"company_status": "active",
+"date_of_creation": "2021-11-05",
+"looked_up": "2026-12-09",
+"registered_office": {
+"address_line_1": "59 Sidmouth Avenue",
+"country": "England",
+"locality": "Stafford",
+"postal_code": "ST17 0HF"
+},
+"sic_codes": [
+"47789"
 ]
 },
 "name:rock chemicals rock oil": {
@@ -178150,6 +179394,24 @@
 "name:socut management": {
 "looked_up": "2026-11-23",
 "not_found": true
+},
+"name:sofemme": {
+"company_name": "SOFEMME LTD",
+"company_number": "15140561",
+"company_status": "active",
+"date_of_creation": "2023-09-15",
+"looked_up": "2026-12-09",
+"registered_office": {
+"address_line_1": "Bartle House",
+"address_line_2": "9 Oxford Court",
+"country": "England",
+"locality": "Manchester",
+"postal_code": "M2 3WQ"
+},
+"sic_codes": [
+"47789",
+"47910"
+]
 },
 "name:sofitel dubai obelisk": {
 "looked_up": "2026-11-23",
@@ -181994,6 +183256,23 @@
 "looked_up": "2026-11-23",
 "not_found": true
 },
+"name:theatre and endoscopy service technicians": {
+"company_name": "THEATRE AND ENDOSCOPY SERVICE TECHNICIANS LIMITED",
+"company_number": "06044244",
+"company_status": "active",
+"date_of_creation": "2007-01-08",
+"looked_up": "2026-12-09",
+"registered_office": {
+"address_line_1": "Test House",
+"address_line_2": "Unit 8 Whieldon Road",
+"locality": "Stoke-On-Trent",
+"postal_code": "ST4 4JP",
+"region": "Staffordshire"
+},
+"sic_codes": [
+"86900"
+]
+},
 "name:thera trust": {
 "company_name": "THERA TRUST",
 "company_number": "03593418",
@@ -182157,6 +183436,10 @@
 "registered_office": {},
 "sic_codes": []
 },
+"name:thomas ableman t a freewheeling": {
+"looked_up": "2026-12-09",
+"not_found": true
+},
 "name:thomas adamson international": {
 "company_name": "THOMAS & ADAMSON INTERNATIONAL LIMITED",
 "company_number": "SC171733",
@@ -182173,6 +183456,10 @@
 "sic_codes": [
 "71111"
 ]
+},
+"name:thomas berhane t a tomiride": {
+"looked_up": "2026-12-09",
+"not_found": true
 },
 "name:thomas broadbent sons": {
 "company_name": "THOMAS BROADBENT & SONS,LIMITED",
@@ -182533,6 +183820,23 @@
 },
 "sic_codes": [
 "39000"
+]
+},
+"name:to all my black girls": {
+"company_name": "TO ALL MY BLACK GIRLS LTD",
+"company_number": "11497298",
+"company_status": "active",
+"date_of_creation": "2018-08-02",
+"looked_up": "2026-12-09",
+"registered_office": {
+"address_line_1": "The Quad One Lexicon",
+"address_line_2": "High Street",
+"country": "England",
+"locality": "Bracknell",
+"postal_code": "RG12 1DG"
+},
+"sic_codes": [
+"47910"
 ]
 },
 "name:together group construction": {
@@ -183186,6 +184490,10 @@
 "looked_up": "2026-12-08",
 "not_found": true
 },
+"name:trenolab srl": {
+"looked_up": "2026-12-09",
+"not_found": true
+},
 "name:trent motor traction": {
 "company_name": "TRENT MOTOR TRACTION COMPANY LIMITED(THE)",
 "company_number": "00131912",
@@ -183451,6 +184759,10 @@
 "sic_codes": [
 "43991"
 ]
+},
+"name:tru hair t a pink hair solutions": {
+"looked_up": "2026-12-09",
+"not_found": true
 },
 "name:true cab services": {
 "company_name": "TRUE CAB SERVICES LIMITED",
@@ -185094,6 +186406,10 @@
 "38220",
 "38320"
 ]
+},
+"name:veolia water technologies": {
+"looked_up": "2026-12-09",
+"not_found": true
 },
 "name:verden forensics": {
 "company_name": "VERDEN FORENSICS LIMITED",
@@ -186866,6 +188182,42 @@
 "looked_up": "2026-11-23",
 "not_found": true
 },
+"name:wiggit": {
+"company_name": "WIGGIT LTD",
+"company_number": "09045514",
+"company_status": "active",
+"date_of_creation": "2014-05-19",
+"looked_up": "2026-12-09",
+"registered_office": {
+"address_line_1": "Unit 4 Ronald Rolph Court",
+"address_line_2": "Wadloes Road",
+"country": "England",
+"locality": "Cambridge",
+"postal_code": "CB5 8PX"
+},
+"sic_codes": [
+"47910"
+]
+},
+"name:wigs boutique": {
+"company_name": "WIGS BOUTIQUE LTD",
+"company_number": "09481960",
+"company_status": "active",
+"date_of_creation": "2015-03-10",
+"looked_up": "2026-12-09",
+"registered_office": {
+"address_line_1": "34 Boulevard",
+"country": "United Kingdom",
+"locality": "Weston-Super-Mare",
+"postal_code": "BS23 1NF",
+"region": "Somerset"
+},
+"sic_codes": [
+"47789",
+"47910",
+"96020"
+]
+},
 "name:wigston paper 11120462 t a wigston global": {
 "looked_up": "2026-11-23",
 "not_found": true
@@ -186966,6 +188318,24 @@
 "sic_codes": [
 "41201",
 "41202"
+]
+},
+"name:wills wigs": {
+"company_name": "WILLS WIGS LIMITED",
+"company_number": "06816037",
+"company_status": "active",
+"date_of_creation": "2009-02-11",
+"looked_up": "2026-12-09",
+"registered_office": {
+"address_line_1": "The Courtyard",
+"address_line_2": "19 High Street",
+"country": "England",
+"locality": "Pershore",
+"postal_code": "WR10 1AA",
+"region": "Worcestershire"
+},
+"sic_codes": [
+"96020"
 ]
 },
 "name:wilmington publishing information": {
@@ -187192,6 +188562,23 @@
 },
 "sic_codes": [
 "55900"
+]
+},
+"name:wonderful wig": {
+"company_name": "THE WONDERFUL WIG COMPANY LIMITED",
+"company_number": "10490448",
+"company_status": "active",
+"date_of_creation": "2016-11-22",
+"looked_up": "2026-12-09",
+"registered_office": {
+"address_line_1": "28 Lime Street Ouseburn",
+"country": "England",
+"locality": "Newcastle Upon Tyne",
+"postal_code": "NE1 2PL",
+"region": "Tyne & Wear"
+},
+"sic_codes": [
+"47750"
 ]
 },
 "name:wonderseekers": {
