@@ -4485,6 +4485,23 @@
 "43290"
 ]
 },
+"coh:00754813": {
+"company_name": "W.O. SILMON LIMITED",
+"company_number": "00754813",
+"company_status": "active",
+"date_of_creation": "1963-03-25",
+"looked_up": "2026-12-09",
+"registered_office": {
+"address_line_1": "Industry Road",
+"address_line_2": "Heaton",
+"locality": "Newcastle Upon Tyne",
+"postal_code": "NE6 5XB",
+"region": "Tyne & Wear"
+},
+"sic_codes": [
+"43220"
+]
+},
 "coh:00757192": {
 "company_name": "JUNGHEINRICH UK LIMITED",
 "company_number": "00757192",
@@ -9608,6 +9625,23 @@
 },
 "sic_codes": [
 "26309"
+]
+},
+"coh:01333388": {
+"company_name": "LORIEN RESOURCING LIMITED",
+"company_number": "01333388",
+"company_status": "active",
+"date_of_creation": "1977-10-11",
+"looked_up": "2026-12-09",
+"registered_office": {
+"address_line_1": "First Floor, Mulberry House Parkland Square",
+"address_line_2": "750 Capability Green",
+"country": "United Kingdom",
+"locality": "Luton",
+"postal_code": "LU1 3LU"
+},
+"sic_codes": [
+"78109"
 ]
 },
 "coh:01333856": {
@@ -31178,6 +31212,23 @@
 "72190"
 ]
 },
+"coh:03396688": {
+"company_name": "HARBOUR PLACE GRIMSBY",
+"company_number": "03396688",
+"company_status": "active",
+"date_of_creation": "1997-07-02",
+"looked_up": "2026-12-09",
+"registered_office": {
+"address_line_1": "The Hope Centre Hope Street",
+"address_line_2": "Grimsby",
+"country": "United Kingdom",
+"locality": "North East Lincolnshire",
+"postal_code": "DN32 7QL"
+},
+"sic_codes": [
+"88990"
+]
+},
 "coh:03396854": {
 "company_name": "ACTICA CONSULTING LIMITED",
 "company_number": "03396854",
@@ -41181,6 +41232,24 @@
 },
 "sic_codes": [
 "28990"
+]
+},
+"coh:04251937": {
+"company_name": "THE NURSERY RESEARCH & PLANNING LIMITED",
+"company_number": "04251937",
+"company_status": "active",
+"date_of_creation": "2001-07-13",
+"looked_up": "2026-12-09",
+"registered_office": {
+"address_line_1": "Victoria House",
+"address_line_2": "26 Queen Victoria Street",
+"country": "United Kingdom",
+"locality": "Reading",
+"postal_code": "RG1 1TG",
+"region": "Berkshire"
+},
+"sic_codes": [
+"73200"
 ]
 },
 "coh:04253279": {
@@ -104817,6 +104886,23 @@
 "86210"
 ]
 },
+"coh:13369079": {
+"company_name": "SAP FIONEER UK LTD.",
+"company_number": "13369079",
+"company_status": "active",
+"date_of_creation": "2021-04-30",
+"looked_up": "2026-12-09",
+"registered_office": {
+"address_line_1": "7 Bell Yard",
+"country": "England",
+"locality": "London",
+"postal_code": "WC2A 2JR"
+},
+"sic_codes": [
+"62012",
+"64209"
+]
+},
 "coh:13376171": {
 "company_name": "CD&R GALAXY UK OPCO LIMITED",
 "company_number": "13376171",
@@ -119281,6 +119367,10 @@
 "looked_up": "2026-12-02",
 "not_found": true
 },
+"coh:521013": {
+"looked_up": "2026-12-09",
+"not_found": true
+},
 "coh:5301280": {
 "looked_up": "2026-11-24",
 "not_found": true
@@ -126234,6 +126324,23 @@
 "46630"
 ]
 },
+"coh:SC052486": {
+"company_name": "DALRYMPLE (CONSTRUCTION) LIMITED",
+"company_number": "SC052486",
+"company_status": "active",
+"date_of_creation": "1973-03-08",
+"looked_up": "2026-12-09",
+"registered_office": {
+"address_line_1": "Randolph Industrial Estate",
+"address_line_2": "Kirkcaldy",
+"locality": "Fife",
+"postal_code": "KY1 2YX"
+},
+"sic_codes": [
+"43910",
+"43999"
+]
+},
 "coh:SC052853": {
 "company_name": "ELECTRO INSTALLATIONS (SCOTLAND) LIMITED",
 "company_number": "SC052853",
@@ -128019,6 +128126,24 @@
 },
 "sic_codes": [
 "46690"
+]
+},
+"coh:SC168688": {
+"company_name": "LINNET TECHNOLOGY LIMITED",
+"company_number": "SC168688",
+"company_status": "active",
+"date_of_creation": "1996-10-02",
+"looked_up": "2026-12-09",
+"registered_office": {
+"address_line_1": "Unit 4 Block 5 Manor Farm Business Park",
+"address_line_2": "Manor Loan",
+"country": "United Kingdom",
+"locality": "Stirling",
+"postal_code": "FK9 5QD",
+"region": "Stirlingshire"
+},
+"sic_codes": [
+"43210"
 ]
 },
 "coh:SC170072": {
@@ -132814,6 +132939,24 @@
 "sic_codes": [
 "42990",
 "43999"
+]
+},
+"coh:SC624663": {
+"company_name": "RPJ ENERGY SOLUTIONS LTD",
+"company_number": "SC624663",
+"company_status": "active",
+"date_of_creation": "2019-03-18",
+"looked_up": "2026-12-09",
+"registered_office": {
+"address_line_1": "11 Blairtummock Place",
+"address_line_2": "Panorama Business Village",
+"country": "Scotland",
+"locality": "Glasgow",
+"postal_code": "G33 4EN",
+"region": "City Of Glasgow"
+},
+"sic_codes": [
+"41201"
 ]
 },
 "coh:SC624665": {
@@ -149025,6 +149168,23 @@
 "80200"
 ]
 },
+"name:dalrymple construction": {
+"company_name": "DALRYMPLE (CONSTRUCTION) LIMITED",
+"company_number": "SC052486",
+"company_status": "active",
+"date_of_creation": "1973-03-08",
+"looked_up": "2026-12-09",
+"registered_office": {
+"address_line_1": "Randolph Industrial Estate",
+"address_line_2": "Kirkcaldy",
+"locality": "Fife",
+"postal_code": "KY1 2YX"
+},
+"sic_codes": [
+"43910",
+"43999"
+]
+},
 "name:dalux": {
 "company_name": "DALUX LIMITED",
 "company_number": "11001591",
@@ -158865,6 +159025,23 @@
 "71111"
 ]
 },
+"name:harbour place grimsby": {
+"company_name": "HARBOUR PLACE GRIMSBY",
+"company_number": "03396688",
+"company_status": "active",
+"date_of_creation": "1997-07-02",
+"looked_up": "2026-12-09",
+"registered_office": {
+"address_line_1": "The Hope Centre Hope Street",
+"address_line_2": "Grimsby",
+"country": "United Kingdom",
+"locality": "North East Lincolnshire",
+"postal_code": "DN32 7QL"
+},
+"sic_codes": [
+"88990"
+]
+},
 "name:hardium": {
 "company_name": "HARDIUM LTD",
 "company_number": "16854000",
@@ -167110,6 +167287,24 @@
 "looked_up": "2026-11-23",
 "not_found": true
 },
+"name:linnet technology": {
+"company_name": "LINNET TECHNOLOGY LIMITED",
+"company_number": "SC168688",
+"company_status": "active",
+"date_of_creation": "1996-10-02",
+"looked_up": "2026-12-09",
+"registered_office": {
+"address_line_1": "Unit 4 Block 5 Manor Farm Business Park",
+"address_line_2": "Manor Loan",
+"country": "United Kingdom",
+"locality": "Stirling",
+"postal_code": "FK9 5QD",
+"region": "Stirlingshire"
+},
+"sic_codes": [
+"43210"
+]
+},
 "name:linq healthcare recruitment specialists": {
 "company_name": "LINQ HEALTHCARE RECRUITMENT SPECIALISTS LIMITED",
 "company_number": "11001354",
@@ -167584,6 +167779,23 @@
 },
 "sic_codes": [
 "85600"
+]
+},
+"name:lorien resourcing": {
+"company_name": "LORIEN RESOURCING LIMITED",
+"company_number": "01333388",
+"company_status": "active",
+"date_of_creation": "1977-10-11",
+"looked_up": "2026-12-09",
+"registered_office": {
+"address_line_1": "First Floor, Mulberry House Parkland Square",
+"address_line_2": "750 Capability Green",
+"country": "United Kingdom",
+"locality": "Luton",
+"postal_code": "LU1 3LU"
+},
+"sic_codes": [
+"78109"
 ]
 },
 "name:lothian daf": {
@@ -173916,6 +174128,24 @@
 },
 "sic_codes": [
 "78109"
+]
+},
+"name:nursery research planning": {
+"company_name": "THE NURSERY RESEARCH & PLANNING LIMITED",
+"company_number": "04251937",
+"company_status": "active",
+"date_of_creation": "2001-07-13",
+"looked_up": "2026-12-09",
+"registered_office": {
+"address_line_1": "Victoria House",
+"address_line_2": "26 Queen Victoria Street",
+"country": "United Kingdom",
+"locality": "Reading",
+"postal_code": "RG1 1TG",
+"region": "Berkshire"
+},
+"sic_codes": [
+"73200"
 ]
 },
 "name:nursing care personnel": {
@@ -181671,6 +181901,24 @@
 "name:royal taxis peterborough": {
 "looked_up": "2026-12-02",
 "not_found": true
+},
+"name:rpj energy solutions": {
+"company_name": "RPJ ENERGY SOLUTIONS LTD",
+"company_number": "SC624663",
+"company_status": "active",
+"date_of_creation": "2019-03-18",
+"looked_up": "2026-12-09",
+"registered_office": {
+"address_line_1": "11 Blairtummock Place",
+"address_line_2": "Panorama Business Village",
+"country": "Scotland",
+"locality": "Glasgow",
+"postal_code": "G33 4EN",
+"region": "City Of Glasgow"
+},
+"sic_codes": [
+"41201"
+]
 },
 "name:rrr consultancy": {
 "company_name": "RRR CONSULTANCY LIMITED",
