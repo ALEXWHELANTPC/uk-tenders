@@ -22120,7 +22120,7 @@
 "company_number": "02631112",
 "company_status": "active",
 "date_of_creation": "1991-07-22",
-"looked_up": "2026-11-23",
+"looked_up": "2026-12-10",
 "registered_office": {
 "address_line_1": "Canberra House Lydiard Fields",
 "address_line_2": "Great Western Way",
@@ -32037,7 +32037,7 @@
 "company_number": "03386037",
 "company_status": "active",
 "date_of_creation": "1997-06-12",
-"looked_up": "2026-12-09",
+"looked_up": "2026-12-10",
 "registered_office": {
 "address_line_1": "Integra House Humber Business Park",
 "address_line_2": "Hedon Road",
@@ -47093,6 +47093,25 @@
 "74909"
 ]
 },
+"coh:04681564": {
+"company_name": "LEWISHAM LOCAL",
+"company_number": "04681564",
+"company_status": "active",
+"date_of_creation": "2003-02-28",
+"looked_up": "2026-12-10",
+"registered_office": {
+"address_line_1": "Parkside Community Centre",
+"address_line_2": "1 Copperwood Place",
+"country": "England",
+"locality": "London",
+"postal_code": "SE10 8GF"
+},
+"sic_codes": [
+"86900",
+"88100",
+"88990"
+]
+},
 "coh:04681819": {
 "company_name": "MARY GOBER INTERNATIONAL LIMITED",
 "company_number": "04681819",
@@ -53438,6 +53457,23 @@
 },
 "sic_codes": [
 "86900"
+]
+},
+"coh:05377430": {
+"company_name": "SCOTT LOGIC LIMITED",
+"company_number": "05377430",
+"company_status": "active",
+"date_of_creation": "2005-02-28",
+"looked_up": "2026-12-10",
+"registered_office": {
+"address_line_1": "6th Floor The Lumen St James Boulevard",
+"address_line_2": "Newcastle Helix",
+"country": "England",
+"locality": "Newcastle Upon Tyne",
+"postal_code": "NE4 5BZ"
+},
+"sic_codes": [
+"82990"
 ]
 },
 "coh:05377750": {
@@ -135380,6 +135416,23 @@
 "62012"
 ]
 },
+"coh:SC237904": {
+"company_name": "NARRO ASSOCIATES LTD",
+"company_number": "SC237904",
+"company_status": "active",
+"date_of_creation": "2002-10-09",
+"looked_up": "2026-12-10",
+"registered_office": {
+"address_line_1": "Orchard Brae House",
+"address_line_2": "30 Queensferry Road",
+"country": "Scotland",
+"locality": "Edinburgh",
+"postal_code": "EH4 2HS"
+},
+"sic_codes": [
+"71122"
+]
+},
 "coh:SC238666": {
 "company_name": "TELFORD'S COACHES LIMITED",
 "company_number": "SC238666",
@@ -143560,6 +143613,23 @@
 },
 "sic_codes": [
 "43999"
+]
+},
+"name:allstar business solutions": {
+"company_name": "ALLSTAR BUSINESS SOLUTIONS LIMITED",
+"company_number": "02631112",
+"company_status": "active",
+"date_of_creation": "1991-07-22",
+"looked_up": "2026-12-10",
+"registered_office": {
+"address_line_1": "Canberra House Lydiard Fields",
+"address_line_2": "Great Western Way",
+"country": "England",
+"locality": "Swindon",
+"postal_code": "SN5 8UB"
+},
+"sic_codes": [
+"82990"
 ]
 },
 "name:alltruck": {
@@ -170018,6 +170088,26 @@
 "96090"
 ]
 },
+"name:integra buildings": {
+"company_name": "INTEGRA BUILDINGS LIMITED",
+"company_number": "03386037",
+"company_status": "active",
+"date_of_creation": "1997-06-12",
+"looked_up": "2026-12-10",
+"registered_office": {
+"address_line_1": "Integra House Humber Business Park",
+"address_line_2": "Hedon Road",
+"country": "England",
+"locality": "Paull",
+"postal_code": "HU12 8AA",
+"region": "East Yorkshire"
+},
+"sic_codes": [
+"32990",
+"41100",
+"43290"
+]
+},
 "name:integra community living options": {
 "company_name": "INTEGRA COMMUNITY LIVING OPTIONS LIMITED",
 "company_number": "05011888",
@@ -179355,6 +179445,23 @@
 "name:narbeths mechanical services": {
 "looked_up": "2026-11-25",
 "not_found": true
+},
+"name:narro associates": {
+"company_name": "NARRO ASSOCIATES LTD",
+"company_number": "SC237904",
+"company_status": "active",
+"date_of_creation": "2002-10-09",
+"looked_up": "2026-12-10",
+"registered_office": {
+"address_line_1": "Orchard Brae House",
+"address_line_2": "30 Queensferry Road",
+"country": "Scotland",
+"locality": "Edinburgh",
+"postal_code": "EH4 2HS"
+},
+"sic_codes": [
+"71122"
+]
 },
 "name:nash auto": {
 "company_name": "NASH AUTO LTD.",
@@ -190840,6 +190947,23 @@
 "name:scotplay and sports": {
 "looked_up": "2026-11-23",
 "not_found": true
+},
+"name:scott logic": {
+"company_name": "SCOTT LOGIC LIMITED",
+"company_number": "05377430",
+"company_status": "active",
+"date_of_creation": "2005-02-28",
+"looked_up": "2026-12-10",
+"registered_office": {
+"address_line_1": "6th Floor The Lumen St James Boulevard",
+"address_line_2": "Newcastle Helix",
+"country": "England",
+"locality": "Newcastle Upon Tyne",
+"postal_code": "NE4 5BZ"
+},
+"sic_codes": [
+"82990"
+]
 },
 "name:scott sargeant woodworking machinery": {
 "looked_up": "2026-12-08",
