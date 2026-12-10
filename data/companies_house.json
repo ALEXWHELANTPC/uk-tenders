@@ -16710,6 +16710,22 @@
 "62012"
 ]
 },
+"coh:02118525": {
+"company_name": "AGE UK LEWISHAM AND SOUTHWARK",
+"company_number": "02118525",
+"company_status": "active",
+"date_of_creation": "1987-04-01",
+"looked_up": "2026-12-10",
+"registered_office": {
+"address_line_1": "Stones End Centre 11",
+"address_line_2": "Scovell Road",
+"locality": "London",
+"postal_code": "SE1 1QQ"
+},
+"sic_codes": [
+"88100"
+]
+},
 "coh:02118677": {
 "company_name": "COMMUNITY TRANSPORT",
 "company_number": "02118677",
@@ -90084,6 +90100,23 @@
 "86900"
 ]
 },
+"coh:09993686": {
+"company_name": "QROUTES LIMITED",
+"company_number": "09993686",
+"company_status": "active",
+"date_of_creation": "2016-02-09",
+"looked_up": "2026-12-10",
+"registered_office": {
+"address_line_1": "Future Space North Gate",
+"address_line_2": "Filton Road",
+"country": "England",
+"locality": "Bristol",
+"postal_code": "BS34 8RB"
+},
+"sic_codes": [
+"62012"
+]
+},
 "coh:10000764": {
 "company_name": "METRO HOMECARE LTD",
 "company_number": "10000764",
@@ -104959,6 +104992,23 @@
 "82110"
 ]
 },
+"coh:12448249": {
+"company_name": "RAILADVENTURE UK LIMITED",
+"company_number": "12448249",
+"company_status": "active",
+"date_of_creation": "2020-02-06",
+"looked_up": "2026-12-10",
+"registered_office": {
+"address_line_1": "111 Edmund Street",
+"country": "England",
+"locality": "Birmingham",
+"postal_code": "B3 2HJ"
+},
+"sic_codes": [
+"42990",
+"49200"
+]
+},
 "coh:12449008": {
 "company_name": "KNIBBS & CO. LTD",
 "company_number": "12449008",
@@ -117767,6 +117817,23 @@
 "70229"
 ]
 },
+"coh:15145435": {
+"company_name": "LMR CLADDING LIMITED",
+"company_number": "15145435",
+"company_status": "active",
+"date_of_creation": "2023-09-18",
+"looked_up": "2026-12-10",
+"registered_office": {
+"address_line_1": "213 Station Road",
+"address_line_2": "Stechford",
+"country": "England",
+"locality": "Birmingham",
+"postal_code": "B33 8BB"
+},
+"sic_codes": [
+"43910"
+]
+},
 "coh:15146224": {
 "company_name": "ANT TRAVEL LIMITED",
 "company_number": "15146224",
@@ -119190,6 +119257,24 @@
 },
 "sic_codes": [
 "70229"
+]
+},
+"coh:15527761": {
+"company_name": "EMPATHY HOUSING MANAGEMENT LIMITED",
+"company_number": "15527761",
+"company_status": "active",
+"date_of_creation": "2024-02-28",
+"looked_up": "2026-12-10",
+"registered_office": {
+"address_line_1": "7 St. Johns Road",
+"country": "England",
+"locality": "Harrow",
+"postal_code": "HA1 2EY"
+},
+"sic_codes": [
+"68209",
+"68310",
+"68320"
 ]
 },
 "coh:15527846": {
@@ -124834,6 +124919,10 @@
 },
 "coh:239718": {
 "looked_up": "2026-11-23",
+"not_found": true
+},
+"coh:2403551": {
+"looked_up": "2026-12-10",
 "not_found": true
 },
 "coh:2425920": {
