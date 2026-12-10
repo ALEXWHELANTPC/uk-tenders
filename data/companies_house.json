@@ -43018,6 +43018,24 @@
 "77390"
 ]
 },
+"coh:04414764": {
+"company_name": "VALAMIS LEARNING UK LIMITED",
+"company_number": "04414764",
+"company_status": "active",
+"date_of_creation": "2002-04-11",
+"looked_up": "2026-12-10",
+"registered_office": {
+"address_line_1": "1 Cottesbrooke Park",
+"address_line_2": "Heartlands Business Park",
+"country": "United Kingdom",
+"locality": "Daventry",
+"postal_code": "NN11 8YL",
+"region": "Northamptonshire"
+},
+"sic_codes": [
+"70229"
+]
+},
 "coh:04415388": {
 "company_name": "HALL MARK MEAT HYGIENE LIMITED",
 "company_number": "04415388",
@@ -44331,6 +44349,25 @@
 },
 "sic_codes": [
 "82990"
+]
+},
+"coh:04546319": {
+"company_name": "TIAA LIMITED",
+"company_number": "04546319",
+"company_status": "active",
+"date_of_creation": "2002-09-26",
+"looked_up": "2026-12-10",
+"registered_office": {
+"address_line_1": "Artillery House Fort Fareham Industrial Site",
+"address_line_2": "Newgate Lane",
+"country": "England",
+"locality": "Fareham",
+"postal_code": "PO14 1AH",
+"region": "Hampshire"
+},
+"sic_codes": [
+"69201",
+"70229"
 ]
 },
 "coh:04546614": {
@@ -63657,6 +63694,23 @@
 "47749",
 "72110",
 "74909"
+]
+},
+"coh:06902348": {
+"company_name": "SCRUFFY DOG PUBLIC RELATIONS LIMITED",
+"company_number": "06902348",
+"company_status": "active",
+"date_of_creation": "2009-05-11",
+"looked_up": "2026-12-10",
+"registered_office": {
+"address_line_1": "14 Ennerdale Close",
+"address_line_2": "Penylan",
+"country": "Wales",
+"locality": "Cardiff",
+"postal_code": "CF23 5NZ"
+},
+"sic_codes": [
+"70210"
 ]
 },
 "coh:06902416": {
@@ -87229,6 +87283,23 @@
 },
 "sic_codes": [
 "70229"
+]
+},
+"coh:10075871": {
+"company_name": "SOUTH DOWNS HEALTH AND CARE LIMITED",
+"company_number": "10075871",
+"company_status": "active",
+"date_of_creation": "2016-03-21",
+"looked_up": "2026-12-10",
+"registered_office": {
+"address_line_1": "4 Cornfield Terrace",
+"country": "England",
+"locality": "Eastbourne",
+"postal_code": "BN21 4NN",
+"region": "East Sussex"
+},
+"sic_codes": [
+"86210"
 ]
 },
 "coh:10079736": {
@@ -118786,6 +118857,22 @@
 "62012"
 ]
 },
+"coh:17382369": {
+"company_name": "IP EXPRESS CABS LTD",
+"company_number": "17382369",
+"company_status": "active",
+"date_of_creation": "2026-08-05",
+"looked_up": "2026-12-10",
+"registered_office": {
+"address_line_1": "194 St. Helens Street",
+"country": "United Kingdom",
+"locality": "Ipswich",
+"postal_code": "IP4 2LH"
+},
+"sic_codes": [
+"52219"
+]
+},
 "coh:1738371": {
 "looked_up": "2026-11-23",
 "not_found": true
@@ -128483,6 +128570,22 @@
 "43220",
 "43390",
 "45112"
+]
+},
+"coh:SC181467": {
+"company_name": "BLUE MACHINERY (SCOTLAND) LIMITED",
+"company_number": "SC181467",
+"company_status": "active",
+"date_of_creation": "1997-12-12",
+"looked_up": "2026-12-10",
+"registered_office": {
+"address_line_1": "9 Craig Leith Road",
+"country": "Scotland",
+"locality": "Stirling",
+"postal_code": "FK7 7LQ"
+},
+"sic_codes": [
+"33200"
 ]
 },
 "coh:SC185956": {
@@ -141802,6 +141905,22 @@
 },
 "sic_codes": [
 "84240"
+]
+},
+"name:blue machinery scotland": {
+"company_name": "BLUE MACHINERY (SCOTLAND) LIMITED",
+"company_number": "SC181467",
+"company_status": "active",
+"date_of_creation": "1997-12-12",
+"looked_up": "2026-12-10",
+"registered_office": {
+"address_line_1": "9 Craig Leith Road",
+"country": "Scotland",
+"locality": "Stirling",
+"postal_code": "FK7 7LQ"
+},
+"sic_codes": [
+"33200"
 ]
 },
 "name:blue prism": {
@@ -163104,6 +163223,22 @@
 "62020"
 ]
 },
+"name:ip express cabs": {
+"company_name": "IP EXPRESS CABS LTD",
+"company_number": "17382369",
+"company_status": "active",
+"date_of_creation": "2026-08-05",
+"looked_up": "2026-12-10",
+"registered_office": {
+"address_line_1": "194 St. Helens Street",
+"country": "United Kingdom",
+"locality": "Ipswich",
+"postal_code": "IP4 2LH"
+},
+"sic_codes": [
+"52219"
+]
+},
 "name:ipl plastics": {
 "company_name": "IPL PLASTICS (UK) LIMITED",
 "company_number": "06094735",
@@ -183167,6 +183302,23 @@
 "47910"
 ]
 },
+"name:scruffy dog public relations": {
+"company_name": "SCRUFFY DOG PUBLIC RELATIONS LIMITED",
+"company_number": "06902348",
+"company_status": "active",
+"date_of_creation": "2009-05-11",
+"looked_up": "2026-12-10",
+"registered_office": {
+"address_line_1": "14 Ennerdale Close",
+"address_line_2": "Penylan",
+"country": "Wales",
+"locality": "Cardiff",
+"postal_code": "CF23 5NZ"
+},
+"sic_codes": [
+"70210"
+]
+},
 "name:scrumconnect": {
 "company_name": "SCRUMCONNECT LIMITED",
 "company_number": "07804221",
@@ -189086,6 +189238,25 @@
 "name:thurrock health hubs": {
 "looked_up": "2026-12-08",
 "not_found": true
+},
+"name:tiaa": {
+"company_name": "TIAA LIMITED",
+"company_number": "04546319",
+"company_status": "active",
+"date_of_creation": "2002-09-26",
+"looked_up": "2026-12-10",
+"registered_office": {
+"address_line_1": "Artillery House Fort Fareham Industrial Site",
+"address_line_2": "Newgate Lane",
+"country": "England",
+"locality": "Fareham",
+"postal_code": "PO14 1AH",
+"region": "Hampshire"
+},
+"sic_codes": [
+"69201",
+"70229"
+]
 },
 "name:tigg coll architects": {
 "company_name": "TIGG COLL ARCHITECTS LIMITED",
