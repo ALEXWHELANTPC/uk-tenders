@@ -23208,6 +23208,23 @@
 "46690"
 ]
 },
+"coh:02578069": {
+"company_name": "AVOVE LIMITED",
+"company_number": "02578069",
+"company_status": "active",
+"date_of_creation": "1991-01-30",
+"looked_up": "2026-12-11",
+"registered_office": {
+"address_line_1": "Unit 42 Eaton Avenue",
+"address_line_2": "Buckshaw Village",
+"country": "England",
+"locality": "Chorley",
+"postal_code": "PR7 7NA"
+},
+"sic_codes": [
+"82990"
+]
+},
 "coh:02579852": {
 "company_name": "INSIGHT DIRECT (UK) LTD",
 "company_number": "02579852",
@@ -29064,6 +29081,24 @@
 "65120"
 ]
 },
+"coh:02969307": {
+"company_name": "LESBIAN, GAY AND BISEXUAL ANTI-VIOLENCE AND POLICING GROUP",
+"company_number": "02969307",
+"company_status": "active",
+"date_of_creation": "1994-09-19",
+"looked_up": "2026-12-11",
+"registered_office": {
+"address_line_1": "Finchley Park Emmet Hill Lane",
+"address_line_2": "Laddingford",
+"country": "England",
+"locality": "Maidstone",
+"postal_code": "ME18 6BG",
+"region": "Kent"
+},
+"sic_codes": [
+"88990"
+]
+},
 "coh:02969450": {
 "company_name": "BOOMERANG MEDIA LIMITED",
 "company_number": "02969450",
@@ -32922,6 +32957,22 @@
 },
 "sic_codes": [
 "73110"
+]
+},
+"coh:03252051": {
+"company_name": "ACTIONSHAKE LIMITED",
+"company_number": "03252051",
+"company_status": "active",
+"date_of_creation": "1996-09-19",
+"looked_up": "2026-12-11",
+"registered_office": {
+"address_line_1": "19th Floor 1 Westfield Avenue",
+"country": "United Kingdom",
+"locality": "London",
+"postal_code": "E20 1HZ"
+},
+"sic_codes": [
+"43999"
 ]
 },
 "coh:03254254": {
@@ -72878,6 +72929,23 @@
 "62012"
 ]
 },
+"coh:07096215": {
+"company_name": "JJ RHATIGAN & CO. (UK) LIMITED",
+"company_number": "07096215",
+"company_status": "active",
+"date_of_creation": "2009-12-05",
+"looked_up": "2026-12-11",
+"registered_office": {
+"address_line_1": "Ground Floor",
+"address_line_2": "26 Finsbury Square",
+"country": "England",
+"locality": "London",
+"postal_code": "EC2A 1DS"
+},
+"sic_codes": [
+"41202"
+]
+},
 "coh:07096894": {
 "company_name": "I-MOVO LIMITED",
 "company_number": "07096894",
@@ -75232,7 +75300,7 @@
 "company_number": "07354764",
 "company_status": "active",
 "date_of_creation": "2010-08-24",
-"looked_up": "2026-12-09",
+"looked_up": "2026-12-11",
 "registered_office": {
 "address_line_1": "Jdt Head Office, Chesil House Dorset Innovation Park",
 "address_line_2": "Winfrith Newburgh",
@@ -90101,6 +90169,25 @@
 "70229"
 ]
 },
+"coh:09075794": {
+"company_name": "SMART BUILD (NW) LTD",
+"company_number": "09075794",
+"company_status": "active",
+"date_of_creation": "2014-06-06",
+"looked_up": "2026-12-11",
+"registered_office": {
+"address_line_1": "Richard House",
+"address_line_2": "9 Winckley Square",
+"country": "United Kingdom",
+"locality": "Preston",
+"postal_code": "PR1 3HP"
+},
+"sic_codes": [
+"41100",
+"70229",
+"71129"
+]
+},
 "coh:09079755": {
 "company_name": "KAMELEON GROUP LIMITED",
 "company_number": "09079755",
@@ -91592,7 +91679,7 @@
 "company_number": "09331209",
 "company_status": "active",
 "date_of_creation": "2014-11-27",
-"looked_up": "2026-12-03",
+"looked_up": "2026-12-11",
 "registered_office": {
 "address_line_1": "C/O Kdl Accountants, 1f Pembroke House,",
 "address_line_2": "5-9 Pembroke Road,",
@@ -99223,6 +99310,24 @@
 },
 "sic_codes": [
 "64209"
+]
+},
+"coh:10397593": {
+"company_name": "SEMPER SERVICES LTD",
+"company_number": "10397593",
+"company_status": "active",
+"date_of_creation": "2016-09-27",
+"looked_up": "2026-12-11",
+"registered_office": {
+"address_line_1": "Haslers",
+"address_line_2": "Old Station Road",
+"country": "United Kingdom",
+"locality": "Loughton",
+"postal_code": "IG10 4PL",
+"region": "Essex"
+},
+"sic_codes": [
+"81100"
 ]
 },
 "coh:10398586": {
@@ -151630,6 +151735,22 @@
 "85510"
 ]
 },
+"name:actionshake": {
+"company_name": "ACTIONSHAKE LIMITED",
+"company_number": "03252051",
+"company_status": "active",
+"date_of_creation": "1996-09-19",
+"looked_up": "2026-12-11",
+"registered_office": {
+"address_line_1": "19th Floor 1 Westfield Avenue",
+"country": "United Kingdom",
+"locality": "London",
+"postal_code": "E20 1HZ"
+},
+"sic_codes": [
+"43999"
+]
+},
 "name:activate management": {
 "company_name": "ACTIVATE MANAGEMENT LIMITED",
 "company_number": "09566996",
@@ -165950,6 +166071,24 @@
 "88990"
 ]
 },
+"name:csd gas": {
+"company_name": "CSD GAS LIMITED",
+"company_number": "09331209",
+"company_status": "active",
+"date_of_creation": "2014-11-27",
+"looked_up": "2026-12-11",
+"registered_office": {
+"address_line_1": "C/O Kdl Accountants, 1f Pembroke House,",
+"address_line_2": "5-9 Pembroke Road,",
+"country": "England",
+"locality": "Ruislip,",
+"postal_code": "HA4 8NQ",
+"region": "Middlesex"
+},
+"sic_codes": [
+"43220"
+]
+},
 "name:csg cleaning pty": {
 "looked_up": "2026-11-23",
 "not_found": true
@@ -174613,6 +174752,10 @@
 "42990"
 ]
 },
+"name:g h preston": {
+"looked_up": "2026-12-11",
+"not_found": true
+},
 "name:g j johnson sons t a johnson valves": {
 "looked_up": "2026-11-23",
 "not_found": true
@@ -182782,6 +182925,23 @@
 "73110"
 ]
 },
+"name:jdt utilities": {
+"company_name": "JDT UTILITIES LIMITED",
+"company_number": "07354764",
+"company_status": "active",
+"date_of_creation": "2010-08-24",
+"looked_up": "2026-12-11",
+"registered_office": {
+"address_line_1": "Jdt Head Office, Chesil House Dorset Innovation Park",
+"address_line_2": "Winfrith Newburgh",
+"country": "England",
+"locality": "Dorchester",
+"postal_code": "DT2 8ZB"
+},
+"sic_codes": [
+"43999"
+]
+},
 "name:jenevi educare": {
 "company_name": "JENEVI EDUCARE LIMITED",
 "company_number": "15193003",
@@ -183699,6 +183859,20 @@
 "sic_codes": [
 "81300"
 ]
+},
+"name:k s pipe contractors": {
+"company_name": "K & S PIPE CONTRACTORS LLP",
+"company_number": "OC305374",
+"company_status": "active",
+"date_of_creation": "2003-08-27",
+"looked_up": "2026-12-11",
+"registered_office": {
+"address_line_1": "Unit 1 Stock Road",
+"locality": "Southend-On-Sea",
+"postal_code": "SS2 5QF",
+"region": "Essex"
+},
+"sic_codes": []
 },
 "name:kaamil education": {
 "company_name": "KAAMIL EDUCATION LTD",
@@ -185907,6 +186081,24 @@
 "name:les stubbs photography": {
 "looked_up": "2026-12-09",
 "not_found": true
+},
+"name:lesbian gay and bisexual anti violence and policing group": {
+"company_name": "LESBIAN, GAY AND BISEXUAL ANTI-VIOLENCE AND POLICING GROUP",
+"company_number": "02969307",
+"company_status": "active",
+"date_of_creation": "1994-09-19",
+"looked_up": "2026-12-11",
+"registered_office": {
+"address_line_1": "Finchley Park Emmet Hill Lane",
+"address_line_2": "Laddingford",
+"country": "England",
+"locality": "Maidstone",
+"postal_code": "ME18 6BG",
+"region": "Kent"
+},
+"sic_codes": [
+"88990"
+]
 },
 "name:let s verbalise": {
 "company_name": "LET'S VERBALISE LIMITED",
@@ -204244,6 +204436,24 @@
 "name:semiconductor technology associates": {
 "looked_up": "2026-11-23",
 "not_found": true
+},
+"name:semper services": {
+"company_name": "SEMPER SERVICES LTD",
+"company_number": "10397593",
+"company_status": "active",
+"date_of_creation": "2016-09-27",
+"looked_up": "2026-12-11",
+"registered_office": {
+"address_line_1": "Haslers",
+"address_line_2": "Old Station Road",
+"country": "United Kingdom",
+"locality": "Loughton",
+"postal_code": "IG10 4PL",
+"region": "Essex"
+},
+"sic_codes": [
+"81100"
+]
 },
 "name:sen ed kitchen": {
 "company_name": "SEN-ED KITCHEN LTD",
