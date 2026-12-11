@@ -65930,6 +65930,23 @@
 "88990"
 ]
 },
+"coh:06883301": {
+"company_name": "FABRIK DESIGN AND COMMUNICATIONS LIMITED",
+"company_number": "06883301",
+"company_status": "active",
+"date_of_creation": "2009-04-21",
+"looked_up": "2026-12-11",
+"registered_office": {
+"address_line_1": "55 Loudoun Road",
+"country": "England",
+"locality": "St John's Wood",
+"postal_code": "NW8 0DL",
+"region": "London"
+},
+"sic_codes": [
+"74100"
+]
+},
 "coh:06886456": {
 "company_name": "MIQUILL CATERING LIMITED",
 "company_number": "06886456",
@@ -160116,6 +160133,10 @@
 "46140",
 "46610"
 ]
+},
+"name:ernst amp young": {
+"looked_up": "2026-12-11",
+"not_found": true
 },
 "name:ernst and young": {
 "looked_up": "2026-11-23",
