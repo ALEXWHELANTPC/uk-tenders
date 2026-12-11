@@ -26655,6 +26655,23 @@
 "88990"
 ]
 },
+"coh:02962709": {
+"company_name": "CYBERLAB SECURITY LIMITED",
+"company_number": "02962709",
+"company_status": "active",
+"date_of_creation": "1994-08-26",
+"looked_up": "2026-12-11",
+"registered_office": {
+"address_line_1": "Mereside Alderley Park",
+"address_line_2": "Congleton Road",
+"country": "England",
+"locality": "Macclesfield",
+"postal_code": "SK10 4TG"
+},
+"sic_codes": [
+"62020"
+]
+},
 "coh:02963819": {
 "company_name": "PULSE POWER AND MEASUREMENT LIMITED",
 "company_number": "02963819",
@@ -46916,6 +46933,23 @@
 },
 "sic_codes": [
 "42990"
+]
+},
+"coh:04661093": {
+"company_name": "JAMES BAXTER HAULAGE LIMITED",
+"company_number": "04661093",
+"company_status": "active",
+"date_of_creation": "2003-02-10",
+"looked_up": "2026-12-11",
+"registered_office": {
+"address_line_1": "Unit 15b South Leicester Industrial Estate",
+"address_line_2": "Beveridge Lane Ellistown",
+"locality": "Coalville",
+"postal_code": "LE67 1FB",
+"region": "Leicestershire"
+},
+"sic_codes": [
+"49410"
 ]
 },
 "coh:04661233": {
@@ -76015,6 +76049,24 @@
 "62020"
 ]
 },
+"coh:08012701": {
+"company_name": "KINGSWAY ENTERPRISES (UK) LIMITED",
+"company_number": "08012701",
+"company_status": "active",
+"date_of_creation": "2012-03-29",
+"looked_up": "2026-12-11",
+"registered_office": {
+"address_line_1": "Unit 1 Helix Logistics Park",
+"address_line_2": "Edgington Way",
+"country": "England",
+"locality": "Sidcup",
+"postal_code": "DA14 5BN"
+},
+"sic_codes": [
+"16230",
+"25990"
+]
+},
 "coh:08015750": {
 "company_name": "CLOUDERA (UK) LIMITED",
 "company_number": "08015750",
@@ -95453,6 +95505,26 @@
 "87300",
 "87900",
 "88990"
+]
+},
+"coh:10852990": {
+"company_name": "HAZMAT TRAINING LIMITED",
+"company_number": "10852990",
+"company_status": "active",
+"date_of_creation": "2017-07-06",
+"looked_up": "2026-12-11",
+"registered_office": {
+"address_line_1": "9 Aqueduct Lane",
+"address_line_2": "Stirchley",
+"country": "England",
+"locality": "Telford",
+"postal_code": "TF3 1BW"
+},
+"sic_codes": [
+"70229",
+"74909",
+"84250",
+"85590"
 ]
 },
 "coh:10853863": {
@@ -129527,6 +129599,21 @@
 "country": "England",
 "locality": "Newcastle Upon Tyne",
 "postal_code": "NE1 6QF"
+},
+"sic_codes": []
+},
+"coh:OC301143": {
+"company_name": "A K DESIGN PARTNERSHIP LLP",
+"company_number": "OC301143",
+"company_status": "active",
+"date_of_creation": "2001-12-13",
+"looked_up": "2026-12-11",
+"registered_office": {
+"address_line_1": "Jackson House",
+"address_line_2": "Station Road",
+"locality": "Chingford",
+"postal_code": "E4 7BU",
+"region": "London"
 },
 "sic_codes": []
 },
