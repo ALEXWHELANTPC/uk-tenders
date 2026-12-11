@@ -32889,6 +32889,23 @@
 "46690"
 ]
 },
+"coh:03244357": {
+"company_name": "CENTRE FOR SIGHT LIMITED",
+"company_number": "03244357",
+"company_status": "active",
+"date_of_creation": "1996-08-30",
+"looked_up": "2026-12-11",
+"registered_office": {
+"address_line_1": "Hazelden Place",
+"address_line_2": "Turners Hill Road",
+"locality": "East Grinstead",
+"postal_code": "RH19 4RH",
+"region": "West Sussex"
+},
+"sic_codes": [
+"86220"
+]
+},
 "coh:03244454": {
 "company_name": "ELEKTA LIMITED",
 "company_number": "03244454",
@@ -69473,6 +69490,24 @@
 },
 "sic_codes": [
 "46180"
+]
+},
+"coh:06763541": {
+"company_name": "THRIVE TRIBE LIMITED",
+"company_number": "06763541",
+"company_status": "active",
+"date_of_creation": "2008-12-02",
+"looked_up": "2026-12-11",
+"registered_office": {
+"address_line_1": "167 - 169 Great Portland Street",
+"address_line_2": "5th Floor",
+"country": "England",
+"locality": "London",
+"postal_code": "W1W 5PF"
+},
+"sic_codes": [
+"62012",
+"86900"
 ]
 },
 "coh:06765411": {
@@ -162475,6 +162510,23 @@
 },
 "sic_codes": [
 "70229"
+]
+},
+"name:centre for sight": {
+"company_name": "CENTRE FOR SIGHT LIMITED",
+"company_number": "03244357",
+"company_status": "active",
+"date_of_creation": "1996-08-30",
+"looked_up": "2026-12-11",
+"registered_office": {
+"address_line_1": "Hazelden Place",
+"address_line_2": "Turners Hill Road",
+"locality": "East Grinstead",
+"postal_code": "RH19 4RH",
+"region": "West Sussex"
+},
+"sic_codes": [
+"86220"
 ]
 },
 "name:centre for sustainable heatlhcare": {
