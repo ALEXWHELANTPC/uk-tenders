@@ -107744,6 +107744,23 @@
 "70229"
 ]
 },
+"coh:11655167": {
+"company_name": "MPS HOUSING LIMITED",
+"company_number": "11655167",
+"company_status": "active",
+"date_of_creation": "2018-11-01",
+"looked_up": "2026-12-11",
+"registered_office": {
+"address_line_1": "2nd Floor Unit 5220 Valiant Court",
+"address_line_2": "Gloucester Business Park, Brockworth",
+"country": "United Kingdom",
+"locality": "Gloucester",
+"postal_code": "GL3 4FE"
+},
+"sic_codes": [
+"81100"
+]
+},
 "coh:11657067": {
 "company_name": "CREATIVE KIDZ CHILDCARE LTD",
 "company_number": "11657067",
@@ -147116,6 +147133,22 @@
 "82990"
 ]
 },
+"coh:SC393977": {
+"company_name": "RAEBURNFARQUHARBOWEN LTD",
+"company_number": "SC393977",
+"company_status": "active",
+"date_of_creation": "2011-02-22",
+"looked_up": "2026-12-11",
+"registered_office": {
+"address_line_1": "Codebase Stirling 8-10 Corn Exchange Road",
+"country": "Scotland",
+"locality": "Stirling",
+"postal_code": "FK8 2HX"
+},
+"sic_codes": [
+"71112"
+]
+},
 "coh:SC394005": {
 "company_name": "REALISE SOLUTIONS LIMITED",
 "company_number": "SC394005",
@@ -149907,6 +149940,22 @@
 "sic_codes": [
 "38210",
 "39000"
+]
+},
+"coh:SC837809": {
+"company_name": "GRAHAM + SIBBALD PROPERTY CONSULTANTS LIMITED",
+"company_number": "SC837809",
+"company_status": "active",
+"date_of_creation": "2025-02-14",
+"looked_up": "2026-12-11",
+"registered_office": {
+"address_line_1": "233 St. Vincent Street",
+"country": "Scotland",
+"locality": "Glasgow",
+"postal_code": "G2 5QY"
+},
+"sic_codes": [
+"74909"
 ]
 },
 "coh:SC841576": {
@@ -175427,6 +175476,10 @@
 "52219"
 ]
 },
+"name:gerod barthley": {
+"looked_up": "2026-12-11",
+"not_found": true
+},
 "name:getinge": {
 "company_name": "GETINGE LIMITED",
 "company_number": "02195291",
@@ -176270,6 +176323,22 @@
 "postal_code": "DD1 4QB"
 },
 "sic_codes": []
+},
+"name:graham sibbald property consultants": {
+"company_name": "GRAHAM + SIBBALD PROPERTY CONSULTANTS LIMITED",
+"company_number": "SC837809",
+"company_status": "active",
+"date_of_creation": "2025-02-14",
+"looked_up": "2026-12-11",
+"registered_office": {
+"address_line_1": "233 St. Vincent Street",
+"country": "Scotland",
+"locality": "Glasgow",
+"postal_code": "G2 5QY"
+},
+"sic_codes": [
+"74909"
+]
 },
 "name:grahams family dairy": {
 "company_name": "GRAHAMS THE FAMILY DAIRY LIMITED",
@@ -191257,6 +191326,23 @@
 "64209"
 ]
 },
+"name:mps housing": {
+"company_name": "MPS HOUSING LIMITED",
+"company_number": "11655167",
+"company_status": "active",
+"date_of_creation": "2018-11-01",
+"looked_up": "2026-12-11",
+"registered_office": {
+"address_line_1": "2nd Floor Unit 5220 Valiant Court",
+"address_line_2": "Gloucester Business Park, Brockworth",
+"country": "United Kingdom",
+"locality": "Gloucester",
+"postal_code": "GL3 4FE"
+},
+"sic_codes": [
+"81100"
+]
+},
 "name:mr ansar akbar": {
 "looked_up": "2026-12-07",
 "not_found": true
@@ -200387,6 +200473,22 @@
 },
 "sic_codes": [
 "85320"
+]
+},
+"name:raeburnfarquharbowen": {
+"company_name": "RAEBURNFARQUHARBOWEN LTD",
+"company_number": "SC393977",
+"company_status": "active",
+"date_of_creation": "2011-02-22",
+"looked_up": "2026-12-11",
+"registered_office": {
+"address_line_1": "Codebase Stirling 8-10 Corn Exchange Road",
+"country": "Scotland",
+"locality": "Stirling",
+"postal_code": "FK8 2HX"
+},
+"sic_codes": [
+"71112"
 ]
 },
 "name:rafah": {
