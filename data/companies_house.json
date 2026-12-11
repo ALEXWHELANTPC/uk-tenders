@@ -25126,6 +25126,24 @@
 "65202"
 ]
 },
+"coh:02854475": {
+"company_name": "FLIXTON SAWMILLS LIMITED",
+"company_number": "02854475",
+"company_status": "active",
+"date_of_creation": "1993-09-17",
+"looked_up": "2026-12-11",
+"registered_office": {
+"address_line_1": "Rowan House",
+"address_line_2": "7 West Bank",
+"locality": "Scarborough",
+"postal_code": "YO12 4DX",
+"region": "North Yorkshire"
+},
+"sic_codes": [
+"16100",
+"16240"
+]
+},
 "coh:02854922": {
 "company_name": "DENE-TECH SERVICES LIMITED",
 "company_number": "02854922",
@@ -38169,6 +38187,23 @@
 "85590"
 ]
 },
+"coh:03928993": {
+"company_name": "HENDERSON BIOMEDICAL LIMITED",
+"company_number": "03928993",
+"company_status": "active",
+"date_of_creation": "2000-02-18",
+"looked_up": "2026-12-11",
+"registered_office": {
+"address_line_1": "Unit 3 Swan Close",
+"country": "England",
+"locality": "Croydon",
+"postal_code": "CR0 2DZ",
+"region": "Surrey"
+},
+"sic_codes": [
+"33190"
+]
+},
 "coh:03930001": {
 "company_name": "I.T. PROFESSIONAL SERVICES LIMITED",
 "company_number": "03930001",
@@ -39661,6 +39696,23 @@
 "43220"
 ]
 },
+"coh:04049863": {
+"company_name": "LANDSCAPE ENGINEERING LTD.",
+"company_number": "04049863",
+"company_status": "active",
+"date_of_creation": "2000-08-09",
+"looked_up": "2026-12-11",
+"registered_office": {
+"address_line_1": "Lancashire Landscapes",
+"address_line_2": "Park Road, Padiham",
+"locality": "Burnley",
+"postal_code": "BB12 8ED",
+"region": "Lancashire"
+},
+"sic_codes": [
+"43999"
+]
+},
 "coh:04050190": {
 "company_name": "VITAL ENERGI UTILITIES LIMITED",
 "company_number": "04050190",
@@ -40601,6 +40653,23 @@
 },
 "sic_codes": [
 "62090"
+]
+},
+"coh:04117360": {
+"company_name": "ANACO AIR CONDITIONING LIMITED",
+"company_number": "04117360",
+"company_status": "active",
+"date_of_creation": "2000-11-30",
+"looked_up": "2026-12-11",
+"registered_office": {
+"address_line_1": "The Old Dairy",
+"address_line_2": "Mill Road",
+"locality": "Barnham Broom",
+"postal_code": "NR9 4DE",
+"region": "Norfolk"
+},
+"sic_codes": [
+"43220"
 ]
 },
 "coh:04118149": {
@@ -47554,7 +47623,7 @@
 "company_number": "04703864",
 "company_status": "active",
 "date_of_creation": "2003-03-19",
-"looked_up": "2026-12-01",
+"looked_up": "2026-12-11",
 "registered_office": {
 "address_line_1": "5-8 The Sanctuary",
 "locality": "London",
@@ -59901,6 +59970,23 @@
 },
 "sic_codes": [
 "96090"
+]
+},
+"coh:06244674": {
+"company_name": "CHARLES SIMPSON LIMITED",
+"company_number": "06244674",
+"company_status": "dissolved",
+"date_of_creation": "2007-05-11",
+"looked_up": "2026-12-11",
+"registered_office": {
+"address_line_1": "The Limes Farmhouse",
+"address_line_2": "The Green Framlingham",
+"locality": "Woodbridge",
+"postal_code": "IP13 9QH",
+"region": "Suffolk"
+},
+"sic_codes": [
+"43999"
 ]
 },
 "coh:06244880": {
@@ -88792,6 +88878,26 @@
 "74909"
 ]
 },
+"coh:09791540": {
+"company_name": "DATASUMI LTD",
+"company_number": "09791540",
+"company_status": "active",
+"date_of_creation": "2015-09-23",
+"looked_up": "2026-12-11",
+"registered_office": {
+"address_line_1": "Datasumi Ltd Crown House",
+"address_line_2": "27 Old Gloucester St",
+"country": "England",
+"locality": "London",
+"postal_code": "WC1N 3AX"
+},
+"sic_codes": [
+"62012",
+"62020",
+"63110",
+"70229"
+]
+},
 "coh:09796068": {
 "company_name": "INTELLIGENT EMOTION LIMITED",
 "company_number": "09796068",
@@ -90930,6 +91036,23 @@
 },
 "sic_codes": [
 "71122"
+]
+},
+"coh:10103559": {
+"company_name": "J PAXMAN LANDSCAPES LIMITED",
+"company_number": "10103559",
+"company_status": "active",
+"date_of_creation": "2016-04-05",
+"looked_up": "2026-12-11",
+"registered_office": {
+"address_line_1": "87 Fitzwilliam Street",
+"country": "United Kingdom",
+"locality": "Huddersfield",
+"postal_code": "HD1 5LG",
+"region": "West Yorkshire"
+},
+"sic_codes": [
+"81300"
 ]
 },
 "coh:10104340": {
@@ -97322,6 +97445,23 @@
 "43220"
 ]
 },
+"coh:11109822": {
+"company_name": "ONE ENVIRONMENTS LTD",
+"company_number": "11109822",
+"company_status": "active",
+"date_of_creation": "2017-12-13",
+"looked_up": "2026-12-11",
+"registered_office": {
+"address_line_1": "Sailors Bethel",
+"address_line_2": "Horatio Street",
+"country": "England",
+"locality": "Newcastle Upon Tyne",
+"postal_code": "NE1 2PE"
+},
+"sic_codes": [
+"71112"
+]
+},
 "coh:11110057": {
 "company_name": "TW GROUP (SOUTH WALES) LTD",
 "company_number": "11110057",
@@ -99226,6 +99366,23 @@
 },
 "sic_codes": [
 "25990"
+]
+},
+"coh:11384180": {
+"company_name": "T & M FIRE SOLUTIONS LTD",
+"company_number": "11384180",
+"company_status": "active",
+"date_of_creation": "2018-05-25",
+"looked_up": "2026-12-11",
+"registered_office": {
+"address_line_1": "Holly Park Mill Woodhall Road",
+"address_line_2": "Calverley",
+"country": "England",
+"locality": "Pudsey",
+"postal_code": "LS28 5QS"
+},
+"sic_codes": [
+"41100"
 ]
 },
 "coh:11384925": {
@@ -124849,6 +125006,25 @@
 "86230"
 ]
 },
+"coh:17507688": {
+"company_name": "WEBBER PLANT & SERVICES LIMITED",
+"company_number": "17507688",
+"company_status": "active",
+"date_of_creation": "2026-10-08",
+"looked_up": "2026-12-11",
+"registered_office": {
+"address_line_1": "Fraser House",
+"address_line_2": "Peter Street",
+"country": "United Kingdom",
+"locality": "Shepton Mallet",
+"postal_code": "BA4 5BL",
+"region": "Somerset"
+},
+"sic_codes": [
+"43120",
+"77320"
+]
+},
 "coh:17535897": {
 "company_name": "RPG CULHAM LIMITED",
 "company_number": "17535897",
@@ -149312,6 +149488,10 @@
 "looked_up": "2026-11-23",
 "not_found": true
 },
+"name:british chilean chamber of commerce": {
+"looked_up": "2026-12-11",
+"not_found": true
+},
 "name:british computer society": {
 "company_name": "THE BRITISH COMPUTER SOCIETY",
 "company_number": "RC000724",
@@ -152559,6 +152739,23 @@
 },
 "sic_codes": [
 "71111"
+]
+},
+"name:charles simpson": {
+"company_name": "CHARLES SIMPSON LIMITED",
+"company_number": "06244674",
+"company_status": "dissolved",
+"date_of_creation": "2007-05-11",
+"looked_up": "2026-12-11",
+"registered_office": {
+"address_line_1": "The Limes Farmhouse",
+"address_line_2": "The Green Framlingham",
+"locality": "Woodbridge",
+"postal_code": "IP13 9QH",
+"region": "Suffolk"
+},
+"sic_codes": [
+"43999"
 ]
 },
 "name:charlie spalding videographer": {
@@ -170918,6 +171115,23 @@
 "looked_up": "2026-11-23",
 "not_found": true
 },
+"name:j paxman landscapes": {
+"company_name": "J PAXMAN LANDSCAPES LIMITED",
+"company_number": "10103559",
+"company_status": "active",
+"date_of_creation": "2016-04-05",
+"looked_up": "2026-12-11",
+"registered_office": {
+"address_line_1": "87 Fitzwilliam Street",
+"country": "United Kingdom",
+"locality": "Huddersfield",
+"postal_code": "HD1 5LG",
+"region": "West Yorkshire"
+},
+"sic_codes": [
+"81300"
+]
+},
 "name:j w filshill": {
 "company_name": "J.W. FILSHILL LIMITED",
 "company_number": "SC019246",
@@ -171725,6 +171939,10 @@
 "sic_codes": [
 "41201"
 ]
+},
+"name:john heywood consulting": {
+"looked_up": "2026-12-11",
+"not_found": true
 },
 "name:john kelly construction services": {
 "company_name": "JOHN KELLY CONSTRUCTION SERVICES LIMITED",
@@ -190593,6 +190811,10 @@
 "52243"
 ]
 },
+"name:sampeople": {
+"looked_up": "2026-12-11",
+"not_found": true
+},
 "name:samsara": {
 "looked_up": "2026-11-23",
 "not_found": true
@@ -190600,6 +190822,21 @@
 "name:sancta maria hospital": {
 "looked_up": "2026-11-23",
 "not_found": true
+},
+"name:sanctuary counsel": {
+"company_name": "SANCTUARY COUNSEL LTD",
+"company_number": "04703864",
+"company_status": "active",
+"date_of_creation": "2003-03-19",
+"looked_up": "2026-12-11",
+"registered_office": {
+"address_line_1": "5-8 The Sanctuary",
+"locality": "London",
+"postal_code": "SW1P 3JS"
+},
+"sic_codes": [
+"73120"
+]
 },
 "name:sanctuary personnel": {
 "company_name": "SANCTUARY PERSONNEL LIMITED",
