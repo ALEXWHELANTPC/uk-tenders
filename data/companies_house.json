@@ -6934,6 +6934,23 @@
 "42990"
 ]
 },
+"coh:00996850": {
+"company_name": "MIRION TECHNOLOGIES (IST) LIMITED",
+"company_number": "00996850",
+"company_status": "active",
+"date_of_creation": "1970-12-11",
+"looked_up": "2026-12-12",
+"registered_office": {
+"address_line_1": "New Kings Court Tollgate",
+"address_line_2": "Chandler's Ford",
+"locality": "Eastleigh",
+"postal_code": "SO53 3LG",
+"region": "Hampshire"
+},
+"sic_codes": [
+"26511"
+]
+},
 "coh:01000440": {
 "company_name": "J.BROWNE CONSTRUCTION COMPANY LIMITED",
 "company_number": "01000440",
@@ -190751,6 +190768,23 @@
 },
 "sic_codes": [
 "82990"
+]
+},
+"name:mirion technologies ist": {
+"company_name": "MIRION TECHNOLOGIES (IST) LIMITED",
+"company_number": "00996850",
+"company_status": "active",
+"date_of_creation": "1970-12-11",
+"looked_up": "2026-12-12",
+"registered_office": {
+"address_line_1": "New Kings Court Tollgate",
+"address_line_2": "Chandler's Ford",
+"locality": "Eastleigh",
+"postal_code": "SO53 3LG",
+"region": "Hampshire"
+},
+"sic_codes": [
+"26511"
 ]
 },
 "name:mitie": {
