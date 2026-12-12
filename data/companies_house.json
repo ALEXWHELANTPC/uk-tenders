@@ -122556,6 +122556,23 @@
 "78200"
 ]
 },
+"coh:14429681": {
+"company_name": "4EI LIMITED",
+"company_number": "14429681",
+"company_status": "active",
+"date_of_creation": "2022-10-19",
+"looked_up": "2026-12-12",
+"registered_office": {
+"address_line_1": "Unit 1 Kings Court",
+"address_line_2": "Little King Street",
+"country": "England",
+"locality": "Bristol",
+"postal_code": "BS1 4HW"
+},
+"sic_codes": [
+"74909"
+]
+},
 "coh:14433180": {
 "company_name": "D&T SURFACING AND CIVILS LTD",
 "company_number": "14433180",
@@ -125944,6 +125961,22 @@
 "87200",
 "87300",
 "87900"
+]
+},
+"coh:15094935": {
+"company_name": "ORACLE HEALTH LTD",
+"company_number": "15094935",
+"company_status": "dissolved",
+"date_of_creation": "2023-08-24",
+"looked_up": "2026-12-12",
+"registered_office": {
+"address_line_1": "86-90 Paul Street",
+"country": "England",
+"locality": "London",
+"postal_code": "EC2A 4NE"
+},
+"sic_codes": [
+"47910"
 ]
 },
 "coh:15102179": {
@@ -150630,6 +150663,23 @@
 },
 "sic_codes": [
 "84120"
+]
+},
+"name:4ei": {
+"company_name": "4EI LIMITED",
+"company_number": "14429681",
+"company_status": "active",
+"date_of_creation": "2022-10-19",
+"looked_up": "2026-12-12",
+"registered_office": {
+"address_line_1": "Unit 1 Kings Court",
+"address_line_2": "Little King Street",
+"country": "England",
+"locality": "Bristol",
+"postal_code": "BS1 4HW"
+},
+"sic_codes": [
+"74909"
 ]
 },
 "name:4net technologies": {
@@ -195224,6 +195274,22 @@
 "region": "Belfast"
 },
 "sic_codes": []
+},
+"name:oracle health": {
+"company_name": "ORACLE HEALTH LTD",
+"company_number": "15094935",
+"company_status": "dissolved",
+"date_of_creation": "2023-08-24",
+"looked_up": "2026-12-12",
+"registered_office": {
+"address_line_1": "86-90 Paul Street",
+"country": "England",
+"locality": "London",
+"postal_code": "EC2A 4NE"
+},
+"sic_codes": [
+"47910"
+]
 },
 "name:orange forestry t a forest park and garden": {
 "looked_up": "2026-12-08",
