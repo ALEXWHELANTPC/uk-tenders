@@ -19851,6 +19851,24 @@
 "43999"
 ]
 },
+"coh:02242542": {
+"company_name": "HORIBA UK LIMITED",
+"company_number": "02242542",
+"company_status": "active",
+"date_of_creation": "1988-04-11",
+"looked_up": "2026-12-14",
+"registered_office": {
+"address_line_1": "Kyoto Close",
+"address_line_2": "Moulton Park Industrial Estate",
+"country": "England",
+"locality": "Northampton",
+"postal_code": "NN3 6FL"
+},
+"sic_codes": [
+"26511",
+"74909"
+]
+},
 "coh:02242646": {
 "company_name": "MATTHEWS & TANNERT LIMITED",
 "company_number": "02242646",
@@ -20076,6 +20094,24 @@
 },
 "sic_codes": [
 "82302"
+]
+},
+"coh:02257516": {
+"company_name": "CLIVE MARK SCHOOLWEAR LIMITED",
+"company_number": "02257516",
+"company_status": "active",
+"date_of_creation": "1988-05-12",
+"looked_up": "2026-12-14",
+"registered_office": {
+"address_line_1": "Jubilee Mill",
+"address_line_2": "Taylor Street",
+"country": "United Kingdom",
+"locality": "Clitheroe",
+"postal_code": "BB7 1NL",
+"region": "Lancashire"
+},
+"sic_codes": [
+"47710"
 ]
 },
 "coh:02258544": {
@@ -50497,6 +50533,24 @@
 "43999"
 ]
 },
+"coh:04589766": {
+"company_name": "ESTS (GB) LIMITED",
+"company_number": "04589766",
+"company_status": "active",
+"date_of_creation": "2002-11-13",
+"looked_up": "2026-12-14",
+"registered_office": {
+"address_line_1": "7 Low March Industrial Estate",
+"address_line_2": "Low March",
+"country": "United Kingdom",
+"locality": "Daventry",
+"postal_code": "NN11 4SD",
+"region": "Northants"
+},
+"sic_codes": [
+"96090"
+]
+},
 "coh:04595169": {
 "company_name": "ACCESS PAYSUITE LTD",
 "company_number": "04595169",
@@ -60767,6 +60821,23 @@
 "02400"
 ]
 },
+"coh:05646655": {
+"company_name": "T F JONES PROPERTY SERVICES LIMITED",
+"company_number": "05646655",
+"company_status": "active",
+"date_of_creation": "2005-12-06",
+"looked_up": "2026-12-14",
+"registered_office": {
+"address_line_1": "9 Ketterer Court",
+"address_line_2": "Ketterer Court",
+"country": "England",
+"locality": "St. Helens",
+"postal_code": "WA9 3AH"
+},
+"sic_codes": [
+"43390"
+]
+},
 "coh:05653869": {
 "company_name": "CONTENT GURU LIMITED",
 "company_number": "05653869",
@@ -63585,6 +63656,23 @@
 },
 "sic_codes": [
 "43290"
+]
+},
+"coh:06014404": {
+"company_name": "ALLWORKS CONSTRUCTION LIMITED",
+"company_number": "06014404",
+"company_status": "active",
+"date_of_creation": "2006-11-30",
+"looked_up": "2026-12-14",
+"registered_office": {
+"address_line_1": "6-8 The Square",
+"country": "England",
+"locality": "Kenilworth",
+"postal_code": "CV8 1EB",
+"region": "Warwickshire"
+},
+"sic_codes": [
+"41100"
 ]
 },
 "coh:06015124": {
@@ -69819,6 +69907,23 @@
 },
 "sic_codes": [
 "42990"
+]
+},
+"coh:06735338": {
+"company_name": "ICL UK (SALES) LIMITED",
+"company_number": "06735338",
+"company_status": "active",
+"date_of_creation": "2008-10-28",
+"looked_up": "2026-12-14",
+"registered_office": {
+"address_line_1": "Boulby Mine",
+"address_line_2": "Loftus",
+"locality": "Saltburn By The Sea",
+"postal_code": "TS13 4UZ",
+"region": "Cleveland"
+},
+"sic_codes": [
+"64202"
 ]
 },
 "coh:06736289": {
@@ -78078,7 +78183,7 @@
 "company_number": "07556994",
 "company_status": "active",
 "date_of_creation": "2011-03-09",
-"looked_up": "2026-12-03",
+"looked_up": "2026-12-14",
 "registered_office": {
 "address_line_1": "Reply House",
 "address_line_2": "36 Grosvenor Gardens",
@@ -91480,6 +91585,25 @@
 "71129"
 ]
 },
+"coh:09147175": {
+"company_name": "TRUST PRIMARY CARE LTD",
+"company_number": "09147175",
+"company_status": "active",
+"date_of_creation": "2014-07-25",
+"looked_up": "2026-12-14",
+"registered_office": {
+"address_line_1": "The Ridge",
+"address_line_2": "Cousen Road",
+"country": "England",
+"locality": "Bradford",
+"postal_code": "BD7 3JX"
+},
+"sic_codes": [
+"86210",
+"86220",
+"86900"
+]
+},
 "coh:09147227": {
 "company_name": "ECFIO ENGINEERING LIMITED",
 "company_number": "09147227",
@@ -91925,6 +92049,24 @@
 },
 "sic_codes": [
 "41202"
+]
+},
+"coh:09233816": {
+"company_name": "TOWER HAMLETS GP CARE GROUP CIC",
+"company_number": "09233816",
+"company_status": "active",
+"date_of_creation": "2014-09-24",
+"looked_up": "2026-12-14",
+"registered_office": {
+"address_line_1": "Island Health Practice 1st Floor",
+"address_line_2": "145 East Ferry Road",
+"country": "England",
+"locality": "London",
+"postal_code": "E14 3BQ"
+},
+"sic_codes": [
+"86210",
+"86900"
 ]
 },
 "coh:09235475": {
@@ -94566,6 +94708,23 @@
 },
 "sic_codes": [
 "02200"
+]
+},
+"coh:09600188": {
+"company_name": "HEALTHY LIVING PARTNERSHIP LIMITED",
+"company_number": "09600188",
+"company_status": "active",
+"date_of_creation": "2015-05-20",
+"looked_up": "2026-12-14",
+"registered_office": {
+"address_line_1": "The Old Grange Warren Estate",
+"address_line_2": "Lordship Road",
+"locality": "Writtle",
+"postal_code": "CM1 3WT",
+"region": "Essex"
+},
+"sic_codes": [
+"86900"
 ]
 },
 "coh:09603360": {
@@ -97850,6 +98009,24 @@
 },
 "sic_codes": [
 "96090"
+]
+},
+"coh:10042952": {
+"company_name": "SAFE WORKING LIFTS LTD",
+"company_number": "10042952",
+"company_status": "active",
+"date_of_creation": "2016-03-04",
+"looked_up": "2026-12-14",
+"registered_office": {
+"address_line_1": "Brunswick Yard",
+"address_line_2": "North Walk",
+"country": "England",
+"locality": "Barnstaple",
+"postal_code": "EX31 1AF",
+"region": "Devon"
+},
+"sic_codes": [
+"33190"
 ]
 },
 "coh:10043675": {
@@ -123917,6 +124094,24 @@
 "71122"
 ]
 },
+"coh:14473140": {
+"company_name": "NO NAME TRAVEL LTD",
+"company_number": "14473140",
+"company_status": "active",
+"date_of_creation": "2022-11-09",
+"looked_up": "2026-12-14",
+"registered_office": {
+"address_line_1": "Office 2 Buttermere Pavilion",
+"address_line_2": "West Lakes Science & Technology Park",
+"country": "United Kingdom",
+"locality": "Moor Row",
+"postal_code": "CA24 3JZ",
+"region": "Cumbria"
+},
+"sic_codes": [
+"49320"
+]
+},
 "coh:14473851": {
 "company_name": "HUNSLEY CONSTRUCTION LIMITED",
 "company_number": "14473851",
@@ -133033,6 +133228,25 @@
 },
 "sic_codes": [
 "74909"
+]
+},
+"coh:16780872": {
+"company_name": "SECPA LTD",
+"company_number": "16780872",
+"company_status": "active",
+"date_of_creation": "2025-10-13",
+"looked_up": "2026-12-14",
+"registered_office": {
+"address_line_1": "Sentinel House",
+"address_line_2": "Harvest Crescent",
+"country": "England",
+"locality": "Fleet",
+"postal_code": "GU51 2UZ",
+"region": "Hampshire"
+},
+"sic_codes": [
+"86900",
+"96040"
 ]
 },
 "coh:16792974": {
@@ -145298,6 +145512,23 @@
 "81299"
 ]
 },
+"coh:SC177351": {
+"company_name": "CAITHNESS SCAFFOLDING CONTRACTORS LIMITED",
+"company_number": "SC177351",
+"company_status": "active",
+"date_of_creation": "1997-07-18",
+"looked_up": "2026-12-14",
+"registered_office": {
+"address_line_1": "7c Ormlie Industrial Estate",
+"country": "Scotland",
+"locality": "Thurso",
+"postal_code": "KW14 7QU",
+"region": "Caithness"
+},
+"sic_codes": [
+"43991"
+]
+},
 "coh:SC177530": {
 "company_name": "PRESS DATA LIMITED",
 "company_number": "SC177530",
@@ -155253,6 +155484,23 @@
 "82990"
 ]
 },
+"name:allworks construction": {
+"company_name": "ALLWORKS CONSTRUCTION LIMITED",
+"company_number": "06014404",
+"company_status": "active",
+"date_of_creation": "2006-11-30",
+"looked_up": "2026-12-14",
+"registered_office": {
+"address_line_1": "6-8 The Square",
+"country": "England",
+"locality": "Kenilworth",
+"postal_code": "CV8 1EB",
+"region": "Warwickshire"
+},
+"sic_codes": [
+"41100"
+]
+},
 "name:alma economics": {
 "company_name": "ALMA ECONOMICS LIMITED",
 "company_number": "09391354",
@@ -161041,6 +161289,10 @@
 "43910"
 ]
 },
+"name:bristol nhs foundation trust": {
+"looked_up": "2026-12-14",
+"not_found": true
+},
 "name:bristol uniforms": {
 "company_name": "BRISTOL UNIFORMS LIMITED",
 "company_number": "00708126",
@@ -162304,6 +162556,23 @@
 "sic_codes": [
 "42210",
 "42990"
+]
+},
+"name:caithness scaffolding contractors": {
+"company_name": "CAITHNESS SCAFFOLDING CONTRACTORS LIMITED",
+"company_number": "SC177351",
+"company_status": "active",
+"date_of_creation": "1997-07-18",
+"looked_up": "2026-12-14",
+"registered_office": {
+"address_line_1": "7c Ormlie Industrial Estate",
+"country": "Scotland",
+"locality": "Thurso",
+"postal_code": "KW14 7QU",
+"region": "Caithness"
+},
+"sic_codes": [
+"43991"
 ]
 },
 "name:caja": {
@@ -165503,6 +165772,24 @@
 "85590"
 ]
 },
+"name:clive mark schoolwear": {
+"company_name": "CLIVE MARK SCHOOLWEAR LIMITED",
+"company_number": "02257516",
+"company_status": "active",
+"date_of_creation": "1988-05-12",
+"looked_up": "2026-12-14",
+"registered_office": {
+"address_line_1": "Jubilee Mill",
+"address_line_2": "Taylor Street",
+"country": "United Kingdom",
+"locality": "Clitheroe",
+"postal_code": "BB7 1NL",
+"region": "Lancashire"
+},
+"sic_codes": [
+"47710"
+]
+},
 "name:cliveden conservation workshop": {
 "company_name": "CLIVEDEN CONSERVATION WORKSHOP LIMITED",
 "company_number": "02566438",
@@ -168167,6 +168454,23 @@
 "name:cwm agriculture": {
 "looked_up": "2026-12-03",
 "not_found": true
+},
+"name:cyberis reply": {
+"company_name": "CYBERIS REPLY LIMITED",
+"company_number": "07556994",
+"company_status": "active",
+"date_of_creation": "2011-03-09",
+"looked_up": "2026-12-14",
+"registered_office": {
+"address_line_1": "Reply House",
+"address_line_2": "36 Grosvenor Gardens",
+"country": "England",
+"locality": "London",
+"postal_code": "SW1W 0EB"
+},
+"sic_codes": [
+"62090"
+]
 },
 "name:cyclife": {
 "company_name": "CYCLIFE UK LTD",
@@ -172999,6 +173303,24 @@
 "name:essex partnership university nhs foundation trust": {
 "looked_up": "2026-12-14",
 "not_found": true
+},
+"name:ests gb": {
+"company_name": "ESTS (GB) LIMITED",
+"company_number": "04589766",
+"company_status": "active",
+"date_of_creation": "2002-11-13",
+"looked_up": "2026-12-14",
+"registered_office": {
+"address_line_1": "7 Low March Industrial Estate",
+"address_line_2": "Low March",
+"country": "United Kingdom",
+"locality": "Daventry",
+"postal_code": "NN11 4SD",
+"region": "Northants"
+},
+"sic_codes": [
+"96090"
+]
 },
 "name:et jones": {
 "looked_up": "2026-11-25",
@@ -180357,6 +180679,23 @@
 "62012"
 ]
 },
+"name:healthy living partnership": {
+"company_name": "HEALTHY LIVING PARTNERSHIP LIMITED",
+"company_number": "09600188",
+"company_status": "active",
+"date_of_creation": "2015-05-20",
+"looked_up": "2026-12-14",
+"registered_office": {
+"address_line_1": "The Old Grange Warren Estate",
+"address_line_2": "Lordship Road",
+"locality": "Writtle",
+"postal_code": "CM1 3WT",
+"region": "Essex"
+},
+"sic_codes": [
+"86900"
+]
+},
 "name:healthy n happy community development trust": {
 "looked_up": "2026-11-23",
 "not_found": true
@@ -181626,6 +181965,24 @@
 "86101"
 ]
 },
+"name:horiba": {
+"company_name": "HORIBA UK LIMITED",
+"company_number": "02242542",
+"company_status": "active",
+"date_of_creation": "1988-04-11",
+"looked_up": "2026-12-14",
+"registered_office": {
+"address_line_1": "Kyoto Close",
+"address_line_2": "Moulton Park Industrial Estate",
+"country": "England",
+"locality": "Northampton",
+"postal_code": "NN3 6FL"
+},
+"sic_codes": [
+"26511",
+"74909"
+]
+},
 "name:horizon specialist contracting": {
 "company_name": "HORIZON SPECIALIST CONTRACTING LIMITED",
 "company_number": "02827337",
@@ -182399,6 +182756,23 @@
 },
 "sic_codes": [
 "70229"
+]
+},
+"name:icl sales": {
+"company_name": "ICL UK (SALES) LIMITED",
+"company_number": "06735338",
+"company_status": "active",
+"date_of_creation": "2008-10-28",
+"looked_up": "2026-12-14",
+"registered_office": {
+"address_line_1": "Boulby Mine",
+"address_line_2": "Loftus",
+"locality": "Saltburn By The Sea",
+"postal_code": "TS13 4UZ",
+"region": "Cleveland"
+},
+"sic_codes": [
+"64202"
 ]
 },
 "name:icomera": {
@@ -195421,6 +195795,24 @@
 "47429"
 ]
 },
+"name:no name travel": {
+"company_name": "NO NAME TRAVEL LTD",
+"company_number": "14473140",
+"company_status": "active",
+"date_of_creation": "2022-11-09",
+"looked_up": "2026-12-14",
+"registered_office": {
+"address_line_1": "Office 2 Buttermere Pavilion",
+"address_line_2": "West Lakes Science & Technology Park",
+"country": "United Kingdom",
+"locality": "Moor Row",
+"postal_code": "CA24 3JZ",
+"region": "Cumbria"
+},
+"sic_codes": [
+"49320"
+]
+},
 "name:noah enterprise new opportunities and horizons": {
 "looked_up": "2026-11-26",
 "not_found": true
@@ -206679,6 +207071,25 @@
 "80200"
 ]
 },
+"name:secpa": {
+"company_name": "SECPA LTD",
+"company_number": "16780872",
+"company_status": "active",
+"date_of_creation": "2025-10-13",
+"looked_up": "2026-12-14",
+"registered_office": {
+"address_line_1": "Sentinel House",
+"address_line_2": "Harvest Crescent",
+"country": "England",
+"locality": "Fleet",
+"postal_code": "GU51 2UZ",
+"region": "Hampshire"
+},
+"sic_codes": [
+"86900",
+"96040"
+]
+},
 "name:secure healthcare solutions": {
 "company_name": "SECURE HEALTHCARE SOLUTIONS LTD",
 "company_number": "09561950",
@@ -214338,6 +214749,25 @@
 },
 "sic_codes": [
 "82990"
+]
+},
+"name:trust primary care": {
+"company_name": "TRUST PRIMARY CARE LTD",
+"company_number": "09147175",
+"company_status": "active",
+"date_of_creation": "2014-07-25",
+"looked_up": "2026-12-14",
+"registered_office": {
+"address_line_1": "The Ridge",
+"address_line_2": "Cousen Road",
+"country": "England",
+"locality": "Bradford",
+"postal_code": "BD7 3JX"
+},
+"sic_codes": [
+"86210",
+"86220",
+"86900"
 ]
 },
 "name:trustees of university of pennsylvania dba wharton research data services": {
