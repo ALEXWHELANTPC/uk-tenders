@@ -1847,6 +1847,23 @@
 "70100"
 ]
 },
+"coh:00318941": {
+"company_name": "T C HARRISON LTD",
+"company_number": "00318941",
+"company_status": "active",
+"date_of_creation": "1936-09-28",
+"looked_up": "2026-12-14",
+"registered_office": {
+"address_line_1": "Milford House",
+"address_line_2": "Mill Street",
+"locality": "Bakewell",
+"postal_code": "DE45 1HH",
+"region": "Derbyshire"
+},
+"sic_codes": [
+"74990"
+]
+},
 "coh:00320495": {
 "company_name": "HONEYWELL LIMITED",
 "company_number": "00320495",
@@ -5296,7 +5313,7 @@
 "company_number": "00804642",
 "company_status": "active",
 "date_of_creation": "1964-05-11",
-"looked_up": "2026-12-01",
+"looked_up": "2026-12-14",
 "registered_office": {
 "address_line_1": "Caenby Hall",
 "address_line_2": "Caenby Corner",
@@ -7032,6 +7049,24 @@
 },
 "sic_codes": [
 "26511"
+]
+},
+"coh:00999233": {
+"company_name": "DARKE & TAYLOR LIMITED",
+"company_number": "00999233",
+"company_status": "active",
+"date_of_creation": "1971-01-08",
+"looked_up": "2026-12-14",
+"registered_office": {
+"address_line_1": "Radiant House 11 Blenheim Office Park, Fenlock Road",
+"address_line_2": "Long Hanborough",
+"country": "England",
+"locality": "Witney",
+"postal_code": "OX29 8LN",
+"region": "Oxfordshire"
+},
+"sic_codes": [
+"43210"
 ]
 },
 "coh:01000440": {
@@ -19851,6 +19886,23 @@
 "99999"
 ]
 },
+"coh:02244537": {
+"company_name": "MUNICIPAL SECURITY LIMITED",
+"company_number": "02244537",
+"company_status": "active",
+"date_of_creation": "1988-04-15",
+"looked_up": "2026-12-14",
+"registered_office": {
+"address_line_1": "Seaspace House Brighton Road",
+"address_line_2": "Handcross",
+"locality": "Haywards Heath",
+"postal_code": "RH17 6BZ",
+"region": "West Sussex"
+},
+"sic_codes": [
+"46900"
+]
+},
 "coh:02248445": {
 "company_name": "MACTECH (EUROPE) LIMITED",
 "company_number": "02248445",
@@ -24315,6 +24367,21 @@
 },
 "sic_codes": [
 "32990"
+]
+},
+"coh:02648481": {
+"company_name": "COFORGE U.K. LIMITED",
+"company_number": "02648481",
+"company_status": "active",
+"date_of_creation": "1991-09-25",
+"looked_up": "2026-12-14",
+"registered_office": {
+"address_line_1": "5th Floor 8 Fenchurch Place",
+"locality": "London",
+"postal_code": "EC3M 4AJ"
+},
+"sic_codes": [
+"62020"
 ]
 },
 "coh:02649782": {
@@ -39968,6 +40035,23 @@
 "77110"
 ]
 },
+"coh:03836192": {
+"company_name": "CREDITSAFE BUSINESS SOLUTIONS LIMITED",
+"company_number": "03836192",
+"company_status": "active",
+"date_of_creation": "1999-08-31",
+"looked_up": "2026-12-14",
+"registered_office": {
+"address_line_1": "Ty Meridian Malthouse Avenue",
+"address_line_2": "Pontprennau",
+"country": "Wales",
+"locality": "Cardiff",
+"postal_code": "CF23 8BA"
+},
+"sic_codes": [
+"82990"
+]
+},
 "coh:03837084": {
 "company_name": "WEST MERCIA WOMEN'S AID",
 "company_number": "03837084",
@@ -50263,6 +50347,21 @@
 "45320"
 ]
 },
+"coh:04582254": {
+"company_name": "FREEMAN ANKERMAN PARTNERSHIP LIMITED",
+"company_number": "04582254",
+"company_status": "active",
+"date_of_creation": "2002-11-05",
+"looked_up": "2026-12-14",
+"registered_office": {
+"address_line_1": "198 Providence Square",
+"address_line_2": "London",
+"postal_code": "SE1 2DZ"
+},
+"sic_codes": [
+"71111"
+]
+},
 "coh:04582458": {
 "company_name": "RIELLO UPS LIMITED",
 "company_number": "04582458",
@@ -51711,6 +51810,24 @@
 },
 "sic_codes": [
 "33110"
+]
+},
+"coh:04713939": {
+"company_name": "CAMPBELL TICKELL LIMITED",
+"company_number": "04713939",
+"company_status": "active",
+"date_of_creation": "2003-03-27",
+"looked_up": "2026-12-14",
+"registered_office": {
+"address_line_1": "5 Technology Park",
+"address_line_2": "Colindeep Lane",
+"country": "United Kingdom",
+"locality": "Colindale",
+"postal_code": "NW9 6BX",
+"region": "London"
+},
+"sic_codes": [
+"70229"
 ]
 },
 "coh:04714926": {
@@ -63639,6 +63756,26 @@
 },
 "sic_codes": [
 "84250"
+]
+},
+"coh:06035172": {
+"company_name": "MEDCENTRES PLC",
+"company_number": "06035172",
+"company_status": "active",
+"date_of_creation": "2006-12-21",
+"looked_up": "2026-12-14",
+"registered_office": {
+"address_line_1": "1st Floor Highfield House",
+"address_line_2": "Bartons Road",
+"locality": "Fordingbridge",
+"postal_code": "SP6 1JD",
+"region": "Hants"
+},
+"sic_codes": [
+"41100",
+"68100",
+"70100",
+"70229"
 ]
 },
 "coh:06036730": {
@@ -94029,6 +94166,23 @@
 "41201"
 ]
 },
+"coh:09545140": {
+"company_name": "PATHWAY CTM LTD",
+"company_number": "09545140",
+"company_status": "active",
+"date_of_creation": "2015-04-16",
+"looked_up": "2026-12-14",
+"registered_office": {
+"address_line_1": "C/O Future Academies Ranelagh Road",
+"address_line_2": "Pimlico",
+"country": "England",
+"locality": "London",
+"postal_code": "SW1V 3EU"
+},
+"sic_codes": [
+"78109"
+]
+},
 "coh:09551406": {
 "company_name": "GREENLIGHT RENEWABLE ENERGY LIMITED",
 "company_number": "09551406",
@@ -108827,6 +108981,22 @@
 "70229"
 ]
 },
+"coh:11692710": {
+"company_name": "BRIDGES OUTCOMES PARTNERSHIPS LIMITED",
+"company_number": "11692710",
+"company_status": "active",
+"date_of_creation": "2018-11-22",
+"looked_up": "2026-12-14",
+"registered_office": {
+"address_line_1": "38 Seymour Street",
+"country": "United Kingdom",
+"locality": "London",
+"postal_code": "W1H 7BP"
+},
+"sic_codes": [
+"64205"
+]
+},
 "coh:11696513": {
 "company_name": "CARE QUALITY SERVICES LIMITED",
 "company_number": "11696513",
@@ -118281,6 +118451,25 @@
 "43220"
 ]
 },
+"coh:13354976": {
+"company_name": "MGW GROUP LIMITED",
+"company_number": "13354976",
+"company_status": "active",
+"date_of_creation": "2021-04-23",
+"looked_up": "2026-12-14",
+"registered_office": {
+"address_line_1": "Fir Trees Farm",
+"address_line_2": "Alton Lane",
+"country": "United Kingdom",
+"locality": "Four Marks",
+"postal_code": "GU34 5AJ",
+"region": "Hampshire"
+},
+"sic_codes": [
+"43120",
+"81300"
+]
+},
 "coh:13363117": {
 "company_name": "KEY PERFORMANCE INTERNATIONAL HEALTHCARE LTD",
 "company_number": "13363117",
@@ -119707,6 +119896,23 @@
 },
 "sic_codes": [
 "88990"
+]
+},
+"coh:13657240": {
+"company_name": "SARTO THOMAS LIMITED",
+"company_number": "13657240",
+"company_status": "active",
+"date_of_creation": "2021-10-01",
+"looked_up": "2026-12-14",
+"registered_office": {
+"address_line_1": "Arena Offices Lancaster Court",
+"address_line_2": "8 Barnes Wallis Road",
+"country": "United Kingdom",
+"locality": "Fareham",
+"postal_code": "PO15 5TU"
+},
+"sic_codes": [
+"78109"
 ]
 },
 "coh:13660157": {
@@ -122928,6 +123134,23 @@
 "85600"
 ]
 },
+"coh:14320412": {
+"company_name": "Q3 MEDICAL DEVICES UK LIMITED",
+"company_number": "14320412",
+"company_status": "active",
+"date_of_creation": "2022-08-26",
+"looked_up": "2026-12-14",
+"registered_office": {
+"address_line_1": "167-169 Great Portland Street 167-169 Great Portland Street",
+"address_line_2": "5th Floor",
+"country": "England",
+"locality": "London",
+"postal_code": "W1W 5PF"
+},
+"sic_codes": [
+"86900"
+]
+},
 "coh:14324765": {
 "company_name": "SAFER HANDS YOUTH SERVICE LTD",
 "company_number": "14324765",
@@ -123776,6 +123999,23 @@
 },
 "sic_codes": [
 "28990"
+]
+},
+"coh:14481303": {
+"company_name": "PLACEMENTT LTD",
+"company_number": "14481303",
+"company_status": "active",
+"date_of_creation": "2022-11-14",
+"looked_up": "2026-12-14",
+"registered_office": {
+"address_line_1": "International House",
+"address_line_2": "22-28 Wood Street",
+"country": "England",
+"locality": "Doncaster",
+"postal_code": "DN1 3LW"
+},
+"sic_codes": [
+"85600"
 ]
 },
 "coh:14481953": {
@@ -134353,6 +134593,23 @@
 "42110"
 ]
 },
+"coh:17340763": {
+"company_name": "TRUSTED TECHNICAL TRAINING LIMITED",
+"company_number": "17340763",
+"company_status": "active",
+"date_of_creation": "2026-07-15",
+"looked_up": "2026-12-14",
+"registered_office": {
+"address_line_1": "Prospect House 1 Prospect Place, Millennium Way",
+"address_line_2": "Pride Park",
+"country": "England",
+"locality": "Derby",
+"postal_code": "DE24 8HG"
+},
+"sic_codes": [
+"85320"
+]
+},
 "coh:17340888": {
 "company_name": "MCINTOSH HEALTH SPHERE LTD",
 "company_number": "17340888",
@@ -136110,7 +136367,7 @@
 "company_number": "FC027851",
 "company_status": "active",
 "date_of_creation": "2007-10-01",
-"looked_up": "2026-12-08",
+"looked_up": "2026-12-14",
 "registered_office": {
 "address_line_1": "12 Europark Fichtenhain A",
 "country": "Germany",
@@ -140648,6 +140905,20 @@
 "address_line_2": "94 Chancery Lane",
 "locality": "London",
 "postal_code": "WC2A 1DT"
+},
+"sic_codes": []
+},
+"coh:OC317343": {
+"company_name": "MOORE KINGSTON SMITH LLP",
+"company_number": "OC317343",
+"company_status": "active",
+"date_of_creation": "2006-01-23",
+"looked_up": "2026-12-14",
+"registered_office": {
+"address_line_1": "6th Floor 9 Appold Street",
+"country": "United Kingdom",
+"locality": "London",
+"postal_code": "EC2A 2AP"
 },
 "sic_codes": []
 },
@@ -160644,6 +160915,22 @@
 "62020"
 ]
 },
+"name:bridges outcomes partnerships": {
+"company_name": "BRIDGES OUTCOMES PARTNERSHIPS LIMITED",
+"company_number": "11692710",
+"company_status": "active",
+"date_of_creation": "2018-11-22",
+"looked_up": "2026-12-14",
+"registered_office": {
+"address_line_1": "38 Seymour Street",
+"country": "United Kingdom",
+"locality": "London",
+"postal_code": "W1H 7BP"
+},
+"sic_codes": [
+"64205"
+]
+},
 "name:bright light support": {
 "looked_up": "2026-12-10",
 "not_found": true
@@ -167174,6 +167461,23 @@
 "looked_up": "2026-11-23",
 "not_found": true
 },
+"name:creditsafe business solutions": {
+"company_name": "CREDITSAFE BUSINESS SOLUTIONS LIMITED",
+"company_number": "03836192",
+"company_status": "active",
+"date_of_creation": "1999-08-31",
+"looked_up": "2026-12-14",
+"registered_office": {
+"address_line_1": "Ty Meridian Malthouse Avenue",
+"address_line_2": "Pontprennau",
+"country": "Wales",
+"locality": "Cardiff",
+"postal_code": "CF23 8BA"
+},
+"sic_codes": [
+"82990"
+]
+},
 "name:creme software trading as creme global": {
 "looked_up": "2026-11-23",
 "not_found": true
@@ -168683,6 +168987,10 @@
 "sic_codes": [
 "74209"
 ]
+},
+"name:deafblind": {
+"looked_up": "2026-12-14",
+"not_found": true
 },
 "name:deanway construction": {
 "company_name": "DEANWAY CONSTRUCTION LIMITED",
@@ -175364,6 +175672,23 @@
 "looked_up": "2026-12-08",
 "not_found": true
 },
+"name:fox owmby": {
+"company_name": "FOX (OWMBY) LIMITED",
+"company_number": "00804642",
+"company_status": "active",
+"date_of_creation": "1964-05-11",
+"looked_up": "2026-12-14",
+"registered_office": {
+"address_line_1": "Caenby Hall",
+"address_line_2": "Caenby Corner",
+"locality": "Market Rasen",
+"postal_code": "LN8 2BU",
+"region": "Lincolnshire"
+},
+"sic_codes": [
+"42990"
+]
+},
 "name:foxstone solutions": {
 "company_name": "FOXSTONE SOLUTIONS LIMITED",
 "company_number": "16663995",
@@ -180897,6 +181222,20 @@
 "46520",
 "62090"
 ]
+},
+"name:hitachi high tech europe gmbh": {
+"company_name": "HITACHI HIGH-TECH EUROPE GMBH",
+"company_number": "FC027851",
+"company_status": "active",
+"date_of_creation": "2007-10-01",
+"looked_up": "2026-12-14",
+"registered_office": {
+"address_line_1": "12 Europark Fichtenhain A",
+"country": "Germany",
+"locality": "Krefeld",
+"region": "North Rhine-Westphalia 47807"
+},
+"sic_codes": []
 },
 "name:hmb leicester": {
 "looked_up": "2026-11-23",
@@ -190810,6 +191149,26 @@
 "looked_up": "2026-12-01",
 "not_found": true
 },
+"name:medcentres": {
+"company_name": "MEDCENTRES PLC",
+"company_number": "06035172",
+"company_status": "active",
+"date_of_creation": "2006-12-21",
+"looked_up": "2026-12-14",
+"registered_office": {
+"address_line_1": "1st Floor Highfield House",
+"address_line_2": "Bartons Road",
+"locality": "Fordingbridge",
+"postal_code": "SP6 1JD",
+"region": "Hants"
+},
+"sic_codes": [
+"41100",
+"68100",
+"70100",
+"70229"
+]
+},
 "name:media collective": {
 "looked_up": "2026-12-02",
 "not_found": true
@@ -190883,6 +191242,10 @@
 "sic_codes": [
 "74909"
 ]
+},
+"name:medical imaging systems mis": {
+"looked_up": "2026-12-14",
+"not_found": true
 },
 "name:medical supply": {
 "company_name": "THE MEDICAL SUPPLY COMPANY LIMITED",
@@ -196369,6 +196732,10 @@
 "looked_up": "2026-11-23",
 "not_found": true
 },
+"name:office of police and crime commissioner": {
+"looked_up": "2026-12-14",
+"not_found": true
+},
 "name:offshore sensing": {
 "looked_up": "2026-11-23",
 "not_found": true
@@ -196646,6 +197013,10 @@
 "sic_codes": [
 "63110"
 ]
+},
+"name:onemind services d b a cloudmylab": {
+"looked_up": "2026-12-14",
+"not_found": true
 },
 "name:oneocean group": {
 "company_name": "ONEOCEAN GROUP LIMITED",
@@ -201695,6 +202066,23 @@
 },
 "sic_codes": [
 "88100"
+]
+},
+"name:q3 medical devices": {
+"company_name": "Q3 MEDICAL DEVICES UK LIMITED",
+"company_number": "14320412",
+"company_status": "active",
+"date_of_creation": "2022-08-26",
+"looked_up": "2026-12-14",
+"registered_office": {
+"address_line_1": "167-169 Great Portland Street 167-169 Great Portland Street",
+"address_line_2": "5th Floor",
+"country": "England",
+"locality": "London",
+"postal_code": "W1W 5PF"
+},
+"sic_codes": [
+"86900"
 ]
 },
 "name:qa": {
@@ -211063,6 +211451,23 @@
 "43220"
 ]
 },
+"name:t c harrison": {
+"company_name": "T C HARRISON LTD",
+"company_number": "00318941",
+"company_status": "active",
+"date_of_creation": "1936-09-28",
+"looked_up": "2026-12-14",
+"registered_office": {
+"address_line_1": "Milford House",
+"address_line_2": "Mill Street",
+"locality": "Bakewell",
+"postal_code": "DE45 1HH",
+"region": "Derbyshire"
+},
+"sic_codes": [
+"74990"
+]
+},
 "name:t c harrison jcb": {
 "company_name": "T.C. HARRISON JCB LIMITED",
 "company_number": "01199798",
@@ -212875,6 +213280,10 @@
 "sic_codes": [
 "64205"
 ]
+},
+"name:tom fleming creative consultancy": {
+"looked_up": "2026-12-14",
+"not_found": true
 },
 "name:tom james construction services": {
 "company_name": "TOM JAMES CONSTRUCTION SERVICES LTD",
