@@ -53326,6 +53326,24 @@
 "32990"
 ]
 },
+"coh:04771685": {
+"company_name": "RODDEN AND COOPER LIMITED",
+"company_number": "04771685",
+"company_status": "active",
+"date_of_creation": "2003-05-20",
+"looked_up": "2026-12-14",
+"registered_office": {
+"address_line_1": "Rodden And Cooper Limited",
+"address_line_2": "Bolingbroke Road",
+"country": "England",
+"locality": "Louth",
+"postal_code": "LN11 0WA"
+},
+"sic_codes": [
+"16230",
+"41100"
+]
+},
 "coh:04772229": {
 "company_name": "CYCLIFE UK LTD",
 "company_number": "04772229",
@@ -138011,6 +138029,10 @@
 },
 "coh:4959465": {
 "looked_up": "2026-11-30",
+"not_found": true
+},
+"coh:504862": {
+"looked_up": "2026-12-14",
 "not_found": true
 },
 "coh:5086841": {
