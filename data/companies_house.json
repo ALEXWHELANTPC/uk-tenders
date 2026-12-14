@@ -46793,6 +46793,22 @@
 "86900"
 ]
 },
+"coh:04235243": {
+"company_name": "ESYNERGY SOLUTIONS LIMITED",
+"company_number": "04235243",
+"company_status": "active",
+"date_of_creation": "2001-06-15",
+"looked_up": "2026-12-14",
+"registered_office": {
+"address_line_1": "5 Lloyd's Avenue",
+"country": "England",
+"locality": "London",
+"postal_code": "EC3N 3AE"
+},
+"sic_codes": [
+"62020"
+]
+},
 "coh:04235803": {
 "company_name": "METRO ROD LIMITED",
 "company_number": "04235803",
@@ -94056,6 +94072,23 @@
 "84110"
 ]
 },
+"coh:09347432": {
+"company_name": "CURIUM PHARMA UK LTD.",
+"company_number": "09347432",
+"company_status": "active",
+"date_of_creation": "2014-12-09",
+"looked_up": "2026-12-14",
+"registered_office": {
+"address_line_1": "211b Central",
+"address_line_2": "2nd Floor, Building 1000 Lakeside North Harbour",
+"country": "United Kingdom",
+"locality": "Portsmouth",
+"postal_code": "PO6 3EN"
+},
+"sic_codes": [
+"46460"
+]
+},
 "coh:09347878": {
 "company_name": "COZENS (UK) LIMITED",
 "company_number": "09347878",
@@ -104260,6 +104293,23 @@
 "82990"
 ]
 },
+"coh:10779525": {
+"company_name": "EVERSHOLT UK RAILS LIMITED",
+"company_number": "10779525",
+"company_status": "active",
+"date_of_creation": "2017-05-19",
+"looked_up": "2026-12-14",
+"registered_office": {
+"address_line_1": "Chancery House First Floor, Chancery House",
+"address_line_2": "53-64 Chancery Lane",
+"country": "England",
+"locality": "London",
+"postal_code": "WC2A 1QS"
+},
+"sic_codes": [
+"82990"
+]
+},
 "coh:10782551": {
 "company_name": "MCS ENVIROCULTURE LTD",
 "company_number": "10782551",
@@ -111882,6 +111932,23 @@
 },
 "sic_codes": [
 "43999"
+]
+},
+"coh:11896322": {
+"company_name": "MOBILISE CARE LTD",
+"company_number": "11896322",
+"company_status": "active",
+"date_of_creation": "2019-03-21",
+"looked_up": "2026-12-14",
+"registered_office": {
+"address_line_1": "International House",
+"address_line_2": "64 Nile Street",
+"country": "United Kingdom",
+"locality": "London",
+"postal_code": "N1 7SR"
+},
+"sic_codes": [
+"63990"
 ]
 },
 "coh:11905001": {
@@ -128350,7 +128417,7 @@
 "company_number": "14903821",
 "company_status": "active",
 "date_of_creation": "2023-05-30",
-"looked_up": "2026-11-24",
+"looked_up": "2026-12-14",
 "registered_office": {
 "address_line_1": "13 The Courtyard Timothys Bridge Road",
 "country": "England",
@@ -137325,6 +137392,25 @@
 },
 "sic_codes": [
 "86230"
+]
+},
+"coh:17494525": {
+"company_name": "PROMPTLY HEALTH UK LIMITED",
+"company_number": "17494525",
+"company_status": "active",
+"date_of_creation": "2026-10-01",
+"looked_up": "2026-12-14",
+"registered_office": {
+"address_line_1": "30 Old Bailey",
+"country": "United Kingdom",
+"locality": "London",
+"postal_code": "EC4M 7AU"
+},
+"sic_codes": [
+"62012",
+"62020",
+"63110",
+"72190"
 ]
 },
 "coh:17507688": {
@@ -170895,6 +170981,23 @@
 "64209"
 ]
 },
+"name:curium pharma": {
+"company_name": "CURIUM PHARMA UK LTD.",
+"company_number": "09347432",
+"company_status": "active",
+"date_of_creation": "2014-12-09",
+"looked_up": "2026-12-14",
+"registered_office": {
+"address_line_1": "211b Central",
+"address_line_2": "2nd Floor, Building 1000 Lakeside North Harbour",
+"country": "United Kingdom",
+"locality": "Portsmouth",
+"postal_code": "PO6 3EN"
+},
+"sic_codes": [
+"46460"
+]
+},
 "name:curo transport": {
 "company_name": "CURO TRANSPORT LIMITED",
 "company_number": "14585848",
@@ -172580,6 +172683,23 @@
 "name:dingley s promise": {
 "looked_up": "2026-11-26",
 "not_found": true
+},
+"name:direct supply solutions": {
+"company_name": "DIRECT SUPPLY SOLUTIONS LTD",
+"company_number": "14903821",
+"company_status": "active",
+"date_of_creation": "2023-05-30",
+"looked_up": "2026-12-14",
+"registered_office": {
+"address_line_1": "13 The Courtyard Timothys Bridge Road",
+"country": "England",
+"locality": "Stratford-Upon-Avon",
+"postal_code": "CV37 9NP",
+"region": "Warwickshire"
+},
+"sic_codes": [
+"47910"
+]
 },
 "name:direct utility solutions": {
 "company_name": "DIRECT UTILITY SOLUTIONS LTD",
@@ -222719,6 +222839,10 @@
 "sic_codes": [
 "49320"
 ]
+},
+"name:xsolutions365limited t a create future": {
+"looked_up": "2026-12-14",
+"not_found": true
 },
 "name:xtalconcepts gmbh": {
 "looked_up": "2026-12-02",
