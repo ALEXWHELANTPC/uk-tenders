@@ -7531,7 +7531,7 @@
 "company_number": "01022506",
 "company_status": "active",
 "date_of_creation": "1971-08-27",
-"looked_up": "2026-11-23",
+"looked_up": "2026-12-14",
 "registered_office": {
 "address_line_1": "Pen Hill Estate",
 "address_line_2": "Park Spring Road",
@@ -18505,6 +18505,22 @@
 "27900"
 ]
 },
+"coh:02128710": {
+"company_name": "HOWDEN JOINERY GROUP PLC",
+"company_number": "02128710",
+"company_status": "active",
+"date_of_creation": "1987-05-07",
+"looked_up": "2026-12-14",
+"registered_office": {
+"address_line_1": "105 Wigmore Street",
+"country": "England",
+"locality": "London",
+"postal_code": "W1U 1QY"
+},
+"sic_codes": [
+"70100"
+]
+},
 "coh:02128773": {
 "company_name": "W.R. PETERS LIMITED",
 "company_number": "02128773",
@@ -24885,6 +24901,24 @@
 },
 "sic_codes": [
 "43999"
+]
+},
+"coh:02652839": {
+"company_name": "ACOMB CONSTRUCTION LIMITED",
+"company_number": "02652839",
+"company_status": "active",
+"date_of_creation": "1991-10-09",
+"looked_up": "2026-12-14",
+"registered_office": {
+"address_line_1": "63 Mercury Road",
+"address_line_2": "Gallowfields Trading Estate",
+"locality": "Richmond",
+"postal_code": "DL10 4TQ",
+"region": "North Yorkshire"
+},
+"sic_codes": [
+"41100",
+"42990"
 ]
 },
 "coh:02653446": {
@@ -62743,7 +62777,7 @@
 "company_number": "05787195",
 "company_status": "active",
 "date_of_creation": "2006-04-20",
-"looked_up": "2026-12-10",
+"looked_up": "2026-12-14",
 "registered_office": {
 "address_line_1": "Q1 Quadrant Way",
 "address_line_2": "Hardwicke",
@@ -71440,6 +71474,26 @@
 },
 "sic_codes": [
 "43390"
+]
+},
+"coh:06799478": {
+"company_name": "WREN KITCHENS LIMITED",
+"company_number": "06799478",
+"company_status": "active",
+"date_of_creation": "2009-01-22",
+"looked_up": "2026-12-14",
+"registered_office": {
+"address_line_1": "The Nest",
+"address_line_2": "Falkland Way",
+"country": "England",
+"locality": "Barton-Upon-Humber",
+"postal_code": "DN18 5RL"
+},
+"sic_codes": [
+"23700",
+"31020",
+"43320",
+"47599"
 ]
 },
 "coh:06799707": {
@@ -110856,7 +110910,7 @@
 "company_number": "11723196",
 "company_status": "active",
 "date_of_creation": "2018-12-12",
-"looked_up": "2026-11-23",
+"looked_up": "2026-12-14",
 "registered_office": {
 "address_line_1": "Regent House Hadfield Industrial Estate",
 "address_line_2": "Waterside",
@@ -112856,6 +112910,23 @@
 "87200",
 "87300",
 "87900"
+]
+},
+"coh:12035304": {
+"company_name": "SIMETRIA LIMITED",
+"company_number": "12035304",
+"company_status": "active",
+"date_of_creation": "2019-06-05",
+"looked_up": "2026-12-14",
+"registered_office": {
+"address_line_1": "1 Victor House Barnet Road",
+"address_line_2": "London Colney",
+"country": "England",
+"locality": "St. Albans",
+"postal_code": "AL2 1BJ"
+},
+"sic_codes": [
+"41100"
 ]
 },
 "coh:12040179": {
@@ -130130,6 +130201,23 @@
 "71112",
 "72110",
 "74901"
+]
+},
+"coh:15282778": {
+"company_name": "JJO LIMITED",
+"company_number": "15282778",
+"company_status": "active",
+"date_of_creation": "2023-11-14",
+"looked_up": "2026-12-14",
+"registered_office": {
+"address_line_1": "280 Bedonwell Road",
+"country": "England",
+"locality": "Belvedere",
+"postal_code": "DA17 5NZ"
+},
+"sic_codes": [
+"86900",
+"90030"
 ]
 },
 "coh:15283932": {
@@ -184956,6 +185044,22 @@
 "46690"
 ]
 },
+"name:howden joinery group": {
+"company_name": "HOWDEN JOINERY GROUP PLC",
+"company_number": "02128710",
+"company_status": "active",
+"date_of_creation": "1987-05-07",
+"looked_up": "2026-12-14",
+"registered_office": {
+"address_line_1": "105 Wigmore Street",
+"country": "England",
+"locality": "London",
+"postal_code": "W1U 1QY"
+},
+"sic_codes": [
+"70100"
+]
+},
 "name:howdens joinery": {
 "looked_up": "2026-11-23",
 "not_found": true
@@ -187767,6 +187871,10 @@
 "81300"
 ]
 },
+"name:j t ellis": {
+"looked_up": "2026-12-14",
+"not_found": true
+},
 "name:j w filshill": {
 "company_name": "J.W. FILSHILL LIMITED",
 "company_number": "SC019246",
@@ -188585,6 +188693,23 @@
 },
 "sic_codes": [
 "61900"
+]
+},
+"name:jjo": {
+"company_name": "JJO LIMITED",
+"company_number": "15282778",
+"company_status": "active",
+"date_of_creation": "2023-11-14",
+"looked_up": "2026-12-14",
+"registered_office": {
+"address_line_1": "280 Bedonwell Road",
+"country": "England",
+"locality": "Belvedere",
+"postal_code": "DA17 5NZ"
+},
+"sic_codes": [
+"86900",
+"90030"
 ]
 },
 "name:jm animal care t a kingdom veterinary clinic": {
@@ -193369,6 +193494,10 @@
 },
 "name:magnet forensics": {
 "looked_up": "2026-12-02",
+"not_found": true
+},
+"name:magnet kitchens": {
+"looked_up": "2026-12-14",
 "not_found": true
 },
 "name:magnus copps": {
@@ -199960,6 +200089,10 @@
 "sic_codes": [
 "82990"
 ]
+},
+"name:o donnell brown architects": {
+"looked_up": "2026-12-14",
+"not_found": true
 },
 "name:o p construction services": {
 "company_name": "O & P CONSTRUCTION SERVICES LIMITED",
@@ -206698,6 +206831,22 @@
 "looked_up": "2026-11-23",
 "not_found": true
 },
+"name:raventree": {
+"company_name": "RAVENTREE LIMITED",
+"company_number": "05787195",
+"company_status": "active",
+"date_of_creation": "2006-04-20",
+"looked_up": "2026-12-14",
+"registered_office": {
+"address_line_1": "Q1 Quadrant Way",
+"address_line_2": "Hardwicke",
+"locality": "Gloucester",
+"postal_code": "GL2 2RN"
+},
+"sic_codes": [
+"31020"
+]
+},
 "name:ravestein b v": {
 "looked_up": "2026-12-02",
 "not_found": true
@@ -207930,6 +208079,23 @@
 "postal_code": ""
 },
 "sic_codes": []
+},
+"name:richmond furniture": {
+"company_name": "RICHMOND FURNITURE LTD",
+"company_number": "11723196",
+"company_status": "active",
+"date_of_creation": "2018-12-12",
+"looked_up": "2026-12-14",
+"registered_office": {
+"address_line_1": "Regent House Hadfield Industrial Estate",
+"address_line_2": "Waterside",
+"country": "England",
+"locality": "Hadfield",
+"postal_code": "SK13 1BS"
+},
+"sic_codes": [
+"31020"
+]
 },
 "name:ricks grass tree care": {
 "looked_up": "2026-12-09",
@@ -211602,6 +211768,23 @@
 "87300"
 ]
 },
+"name:simetria": {
+"company_name": "SIMETRIA LIMITED",
+"company_number": "12035304",
+"company_status": "active",
+"date_of_creation": "2019-06-05",
+"looked_up": "2026-12-14",
+"registered_office": {
+"address_line_1": "1 Victor House Barnet Road",
+"address_line_2": "London Colney",
+"country": "England",
+"locality": "St. Albans",
+"postal_code": "AL2 1BJ"
+},
+"sic_codes": [
+"41100"
+]
+},
 "name:simon bishop": {
 "looked_up": "2026-11-23",
 "not_found": true
@@ -215110,6 +215293,23 @@
 },
 "sic_codes": [
 "46750"
+]
+},
+"name:symphony group": {
+"company_name": "THE SYMPHONY GROUP PLC",
+"company_number": "01022506",
+"company_status": "active",
+"date_of_creation": "1971-08-27",
+"looked_up": "2026-12-14",
+"registered_office": {
+"address_line_1": "Pen Hill Estate",
+"address_line_2": "Park Spring Road",
+"locality": "Barnsley",
+"postal_code": "S72 7EZ",
+"region": "South Yorkshire"
+},
+"sic_codes": [
+"31020"
 ]
 },
 "name:synergize business solutions": {
@@ -222612,6 +222812,26 @@
 "name:worthing borough council": {
 "looked_up": "2026-11-23",
 "not_found": true
+},
+"name:wren kitchens": {
+"company_name": "WREN KITCHENS LIMITED",
+"company_number": "06799478",
+"company_status": "active",
+"date_of_creation": "2009-01-22",
+"looked_up": "2026-12-14",
+"registered_office": {
+"address_line_1": "The Nest",
+"address_line_2": "Falkland Way",
+"country": "England",
+"locality": "Barton-Upon-Humber",
+"postal_code": "DN18 5RL"
+},
+"sic_codes": [
+"23700",
+"31020",
+"43320",
+"47599"
+]
 },
 "name:wrexham university": {
 "looked_up": "2026-11-25",
