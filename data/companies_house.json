@@ -1065,6 +1065,22 @@
 "77320"
 ]
 },
+"coh:00199841": {
+"company_name": "BUCHER MUNICIPAL LIMITED",
+"company_number": "00199841",
+"company_status": "active",
+"date_of_creation": "1924-08-11",
+"looked_up": "2026-12-14",
+"registered_office": {
+"address_line_1": "Curtis Road",
+"address_line_2": "Dorking",
+"locality": "Surrey",
+"postal_code": "RH4 1XF"
+},
+"sic_codes": [
+"29100"
+]
+},
 "coh:002002609": {
 "looked_up": "2026-12-08",
 "not_found": true
@@ -17427,6 +17443,25 @@
 "43210"
 ]
 },
+"coh:02072970": {
+"company_name": "HOERBIGER UK LIMITED",
+"company_number": "02072970",
+"company_status": "active",
+"date_of_creation": "1986-11-11",
+"looked_up": "2026-12-14",
+"registered_office": {
+"address_line_1": "Unit 2 Maple Park",
+"address_line_2": "Lowfields Avenue",
+"country": "England",
+"locality": "Leeds",
+"postal_code": "LS12 6HH",
+"region": "West Yorkshire"
+},
+"sic_codes": [
+"33190",
+"71129"
+]
+},
 "coh:02073305": {
 "company_name": "ALEXANDER MANN SOLUTIONS LIMITED",
 "company_number": "02073305",
@@ -33493,6 +33528,23 @@
 "71200"
 ]
 },
+"coh:03297927": {
+"company_name": "MMM MEDICAL EQUIPMENT UK LIMITED",
+"company_number": "03297927",
+"company_status": "active",
+"date_of_creation": "1996-12-31",
+"looked_up": "2026-12-14",
+"registered_office": {
+"address_line_1": "Units 2 & 3 Gateway Dr Bus Pk",
+"address_line_2": "Gateway Drive",
+"locality": "Yeadon, Leeds",
+"postal_code": "LS19 7XY",
+"region": "West Yorks"
+},
+"sic_codes": [
+"82990"
+]
+},
 "coh:03298617": {
 "company_name": "AIR SALVAGE INTERNATIONAL LIMITED",
 "company_number": "03298617",
@@ -38303,6 +38355,27 @@
 "85590",
 "93130",
 "94990"
+]
+},
+"coh:03716623": {
+"company_name": "QUINTESSA LIMITED",
+"company_number": "03716623",
+"company_status": "active",
+"date_of_creation": "1999-02-22",
+"looked_up": "2026-12-14",
+"registered_office": {
+"address_line_1": "The Hub",
+"address_line_2": "14 Station Road",
+"country": "England",
+"locality": "Henley-On-Thames",
+"postal_code": "RG9 1AY",
+"region": "Oxfordshire"
+},
+"sic_codes": [
+"62012",
+"71122",
+"72190",
+"74901"
 ]
 },
 "coh:03717583": {
@@ -80568,6 +80641,24 @@
 "43390"
 ]
 },
+"coh:07909149": {
+"company_name": "MOORE STEPHENS INSIGHT LIMITED",
+"company_number": "07909149",
+"company_status": "active",
+"date_of_creation": "2012-01-13",
+"looked_up": "2026-12-14",
+"registered_office": {
+"address_line_1": "Fountain Precinct 4th Floor Orchard Lane Wing",
+"address_line_2": "Balm Green",
+"country": "United Kingdom",
+"locality": "Sheffield",
+"postal_code": "S1 2JA"
+},
+"sic_codes": [
+"70221",
+"70229"
+]
+},
 "coh:07910966": {
 "company_name": "F&W FORESTRY UK LIMITED",
 "company_number": "07910966",
@@ -80985,6 +81076,26 @@
 "71200",
 "72190",
 "74901"
+]
+},
+"coh:07950131": {
+"company_name": "AVM SOLUTIONS (UK) LTD",
+"company_number": "07950131",
+"company_status": "active",
+"date_of_creation": "2012-02-15",
+"looked_up": "2026-12-14",
+"registered_office": {
+"address_line_1": "8-10 Minerva Road",
+"address_line_2": "Farnworth",
+"care_of": "MINERVA HOUSE",
+"locality": "Bolton",
+"postal_code": "BL4 0HX",
+"region": "Lancashire"
+},
+"sic_codes": [
+"74909",
+"82990",
+"95110"
 ]
 },
 "coh:07951518": {
@@ -114562,6 +114673,25 @@
 "74901"
 ]
 },
+"coh:12778452": {
+"company_name": "CHEERY BLOSSOM SUPPORTED LIVING LTD",
+"company_number": "12778452",
+"company_status": "active",
+"date_of_creation": "2020-07-29",
+"looked_up": "2026-12-14",
+"registered_office": {
+"address_line_1": "Hollinwood Business Centre",
+"address_line_2": "Albert Street",
+"country": "England",
+"locality": "Oldham",
+"postal_code": "OL8 3QL"
+},
+"sic_codes": [
+"55900",
+"78200",
+"96090"
+]
+},
 "coh:12779510": {
 "company_name": "QUORI LIMITED",
 "company_number": "12779510",
@@ -146102,6 +146232,23 @@
 "74300"
 ]
 },
+"coh:SC305542": {
+"company_name": "BARRIER NETWORKS LIMITED",
+"company_number": "SC305542",
+"company_status": "active",
+"date_of_creation": "2006-07-17",
+"looked_up": "2026-12-14",
+"registered_office": {
+"address_line_1": "Clyde Offices 48 West George Street",
+"address_line_2": "Barrier Networks Limited",
+"country": "Scotland",
+"locality": "Glasgow",
+"postal_code": "G2 1BP"
+},
+"sic_codes": [
+"62090"
+]
+},
 "coh:SC308005": {
 "company_name": "CELSIUS COOLING LTD",
 "company_number": "SC308005",
@@ -157330,6 +157477,23 @@
 "84250"
 ]
 },
+"name:barrier networks": {
+"company_name": "BARRIER NETWORKS LIMITED",
+"company_number": "SC305542",
+"company_status": "active",
+"date_of_creation": "2006-07-17",
+"looked_up": "2026-12-14",
+"registered_office": {
+"address_line_1": "Clyde Offices 48 West George Street",
+"address_line_2": "Barrier Networks Limited",
+"country": "Scotland",
+"locality": "Glasgow",
+"postal_code": "G2 1BP"
+},
+"sic_codes": [
+"62090"
+]
+},
 "name:barry ray painter decorator": {
 "looked_up": "2026-11-23",
 "not_found": true
@@ -160180,6 +160344,22 @@
 "43210",
 "43220",
 "81100"
+]
+},
+"name:bucher municipal": {
+"company_name": "BUCHER MUNICIPAL LIMITED",
+"company_number": "00199841",
+"company_status": "active",
+"date_of_creation": "1924-08-11",
+"looked_up": "2026-12-14",
+"registered_office": {
+"address_line_1": "Curtis Road",
+"address_line_2": "Dorking",
+"locality": "Surrey",
+"postal_code": "RH4 1XF"
+},
+"sic_codes": [
+"29100"
 ]
 },
 "name:budget taxis deepings": {
@@ -200524,6 +200704,27 @@
 "41100",
 "41201",
 "41202"
+]
+},
+"name:quintessa": {
+"company_name": "QUINTESSA LIMITED",
+"company_number": "03716623",
+"company_status": "active",
+"date_of_creation": "1999-02-22",
+"looked_up": "2026-12-14",
+"registered_office": {
+"address_line_1": "The Hub",
+"address_line_2": "14 Station Road",
+"country": "England",
+"locality": "Henley-On-Thames",
+"postal_code": "RG9 1AY",
+"region": "Oxfordshire"
+},
+"sic_codes": [
+"62012",
+"71122",
+"72190",
+"74901"
 ]
 },
 "name:quintus technologies ab": {
