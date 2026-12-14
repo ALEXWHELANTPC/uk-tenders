@@ -48658,7 +48658,7 @@
 "company_number": "04455803",
 "company_status": "active",
 "date_of_creation": "2002-06-06",
-"looked_up": "2026-11-27",
+"looked_up": "2026-12-14",
 "registered_office": {
 "address_line_1": "C/O Forvis Mazars Llp 6 Dominus Way",
 "address_line_2": "Leicester",
@@ -73050,6 +73050,23 @@
 },
 "sic_codes": [
 "41202"
+]
+},
+"coh:07096393": {
+"company_name": "ETHER NDE LIMITED",
+"company_number": "07096393",
+"company_status": "active",
+"date_of_creation": "2009-12-05",
+"looked_up": "2026-12-14",
+"registered_office": {
+"address_line_1": "Endeavour House 18 Brick Knoll Park",
+"address_line_2": "Ashley Road",
+"locality": "St. Albans",
+"postal_code": "AL1 5UG",
+"region": "Hertfordshire"
+},
+"sic_codes": [
+"26511"
 ]
 },
 "coh:07096894": {
@@ -171442,6 +171459,23 @@
 "41202"
 ]
 },
+"name:ether nde": {
+"company_name": "ETHER NDE LIMITED",
+"company_number": "07096393",
+"company_status": "active",
+"date_of_creation": "2009-12-05",
+"looked_up": "2026-12-14",
+"registered_office": {
+"address_line_1": "Endeavour House 18 Brick Knoll Park",
+"address_line_2": "Ashley Road",
+"locality": "St. Albans",
+"postal_code": "AL1 5UG",
+"region": "Hertfordshire"
+},
+"sic_codes": [
+"26511"
+]
+},
 "name:etherson meats": {
 "company_name": "ETHERSON MEATS LIMITED",
 "company_number": "NI016878",
@@ -185811,6 +185845,10 @@
 "looked_up": "2026-11-24",
 "not_found": true
 },
+"name:land and water services": {
+"looked_up": "2026-12-14",
+"not_found": true
+},
 "name:land use consultants": {
 "company_name": "LAND USE CONSULTANTS LIMITED",
 "company_number": "02549296",
@@ -199489,6 +199527,23 @@
 },
 "sic_codes": [
 "43210"
+]
+},
+"name:proludic": {
+"company_name": "PROLUDIC LIMITED",
+"company_number": "04455803",
+"company_status": "active",
+"date_of_creation": "2002-06-06",
+"looked_up": "2026-12-14",
+"registered_office": {
+"address_line_1": "C/O Forvis Mazars Llp 6 Dominus Way",
+"address_line_2": "Leicester",
+"country": "United Kingdom",
+"locality": "Leicestershire",
+"postal_code": "LE19 1RP"
+},
+"sic_codes": [
+"43999"
 ]
 },
 "name:promega": {
