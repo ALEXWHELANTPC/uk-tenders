@@ -83868,6 +83868,21 @@
 "86900"
 ]
 },
+"coh:08347501": {
+"company_name": "EVENTIST LIMITED",
+"company_number": "08347501",
+"company_status": "dissolved",
+"date_of_creation": "2013-01-04",
+"looked_up": "2026-12-14",
+"registered_office": {
+"address_line_1": "77 Alderney Road",
+"country": "United Kingdom",
+"locality": "Erith",
+"postal_code": "DA8 2JH",
+"region": "Kent"
+},
+"sic_codes": []
+},
 "coh:08348893": {
 "company_name": "TRADES AND LABOURERS LIMITED",
 "company_number": "08348893",
@@ -171687,6 +171702,21 @@
 "59113",
 "90030"
 ]
+},
+"name:eventist": {
+"company_name": "EVENTIST LIMITED",
+"company_number": "08347501",
+"company_status": "dissolved",
+"date_of_creation": "2013-01-04",
+"looked_up": "2026-12-14",
+"registered_office": {
+"address_line_1": "77 Alderney Road",
+"country": "United Kingdom",
+"locality": "Erith",
+"postal_code": "DA8 2JH",
+"region": "Kent"
+},
+"sic_codes": []
 },
 "name:events horizon": {
 "company_name": "EVENTS HORIZON LIMITED",
