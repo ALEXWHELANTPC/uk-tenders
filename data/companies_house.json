@@ -31245,7 +31245,7 @@
 "company_number": "02984457",
 "company_status": "active",
 "date_of_creation": "1994-10-28",
-"looked_up": "2026-11-23",
+"looked_up": "2026-12-15",
 "registered_office": {
 "address_line_1": "Freemantle Road",
 "address_line_2": "Lowestoft",
@@ -166460,6 +166460,22 @@
 "38120",
 "38210",
 "38220"
+]
+},
+"name:aura brand solutions": {
+"company_name": "AURA BRAND SOLUTIONS LIMITED",
+"company_number": "02984457",
+"company_status": "active",
+"date_of_creation": "1994-10-28",
+"looked_up": "2026-12-15",
+"registered_office": {
+"address_line_1": "Freemantle Road",
+"address_line_2": "Lowestoft",
+"locality": "Suffolk",
+"postal_code": "NR33 0EA"
+},
+"sic_codes": [
+"32990"
 ]
 },
 "name:aureos highways": {
