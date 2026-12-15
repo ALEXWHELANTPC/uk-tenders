@@ -7666,6 +7666,21 @@
 "43220"
 ]
 },
+"coh:01026522": {
+"company_name": "PRINCEBUILD LIMITED.",
+"company_number": "01026522",
+"company_status": "active",
+"date_of_creation": "1971-10-07",
+"looked_up": "2026-12-15",
+"registered_office": {
+"address_line_2": "Empson Road",
+"locality": "Peterborough",
+"postal_code": "PE1 5UP"
+},
+"sic_codes": [
+"41100"
+]
+},
 "coh:01027457": {
 "company_name": "T.S.S. FACILITIES LIMITED",
 "company_number": "01027457",
@@ -48841,6 +48856,24 @@
 "80100"
 ]
 },
+"coh:04389445": {
+"company_name": "BPM PROJECT MANAGEMENT (QUARTET HOMES) LIMITED",
+"company_number": "04389445",
+"company_status": "active",
+"date_of_creation": "2002-03-07",
+"looked_up": "2026-12-15",
+"registered_office": {
+"address_line_1": "110 Lancaster Road",
+"locality": "New Barnet",
+"postal_code": "EN4 8AL",
+"region": "Herts"
+},
+"sic_codes": [
+"41100",
+"68100",
+"68209"
+]
+},
 "coh:04389517": {
 "company_name": "EDWARDS & EDWARDS CONSULTANCY LTD",
 "company_number": "04389517",
@@ -66394,6 +66427,23 @@
 "86900"
 ]
 },
+"coh:06257126": {
+"company_name": "PA GROUP (UK) LIMITED",
+"company_number": "06257126",
+"company_status": "active",
+"date_of_creation": "2007-05-23",
+"looked_up": "2026-12-15",
+"registered_office": {
+"address_line_1": "Spring Lodge 172 Chester Road",
+"address_line_2": "Helsby",
+"country": "England",
+"locality": "Cheshire",
+"postal_code": "WA6 0AR"
+},
+"sic_codes": [
+"43999"
+]
+},
 "coh:06257644": {
 "company_name": "UPS BUILDING & MAINTENANCE LIMITED",
 "company_number": "06257644",
@@ -70985,6 +71035,22 @@
 "43390"
 ]
 },
+"coh:06721648": {
+"company_name": "INNOVATE HEALTHCARE LIMITED",
+"company_number": "06721648",
+"company_status": "active",
+"date_of_creation": "2008-10-13",
+"looked_up": "2026-12-15",
+"registered_office": {
+"address_line_1": "91 Belmont Hill",
+"country": "England",
+"locality": "London",
+"postal_code": "SE13 5AX"
+},
+"sic_codes": [
+"68209"
+]
+},
 "coh:06722116": {
 "company_name": "AKD SOLUTIONS LTD",
 "company_number": "06722116",
@@ -72676,6 +72742,23 @@
 },
 "sic_codes": [
 "82990"
+]
+},
+"coh:06856504": {
+"company_name": "MEDISORT LIMITED",
+"company_number": "06856504",
+"company_status": "active",
+"date_of_creation": "2009-03-24",
+"looked_up": "2026-12-15",
+"registered_office": {
+"address_line_1": "The Chocolate Factory",
+"address_line_2": "Keynsham",
+"country": "England",
+"locality": "Bristol",
+"postal_code": "BS31 2AU"
+},
+"sic_codes": [
+"38220"
 ]
 },
 "coh:06856641": {
@@ -83086,6 +83169,24 @@
 },
 "sic_codes": [
 "78200"
+]
+},
+"coh:07931181": {
+"company_name": "ARB ACCESS GROUP LIMITED",
+"company_number": "07931181",
+"company_status": "active",
+"date_of_creation": "2012-02-01",
+"looked_up": "2026-12-15",
+"registered_office": {
+"address_line_1": "Unit 17a Whitting Valley Road",
+"address_line_2": "Old Whittington",
+"country": "England",
+"locality": "Chesterfield",
+"postal_code": "S41 9EY",
+"region": "Derbyshire"
+},
+"sic_codes": [
+"82990"
 ]
 },
 "coh:07931502": {
@@ -93723,6 +93824,24 @@
 "43390"
 ]
 },
+"coh:09229168": {
+"company_name": "GEOACCESS LTD",
+"company_number": "09229168",
+"company_status": "active",
+"date_of_creation": "2014-09-22",
+"looked_up": "2026-12-15",
+"registered_office": {
+"address_line_1": "The Old Dairy Pessall Lane",
+"address_line_2": "Edingale",
+"country": "United Kingdom",
+"locality": "Tamworth",
+"postal_code": "B79 9JL",
+"region": "Staffordshire"
+},
+"sic_codes": [
+"42120"
+]
+},
 "coh:09231389": {
 "company_name": "IFS (UK) LTD",
 "company_number": "09231389",
@@ -102795,6 +102914,23 @@
 "45112"
 ]
 },
+"coh:10471085": {
+"company_name": "STONEDALE CONSTRUCTION LIMITED",
+"company_number": "10471085",
+"company_status": "active",
+"date_of_creation": "2016-11-09",
+"looked_up": "2026-12-15",
+"registered_office": {
+"address_line_1": "Unit 1 Scandinavia Court",
+"address_line_2": "Chain Bar Road",
+"country": "England",
+"locality": "Cleckheaton",
+"postal_code": "BD19 3QW"
+},
+"sic_codes": [
+"41100"
+]
+},
 "coh:10474546": {
 "company_name": "MISTEK LIMITED",
 "company_number": "10474546",
@@ -104607,6 +104743,23 @@
 "90040"
 ]
 },
+"coh:10724461": {
+"company_name": "ACTUAL CARE SERVICES LTD",
+"company_number": "10724461",
+"company_status": "active",
+"date_of_creation": "2017-04-13",
+"looked_up": "2026-12-15",
+"registered_office": {
+"address_line_1": "Nuvo House Business Centre Austin Way",
+"address_line_2": "Hamstead Industrial Estate",
+"country": "England",
+"locality": "Birmingham",
+"postal_code": "B42 1DU"
+},
+"sic_codes": [
+"87100"
+]
+},
 "coh:10731308": {
 "company_name": "AIRIS ENERGY SOLUTIONS LTD",
 "company_number": "10731308",
@@ -105723,6 +105876,23 @@
 "81210"
 ]
 },
+"coh:10903330": {
+"company_name": "COMMUNITY BRANDS UK LIMITED",
+"company_number": "10903330",
+"company_status": "active",
+"date_of_creation": "2017-08-07",
+"looked_up": "2026-12-15",
+"registered_office": {
+"address_line_1": "2 Darker Street",
+"country": "England",
+"locality": "Leicester",
+"postal_code": "LE1 4SL",
+"region": "Leicestershire"
+},
+"sic_codes": [
+"64209"
+]
+},
 "coh:1090741": {
 "looked_up": "2026-11-27",
 "not_found": true
@@ -106366,6 +106536,23 @@
 },
 "sic_codes": [
 "62020"
+]
+},
+"coh:10988523": {
+"company_name": "CAREMED ALRICK (UK) LTD",
+"company_number": "10988523",
+"company_status": "active",
+"date_of_creation": "2017-09-29",
+"looked_up": "2026-12-15",
+"registered_office": {
+"address_line_1": "4a Carlyon Road",
+"address_line_2": "Carlyon Road Industrial Estate",
+"country": "United Kingdom",
+"locality": "Atherstone",
+"postal_code": "CV9 1JE"
+},
+"sic_codes": [
+"86102"
 ]
 },
 "coh:10988939": {
@@ -111962,6 +112149,23 @@
 },
 "sic_codes": [
 "70229"
+]
+},
+"coh:11783583": {
+"company_name": "UNIFI AVIATION UK, LTD",
+"company_number": "11783583",
+"company_status": "active",
+"date_of_creation": "2019-01-23",
+"looked_up": "2026-12-15",
+"registered_office": {
+"address_line_1": "Up And Away Building 30 London Oxford Airport",
+"address_line_2": "Langford Lane",
+"country": "England",
+"locality": "Kidlington",
+"postal_code": "OX5 1RA"
+},
+"sic_codes": [
+"81222"
 ]
 },
 "coh:11789825": {
@@ -119470,6 +119674,23 @@
 },
 "sic_codes": [
 "82990"
+]
+},
+"coh:13060945": {
+"company_name": "ENTERA MEDICAL LTD",
+"company_number": "13060945",
+"company_status": "active",
+"date_of_creation": "2020-12-03",
+"looked_up": "2026-12-15",
+"registered_office": {
+"address_line_1": "Unit 8 Harcourt Way",
+"address_line_2": "Meridian Business Park",
+"country": "England",
+"locality": "Leicester",
+"postal_code": "LE19 1WP"
+},
+"sic_codes": [
+"46180"
 ]
 },
 "coh:13061763": {
@@ -127347,6 +127568,24 @@
 "sic_codes": [
 "70229",
 "71122"
+]
+},
+"coh:14559949": {
+"company_name": "ROBINSON CONTRACTING COMPANY LTD",
+"company_number": "14559949",
+"company_status": "active",
+"date_of_creation": "2022-12-28",
+"looked_up": "2026-12-15",
+"registered_office": {
+"address_line_1": "Robinson Contracting Company Ltd",
+"address_line_2": "Barnwood Point Business Park",
+"country": "United Kingdom",
+"locality": "Gloucester",
+"postal_code": "GL4 3HX",
+"region": "Gloucestershire"
+},
+"sic_codes": [
+"43210"
 ]
 },
 "coh:14573401": {
@@ -136252,6 +136491,22 @@
 "94110"
 ]
 },
+"coh:16843484": {
+"company_name": "PARAGON TOOLS LIMITED",
+"company_number": "16843484",
+"company_status": "active",
+"date_of_creation": "2025-11-10",
+"looked_up": "2026-12-15",
+"registered_office": {
+"address_line_1": "Unit 14 Maybrook Road",
+"country": "England",
+"locality": "Walsall",
+"postal_code": "WS8 7DG"
+},
+"sic_codes": [
+"28490"
+]
+},
 "coh:16843546": {
 "company_name": "NORTHERN ARC INNOVATION LTD",
 "company_number": "16843546",
@@ -144734,6 +144989,21 @@
 },
 "sic_codes": []
 },
+"coh:OC343261": {
+"company_name": "WILKIN CHAPMAN LLP",
+"company_number": "OC343261",
+"company_status": "active",
+"date_of_creation": "2009-02-12",
+"looked_up": "2026-12-15",
+"registered_office": {
+"address_line_1": "Cartergate House",
+"address_line_2": "26 Chantry Lane",
+"country": "England",
+"locality": "Grimsby",
+"postal_code": "DN31 2LJ"
+},
+"sic_codes": []
+},
 "coh:OC343278": {
 "company_name": "KINGSLEY NAPLEY LLP",
 "company_number": "OC343278",
@@ -145049,7 +145319,7 @@
 "company_number": "OC361169",
 "company_status": "active",
 "date_of_creation": "2011-01-25",
-"looked_up": "2026-12-01",
+"looked_up": "2026-12-15",
 "registered_office": {
 "address_line_1": "10 Lindsey Street",
 "country": "England",
@@ -147755,6 +148025,24 @@
 "sic_codes": [
 "43999",
 "46690"
+]
+},
+"coh:SC129108": {
+"company_name": "SIM BUILDING GROUP LIMITED",
+"company_number": "SC129108",
+"company_status": "active",
+"date_of_creation": "1990-12-20",
+"looked_up": "2026-12-15",
+"registered_office": {
+"address_line_1": "1 Roman Road",
+"address_line_2": "Kirkintilloch",
+"locality": "Glasgow",
+"postal_code": "G66 1DY"
+},
+"sic_codes": [
+"41100",
+"41201",
+"41202"
 ]
 },
 "coh:SC132162": {
@@ -160060,6 +160348,24 @@
 "70229"
 ]
 },
+"name:arb access group": {
+"company_name": "ARB ACCESS GROUP LIMITED",
+"company_number": "07931181",
+"company_status": "active",
+"date_of_creation": "2012-02-01",
+"looked_up": "2026-12-15",
+"registered_office": {
+"address_line_1": "Unit 17a Whitting Valley Road",
+"address_line_2": "Old Whittington",
+"country": "England",
+"locality": "Chesterfield",
+"postal_code": "S41 9EY",
+"region": "Derbyshire"
+},
+"sic_codes": [
+"82990"
+]
+},
 "name:arcadis": {
 "company_name": "ARCADIS LLP",
 "company_number": "OC368843",
@@ -166999,6 +167305,23 @@
 "name:caremark wakefield": {
 "looked_up": "2026-12-07",
 "not_found": true
+},
+"name:caremed alrick": {
+"company_name": "CAREMED ALRICK (UK) LTD",
+"company_number": "10988523",
+"company_status": "active",
+"date_of_creation": "2017-09-29",
+"looked_up": "2026-12-15",
+"registered_office": {
+"address_line_1": "4a Carlyon Road",
+"address_line_2": "Carlyon Road Industrial Estate",
+"country": "United Kingdom",
+"locality": "Atherstone",
+"postal_code": "CV9 1JE"
+},
+"sic_codes": [
+"86102"
+]
 },
 "name:carepartners group": {
 "company_name": "CAREPARTNERS GROUP LIMITED",
@@ -176573,6 +176896,23 @@
 "56290"
 ]
 },
+"name:entera medical": {
+"company_name": "ENTERA MEDICAL LTD",
+"company_number": "13060945",
+"company_status": "active",
+"date_of_creation": "2020-12-03",
+"looked_up": "2026-12-15",
+"registered_office": {
+"address_line_1": "Unit 8 Harcourt Way",
+"address_line_2": "Meridian Business Park",
+"country": "England",
+"locality": "Leicester",
+"postal_code": "LE19 1WP"
+},
+"sic_codes": [
+"46180"
+]
+},
 "name:enterprise north east trust t a elevator": {
 "looked_up": "2026-11-23",
 "not_found": true
@@ -181424,6 +181764,24 @@
 },
 "sic_codes": [
 "74909"
+]
+},
+"name:geoaccess": {
+"company_name": "GEOACCESS LTD",
+"company_number": "09229168",
+"company_status": "active",
+"date_of_creation": "2014-09-22",
+"looked_up": "2026-12-15",
+"registered_office": {
+"address_line_1": "The Old Dairy Pessall Lane",
+"address_line_2": "Edingale",
+"country": "United Kingdom",
+"locality": "Tamworth",
+"postal_code": "B79 9JL",
+"region": "Staffordshire"
+},
+"sic_codes": [
+"42120"
 ]
 },
 "name:george browns": {
@@ -187901,6 +188259,22 @@
 "name:innomas clinical research": {
 "looked_up": "2026-12-01",
 "not_found": true
+},
+"name:innovate healthcare": {
+"company_name": "INNOVATE HEALTHCARE LIMITED",
+"company_number": "06721648",
+"company_status": "active",
+"date_of_creation": "2008-10-13",
+"looked_up": "2026-12-15",
+"registered_office": {
+"address_line_1": "91 Belmont Hill",
+"country": "England",
+"locality": "London",
+"postal_code": "SE13 5AX"
+},
+"sic_codes": [
+"68209"
+]
 },
 "name:innovate healthcare management": {
 "looked_up": "2026-12-03",
@@ -196128,6 +196502,23 @@
 "63110"
 ]
 },
+"name:medisort": {
+"company_name": "MEDISORT LIMITED",
+"company_number": "06856504",
+"company_status": "active",
+"date_of_creation": "2009-03-24",
+"looked_up": "2026-12-15",
+"registered_office": {
+"address_line_1": "The Chocolate Factory",
+"address_line_2": "Keynsham",
+"country": "England",
+"locality": "Bristol",
+"postal_code": "BS31 2AU"
+},
+"sic_codes": [
+"38220"
+]
+},
 "name:meditati": {
 "company_name": "MEDITATI LIMITED",
 "company_number": "11551582",
@@ -200851,6 +201242,10 @@
 "85590"
 ]
 },
+"name:nottingham trent university": {
+"looked_up": "2026-12-15",
+"not_found": true
+},
 "name:nottingham university hospitals": {
 "looked_up": "2026-11-30",
 "not_found": true
@@ -202810,6 +203205,23 @@
 "69102"
 ]
 },
+"name:pa group": {
+"company_name": "PA GROUP (UK) LIMITED",
+"company_number": "06257126",
+"company_status": "active",
+"date_of_creation": "2007-05-23",
+"looked_up": "2026-12-15",
+"registered_office": {
+"address_line_1": "Spring Lodge 172 Chester Road",
+"address_line_2": "Helsby",
+"country": "England",
+"locality": "Cheshire",
+"postal_code": "WA6 0AR"
+},
+"sic_codes": [
+"43999"
+]
+},
 "name:pace consult": {
 "company_name": "PACE CONSULT LIMITED",
 "company_number": "05733634",
@@ -202991,6 +203403,22 @@
 },
 "sic_codes": [
 "86220"
+]
+},
+"name:paragon tools": {
+"company_name": "PARAGON TOOLS LIMITED",
+"company_number": "16843484",
+"company_status": "active",
+"date_of_creation": "2025-11-10",
+"looked_up": "2026-12-15",
+"registered_office": {
+"address_line_1": "Unit 14 Maybrook Road",
+"country": "England",
+"locality": "Walsall",
+"postal_code": "WS8 7DG"
+},
+"sic_codes": [
+"28490"
 ]
 },
 "name:paramount stewarding security": {
@@ -206608,6 +207036,20 @@
 "name:proxflyer as": {
 "looked_up": "2026-12-14",
 "not_found": true
+},
+"name:prp architects": {
+"company_name": "PRP ARCHITECTS LLP",
+"company_number": "OC361169",
+"company_status": "active",
+"date_of_creation": "2011-01-25",
+"looked_up": "2026-12-15",
+"registered_office": {
+"address_line_1": "10 Lindsey Street",
+"country": "England",
+"locality": "London",
+"postal_code": "EC1A 9HP"
+},
+"sic_codes": []
 },
 "name:prp architecture": {
 "company_name": "PRP ARCHITECTURE LLP",
@@ -212984,6 +213426,24 @@
 },
 "sic_codes": [
 "87300"
+]
+},
+"name:sim building group": {
+"company_name": "SIM BUILDING GROUP LIMITED",
+"company_number": "SC129108",
+"company_status": "active",
+"date_of_creation": "1990-12-20",
+"looked_up": "2026-12-15",
+"registered_office": {
+"address_line_1": "1 Roman Road",
+"address_line_2": "Kirkintilloch",
+"locality": "Glasgow",
+"postal_code": "G66 1DY"
+},
+"sic_codes": [
+"41100",
+"41201",
+"41202"
 ]
 },
 "name:simetria": {
