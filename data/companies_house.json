@@ -26175,6 +26175,22 @@
 "62012"
 ]
 },
+"coh:02732141": {
+"company_name": "TURNER & PRICE LIMITED",
+"company_number": "02732141",
+"company_status": "active",
+"date_of_creation": "1992-07-17",
+"looked_up": "2026-12-15",
+"registered_office": {
+"address_line_1": "814 Leigh Road",
+"country": "England",
+"locality": "Slough",
+"postal_code": "SL1 4BD"
+},
+"sic_codes": [
+"46390"
+]
+},
 "coh:02734303": {
 "company_name": "TOTAL PEST CONTROL (U.K.) LIMITED",
 "company_number": "02734303",
@@ -36205,6 +36221,23 @@
 "43210"
 ]
 },
+"coh:03446716": {
+"company_name": "J.D.J. VENDING SERVICES LTD.",
+"company_number": "03446716",
+"company_status": "active",
+"date_of_creation": "1997-10-08",
+"looked_up": "2026-12-15",
+"registered_office": {
+"address_line_1": "Unit 5 Towngate Industrial Estate",
+"address_line_2": "Ty Coch Way",
+"locality": "Cwmbran",
+"postal_code": "NP44 7EZ",
+"region": "Torfaen"
+},
+"sic_codes": [
+"82990"
+]
+},
 "coh:03448234": {
 "company_name": "MORGAN LAMBERT LIMITED",
 "company_number": "03448234",
@@ -41141,6 +41174,24 @@
 "78200"
 ]
 },
+"coh:03869866": {
+"company_name": "OCUK LIMITED",
+"company_number": "03869866",
+"company_status": "active",
+"date_of_creation": "1999-11-02",
+"looked_up": "2026-12-15",
+"registered_office": {
+"address_line_1": "Overclockers Uk",
+"address_line_2": "Shelton Boulevard",
+"country": "England",
+"locality": "Stoke-On-Trent",
+"postal_code": "ST1 5GP",
+"region": "Staffordshire"
+},
+"sic_codes": [
+"62090"
+]
+},
 "coh:03870728": {
 "company_name": "UK POWER NETWORKS (OPERATIONS) LIMITED",
 "company_number": "03870728",
@@ -44020,6 +44071,24 @@
 "86900"
 ]
 },
+"coh:04066264": {
+"company_name": "3 COUNTIES CIVIL ENGINEERING LIMITED",
+"company_number": "04066264",
+"company_status": "active",
+"date_of_creation": "2000-09-06",
+"looked_up": "2026-12-15",
+"registered_office": {
+"address_line_1": "Tagus House",
+"address_line_2": "9 Ocean Way",
+"country": "United Kingdom",
+"locality": "Southampton",
+"postal_code": "SO14 3TJ",
+"region": "Hampshire"
+},
+"sic_codes": [
+"42990"
+]
+},
 "coh:04066661": {
 "company_name": "THE TOGETHER GROUP CONSTRUCTION LTD",
 "company_number": "04066661",
@@ -45868,6 +45937,23 @@
 },
 "sic_codes": [
 "71111"
+]
+},
+"coh:04172275": {
+"company_name": "BEN BURGESS & CO LIMITED",
+"company_number": "04172275",
+"company_status": "active",
+"date_of_creation": "2001-03-05",
+"looked_up": "2026-12-15",
+"registered_office": {
+"address_line_1": "24 King William Street",
+"country": "England",
+"locality": "London",
+"postal_code": "EC4R 9AT"
+},
+"sic_codes": [
+"46610",
+"47990"
 ]
 },
 "coh:04174056": {
@@ -105643,6 +105729,23 @@
 "82990"
 ]
 },
+"coh:10965589": {
+"company_name": "GLA GROUP LTD",
+"company_number": "10965589",
+"company_status": "active",
+"date_of_creation": "2017-09-15",
+"looked_up": "2026-12-15",
+"registered_office": {
+"address_line_1": "Apartment 3 The Red House",
+"address_line_2": "Colchester Road",
+"country": "England",
+"locality": "Halstead",
+"postal_code": "CO9 2FB"
+},
+"sic_codes": [
+"64203"
+]
+},
 "coh:10968420": {
 "company_name": "LANCESOFT LTD",
 "company_number": "10968420",
@@ -123620,6 +123723,23 @@
 "62012"
 ]
 },
+"coh:14000918": {
+"company_name": "KMC TRANSPORT PLANNING LTD",
+"company_number": "14000918",
+"company_status": "active",
+"date_of_creation": "2022-03-24",
+"looked_up": "2026-12-15",
+"registered_office": {
+"address_line_1": "Unit 6 Gwydir Enterprise Centre",
+"address_line_2": "Gwydir Street",
+"country": "England",
+"locality": "Cambridge",
+"postal_code": "CB1 2LG"
+},
+"sic_codes": [
+"71112"
+]
+},
 "coh:14001063": {
 "company_name": "RE:GEN ACADEMY LIMITED",
 "company_number": "14001063",
@@ -133180,6 +133300,22 @@
 "52290"
 ]
 },
+"coh:16015708": {
+"company_name": "KINGSWOOD REAL ESTATE ADVISORY LIMITED",
+"company_number": "16015708",
+"company_status": "active",
+"date_of_creation": "2024-10-14",
+"looked_up": "2026-12-15",
+"registered_office": {
+"address_line_1": "49 Greek Street",
+"country": "England",
+"locality": "London",
+"postal_code": "W1D 4EG"
+},
+"sic_codes": [
+"71122"
+]
+},
 "coh:16017800": {
 "company_name": "ASG RESCUE LTD",
 "company_number": "16017800",
@@ -136700,6 +136836,24 @@
 },
 "sic_codes": [
 "78109"
+]
+},
+"coh:17155245": {
+"company_name": "WORKBRIDGE LTD",
+"company_number": "17155245",
+"company_status": "active",
+"date_of_creation": "2026-04-13",
+"looked_up": "2026-12-15",
+"registered_office": {
+"address_line_1": "45 Holyoake Terrace",
+"address_line_2": "Long Buckby",
+"country": "England",
+"locality": "Northampton",
+"postal_code": "NN6 7RH"
+},
+"sic_codes": [
+"85510",
+"88990"
 ]
 },
 "coh:17157353": {
@@ -160261,6 +160415,10 @@
 "looked_up": "2026-12-10",
 "not_found": true
 },
+"name:athletics northern ireland": {
+"looked_up": "2026-12-15",
+"not_found": true
+},
 "name:athona": {
 "company_name": "ATHONA LIMITED",
 "company_number": "04854351",
@@ -162263,6 +162421,23 @@
 "name:bemrose booth paragon": {
 "looked_up": "2026-11-23",
 "not_found": true
+},
+"name:ben burgess": {
+"company_name": "BEN BURGESS & CO LIMITED",
+"company_number": "04172275",
+"company_status": "active",
+"date_of_creation": "2001-03-05",
+"looked_up": "2026-12-15",
+"registered_office": {
+"address_line_1": "24 King William Street",
+"country": "England",
+"locality": "London",
+"postal_code": "EC4R 9AT"
+},
+"sic_codes": [
+"46610",
+"47990"
+]
 },
 "name:ben burgess 04172275": {
 "looked_up": "2026-12-14",
@@ -180749,6 +180924,23 @@
 "looked_up": "2026-11-23",
 "not_found": true
 },
+"name:gla group": {
+"company_name": "GLA GROUP LTD",
+"company_number": "10965589",
+"company_status": "active",
+"date_of_creation": "2017-09-15",
+"looked_up": "2026-12-15",
+"registered_office": {
+"address_line_1": "Apartment 3 The Red House",
+"address_line_2": "Colchester Road",
+"country": "England",
+"locality": "Halstead",
+"postal_code": "CO9 2FB"
+},
+"sic_codes": [
+"64203"
+]
+},
 "name:gladiator forensics": {
 "looked_up": "2026-11-26",
 "not_found": true
@@ -183511,6 +183703,10 @@
 },
 "name:health security agency": {
 "looked_up": "2026-12-10",
+"not_found": true
+},
+"name:health security agency ukhsa": {
+"looked_up": "2026-12-15",
 "not_found": true
 },
 "name:health spaces": {
@@ -190291,6 +190487,22 @@
 "name:kingston and richmond nhs foundation trust": {
 "looked_up": "2026-12-03",
 "not_found": true
+},
+"name:kingswood real estate advisory": {
+"company_name": "KINGSWOOD REAL ESTATE ADVISORY LIMITED",
+"company_number": "16015708",
+"company_status": "active",
+"date_of_creation": "2024-10-14",
+"looked_up": "2026-12-15",
+"registered_office": {
+"address_line_1": "49 Greek Street",
+"country": "England",
+"locality": "London",
+"postal_code": "W1D 4EG"
+},
+"sic_codes": [
+"71122"
+]
 },
 "name:kinly": {
 "company_name": "KINLY UK LTD",
@@ -218635,6 +218847,22 @@
 "looked_up": "2026-12-03",
 "not_found": true
 },
+"name:turner price": {
+"company_name": "TURNER & PRICE LIMITED",
+"company_number": "02732141",
+"company_status": "active",
+"date_of_creation": "1992-07-17",
+"looked_up": "2026-12-15",
+"registered_office": {
+"address_line_1": "814 Leigh Road",
+"country": "England",
+"locality": "Slough",
+"postal_code": "SL1 4BD"
+},
+"sic_codes": [
+"46390"
+]
+},
 "name:turner townsend consulting": {
 "company_name": "TURNER & TOWNSEND CONSULTING LIMITED",
 "company_number": "03154483",
@@ -222785,6 +223013,24 @@
 "70229",
 "74909",
 "78300"
+]
+},
+"name:workbridge": {
+"company_name": "WORKBRIDGE LTD",
+"company_number": "17155245",
+"company_status": "active",
+"date_of_creation": "2026-04-13",
+"looked_up": "2026-12-15",
+"registered_office": {
+"address_line_1": "45 Holyoake Terrace",
+"address_line_2": "Long Buckby",
+"country": "England",
+"locality": "Northampton",
+"postal_code": "NN6 7RH"
+},
+"sic_codes": [
+"85510",
+"88990"
 ]
 },
 "name:workday": {
