@@ -26365,6 +26365,23 @@
 "82990"
 ]
 },
+"coh:02728021": {
+"company_name": "RAND EUROPE COMMUNITY INTEREST COMPANY",
+"company_number": "02728021",
+"company_status": "active",
+"date_of_creation": "1992-07-02",
+"looked_up": "2026-12-15",
+"registered_office": {
+"address_line_1": "Eastbrook",
+"address_line_2": "Shaftesbury Road",
+"country": "United Kingdom",
+"locality": "Cambridge",
+"postal_code": "CB2 8BF"
+},
+"sic_codes": [
+"72200"
+]
+},
 "coh:02729626": {
 "company_name": "BOSTON SCIENTIFIC LIMITED",
 "company_number": "02729626",
@@ -30699,6 +30716,22 @@
 "46130",
 "47520",
 "47910"
+]
+},
+"coh:03009523": {
+"company_name": "CHIRUS LIMITED",
+"company_number": "03009523",
+"company_status": "active",
+"date_of_creation": "1995-01-13",
+"looked_up": "2026-12-15",
+"registered_office": {
+"address_line_1": "17 Cassiobury Park Avenue",
+"address_line_2": "Watford",
+"locality": "Hertfordshire",
+"postal_code": "WD18 7LA"
+},
+"sic_codes": [
+"86900"
 ]
 },
 "coh:03009700": {
@@ -43814,6 +43847,23 @@
 "88990"
 ]
 },
+"coh:04027419": {
+"company_name": "SYMBIANT LTD",
+"company_number": "04027419",
+"company_status": "active",
+"date_of_creation": "2000-07-05",
+"looked_up": "2026-12-15",
+"registered_office": {
+"address_line_1": "20-22 Wenlock Road",
+"country": "England",
+"locality": "London",
+"postal_code": "N1 7GU"
+},
+"sic_codes": [
+"62012",
+"62030"
+]
+},
 "coh:04027741": {
 "company_name": "OSTTRA LIMITED",
 "company_number": "04027741",
@@ -43895,6 +43945,23 @@
 },
 "sic_codes": [
 "70100"
+]
+},
+"coh:04031272": {
+"company_name": "ONECOM LIMITED",
+"company_number": "04031272",
+"company_status": "active",
+"date_of_creation": "2000-07-11",
+"looked_up": "2026-12-15",
+"registered_office": {
+"address_line_1": "Onecom House 4400 Parkway",
+"address_line_2": "Whiteley",
+"locality": "Fareham",
+"postal_code": "PO15 7FJ",
+"region": "Hampshire"
+},
+"sic_codes": [
+"61900"
 ]
 },
 "coh:04031849": {
@@ -47494,6 +47561,23 @@
 "20301"
 ]
 },
+"coh:04266884": {
+"company_name": "CAMBRIDGE GLASSHOUSE COMPANY LIMITED",
+"company_number": "04266884",
+"company_status": "active",
+"date_of_creation": "2001-08-08",
+"looked_up": "2026-12-15",
+"registered_office": {
+"address_line_1": "Wallingfen Park",
+"address_line_2": "236 Main Road Newport",
+"locality": "Brough",
+"postal_code": "HU15 2RH",
+"region": "East Yorkshire"
+},
+"sic_codes": [
+"43999"
+]
+},
 "coh:04268161": {
 "company_name": "ROBERTS MOTOR BODIES LIMITED",
 "company_number": "04268161",
@@ -50411,6 +50495,23 @@
 },
 "sic_codes": [
 "41201"
+]
+},
+"coh:04486008": {
+"company_name": "TSI INSTRUMENTS LTD",
+"company_number": "04486008",
+"company_status": "active",
+"date_of_creation": "2002-07-15",
+"looked_up": "2026-12-15",
+"registered_office": {
+"address_line_1": "373 Stirling Road",
+"address_line_2": "Stirling Road Cressex Business Park",
+"locality": "High Wycombe",
+"postal_code": "HP12 3ST",
+"region": "Buckinghamshire"
+},
+"sic_codes": [
+"26511"
 ]
 },
 "coh:04487125": {
@@ -57075,6 +57176,25 @@
 "46170"
 ]
 },
+"coh:05122960": {
+"company_name": "MIND PROFESSIONALS LIMITED",
+"company_number": "05122960",
+"company_status": "active",
+"date_of_creation": "2004-05-10",
+"looked_up": "2026-12-15",
+"registered_office": {
+"address_line_1": "900 The Crescent",
+"address_line_2": "Colchester Business Park",
+"country": "England",
+"locality": "Colchester",
+"postal_code": "CO4 9YQ",
+"region": "Essex"
+},
+"sic_codes": [
+"78109",
+"78200"
+]
+},
 "coh:05124418": {
 "company_name": "CONCERTO SUPPORT SERVICES LIMITED",
 "company_number": "05124418",
@@ -57703,6 +57823,22 @@
 },
 "sic_codes": [
 "71122"
+]
+},
+"coh:05178693": {
+"company_name": "DHCARE U.K. LIMITED",
+"company_number": "05178693",
+"company_status": "active",
+"date_of_creation": "2004-07-13",
+"looked_up": "2026-12-15",
+"registered_office": {
+"address_line_1": "Unit 4 Pencoed Technology Park",
+"address_line_2": "Pencoed",
+"locality": "Bridgend",
+"postal_code": "CF35 5AQ"
+},
+"sic_codes": [
+"47749"
 ]
 },
 "coh:05182440": {
@@ -63509,6 +63645,23 @@
 "79909"
 ]
 },
+"coh:05843096": {
+"company_name": "PROVIDE ENTERPRISES LIMITED",
+"company_number": "05843096",
+"company_status": "active",
+"date_of_creation": "2006-06-12",
+"looked_up": "2026-12-15",
+"registered_office": {
+"address_line_1": "900 The Crescent",
+"address_line_2": "Colchester Business Park",
+"country": "England",
+"locality": "Colchester",
+"postal_code": "CO4 9YQ"
+},
+"sic_codes": [
+"86220"
+]
+},
 "coh:05845131": {
 "company_name": "RAPID RESPONSE MAINTENANCE LTD",
 "company_number": "05845131",
@@ -68493,6 +68646,23 @@
 },
 "sic_codes": [
 "87900"
+]
+},
+"coh:06456867": {
+"company_name": "FIREPRO SOLUTIONS LIMITED",
+"company_number": "06456867",
+"company_status": "active",
+"date_of_creation": "2007-12-19",
+"looked_up": "2026-12-15",
+"registered_office": {
+"address_line_1": "Coachmans Cottage Delph Lane",
+"address_line_2": "Houghton Green",
+"country": "England",
+"locality": "Warrington",
+"postal_code": "WA2 0RE"
+},
+"sic_codes": [
+"82990"
 ]
 },
 "coh:06458527": {
@@ -78214,6 +78384,25 @@
 "71112"
 ]
 },
+"coh:07388667": {
+"company_name": "EUROVIA INFRASTRUCTURE LIMITED",
+"company_number": "07388667",
+"company_status": "active",
+"date_of_creation": "2010-09-27",
+"looked_up": "2026-12-15",
+"registered_office": {
+"address_line_1": "Albion House",
+"address_line_2": "Springfield Road",
+"locality": "Horsham",
+"postal_code": "RH12 2RW",
+"region": "West Sussex"
+},
+"sic_codes": [
+"23990",
+"38320",
+"42110"
+]
+},
 "coh:07389833": {
 "company_name": "THE INFORMATION LAB LIMITED",
 "company_number": "07389833",
@@ -79599,6 +79788,24 @@
 },
 "sic_codes": [
 "62011"
+]
+},
+"coh:07544471": {
+"company_name": "M & G INVESTMENTS LTD",
+"company_number": "07544471",
+"company_status": "active",
+"date_of_creation": "2011-02-28",
+"looked_up": "2026-12-15",
+"registered_office": {
+"address_line_1": "Suite 2, 14 Rishworth Street",
+"country": "England",
+"locality": "Wakefield",
+"postal_code": "WF1 3BY"
+},
+"sic_codes": [
+"43130",
+"43999",
+"68100"
 ]
 },
 "coh:07544705": {
@@ -83928,6 +84135,24 @@
 "73120"
 ]
 },
+"coh:07989878": {
+"company_name": "J & B GREEN ENERGY LTD",
+"company_number": "07989878",
+"company_status": "active",
+"date_of_creation": "2012-03-14",
+"looked_up": "2026-12-15",
+"registered_office": {
+"address_line_1": "76 Arbuthnot Lane",
+"country": "England",
+"locality": "Bexley",
+"postal_code": "DA5 1HD"
+},
+"sic_codes": [
+"35300",
+"43210",
+"43220"
+]
+},
 "coh:07989888": {
 "company_name": "NAUTOGUIDE LIMITED",
 "company_number": "07989888",
@@ -85584,6 +85809,24 @@
 "sic_codes": [
 "71111",
 "71112"
+]
+},
+"coh:08214707": {
+"company_name": "TDK MECHANICAL SERVICES (UK) LTD",
+"company_number": "08214707",
+"company_status": "active",
+"date_of_creation": "2012-09-14",
+"looked_up": "2026-12-15",
+"registered_office": {
+"address_line_1": "The Poplars",
+"address_line_2": "Epping Road",
+"country": "United Kingdom",
+"locality": "North Weald",
+"postal_code": "CM16 6LA",
+"region": "Epping"
+},
+"sic_codes": [
+"43999"
 ]
 },
 "coh:08215398": {
@@ -92551,6 +92794,25 @@
 },
 "sic_codes": [
 "62090"
+]
+},
+"coh:09000716": {
+"company_name": "DASHWITNESS LTD",
+"company_number": "09000716",
+"company_status": "active",
+"date_of_creation": "2014-04-16",
+"looked_up": "2026-12-15",
+"registered_office": {
+"address_line_1": "Unit 9 Rac Trading Estate",
+"address_line_2": "Park Road",
+"country": "England",
+"locality": "Faringdon",
+"postal_code": "SN7 7BP"
+},
+"sic_codes": [
+"26512",
+"29320",
+"45310"
 ]
 },
 "coh:09001129": {
@@ -102509,6 +102771,24 @@
 "26600"
 ]
 },
+"coh:10380529": {
+"company_name": "THE LISTENING CENTRE EAP LTD",
+"company_number": "10380529",
+"company_status": "active",
+"date_of_creation": "2016-09-16",
+"looked_up": "2026-12-15",
+"registered_office": {
+"address_line_1": "Energy House",
+"address_line_2": "35 Lombard Street",
+"country": "United Kingdom",
+"locality": "Lichfield",
+"postal_code": "WS13 6DP",
+"region": "Staffordshire"
+},
+"sic_codes": [
+"86900"
+]
+},
 "coh:10382721": {
 "company_name": "ZEN EDUCATE LIMITED",
 "company_number": "10382721",
@@ -103403,6 +103683,24 @@
 },
 "sic_codes": [
 "41201"
+]
+},
+"coh:10514282": {
+"company_name": "TEKNOV8 DISTRIBUTION LIMITED",
+"company_number": "10514282",
+"company_status": "active",
+"date_of_creation": "2016-12-07",
+"looked_up": "2026-12-15",
+"registered_office": {
+"address_line_1": "Teknov8 House",
+"address_line_2": "24-26 Fowler Road",
+"country": "England",
+"locality": "Ilford",
+"postal_code": "IG6 3UT",
+"region": "Essex"
+},
+"sic_codes": [
+"62012"
 ]
 },
 "coh:10515873": {
@@ -110091,6 +110389,24 @@
 "96090"
 ]
 },
+"coh:11423723": {
+"company_name": "ENTERPRISE RPA LIMITED",
+"company_number": "11423723",
+"company_status": "active",
+"date_of_creation": "2018-06-20",
+"looked_up": "2026-12-15",
+"registered_office": {
+"address_line_1": "Ice Building 4th Floor,",
+"address_line_2": "Exchange Quay",
+"country": "England",
+"locality": "Salford",
+"postal_code": "M5 3ED",
+"region": "Manchester"
+},
+"sic_codes": [
+"62090"
+]
+},
 "coh:11424584": {
 "company_name": "PHYSICAL DEVELOPMENT LTD",
 "company_number": "11424584",
@@ -114538,6 +114854,22 @@
 },
 "sic_codes": [
 "70229"
+]
+},
+"coh:12141332": {
+"company_name": "N3I LIMITED",
+"company_number": "12141332",
+"company_status": "active",
+"date_of_creation": "2019-08-06",
+"looked_up": "2026-12-15",
+"registered_office": {
+"address_line_1": "5 Beacon Way",
+"country": "United Kingdom",
+"locality": "Hull",
+"postal_code": "HU3 4AE"
+},
+"sic_codes": [
+"61900"
 ]
 },
 "coh:12143775": {
@@ -135176,6 +135508,10 @@
 "85600"
 ]
 },
+"coh:1628868": {
+"looked_up": "2026-12-15",
+"not_found": true
+},
 "coh:16295348": {
 "company_name": "LUXURY CO. HAIR LIMITED",
 "company_number": "16295348",
@@ -139031,6 +139367,10 @@
 "looked_up": "2026-11-27",
 "not_found": true
 },
+"coh:2465350": {
+"looked_up": "2026-12-15",
+"not_found": true
+},
 "coh:2575223": {
 "looked_up": "2026-11-30",
 "not_found": true
@@ -139401,6 +139741,10 @@
 },
 "coh:663323": {
 "looked_up": "2026-11-23",
+"not_found": true
+},
+"coh:6644293": {
+"looked_up": "2026-12-15",
 "not_found": true
 },
 "coh:6757137": {
@@ -140904,6 +141248,21 @@
 "coh:N0790518": {
 "looked_up": "2026-11-23",
 "not_found": true
+},
+"coh:NC000755": {
+"company_name": "HAMILTON ARCHITECTS LLP",
+"company_number": "NC000755",
+"company_status": "active",
+"date_of_creation": "2011-04-21",
+"looked_up": "2026-12-15",
+"registered_office": {
+"address_line_1": "The Printworks",
+"address_line_2": "35-39 Queen Street",
+"country": "Northern Ireland",
+"locality": "Belfast",
+"postal_code": "BT1 6EA"
+},
+"sic_codes": []
 },
 "coh:NC000908": {
 "company_name": "CARSON MCDOWELL LLP",
@@ -167018,6 +167377,23 @@
 "46630"
 ]
 },
+"name:cambridge glasshouse": {
+"company_name": "CAMBRIDGE GLASSHOUSE COMPANY LIMITED",
+"company_number": "04266884",
+"company_status": "active",
+"date_of_creation": "2001-08-08",
+"looked_up": "2026-12-15",
+"registered_office": {
+"address_line_1": "Wallingfen Park",
+"address_line_2": "236 Main Road Newport",
+"locality": "Brough",
+"postal_code": "HU15 2RH",
+"region": "East Yorkshire"
+},
+"sic_codes": [
+"43999"
+]
+},
 "name:cambridge housing society": {
 "company_name": "THE CAMBRIDGE HOUSING SOCIETY LIMITED",
 "company_number": "IP10457R",
@@ -169325,6 +169701,22 @@
 },
 "sic_codes": [
 "46520"
+]
+},
+"name:chirus": {
+"company_name": "CHIRUS LIMITED",
+"company_number": "03009523",
+"company_status": "active",
+"date_of_creation": "1995-01-13",
+"looked_up": "2026-12-15",
+"registered_office": {
+"address_line_1": "17 Cassiobury Park Avenue",
+"address_line_2": "Watford",
+"locality": "Hertfordshire",
+"postal_code": "WD18 7LA"
+},
+"sic_codes": [
+"86900"
 ]
 },
 "name:chl mechanical service": {
@@ -179439,6 +179831,23 @@
 "84250"
 ]
 },
+"name:firepro solutions": {
+"company_name": "FIREPRO SOLUTIONS LIMITED",
+"company_number": "06456867",
+"company_status": "active",
+"date_of_creation": "2007-12-19",
+"looked_up": "2026-12-15",
+"registered_office": {
+"address_line_1": "Coachmans Cottage Delph Lane",
+"address_line_2": "Houghton Green",
+"country": "England",
+"locality": "Warrington",
+"postal_code": "WA2 0RE"
+},
+"sic_codes": [
+"82990"
+]
+},
 "name:firerite": {
 "company_name": "FIRERITE (UK) LIMITED",
 "company_number": "03697360",
@@ -186600,6 +187009,10 @@
 "85510"
 ]
 },
+"name:hootsuite": {
+"looked_up": "2026-12-15",
+"not_found": true
+},
 "name:hopwood hall college": {
 "looked_up": "2026-11-23",
 "not_found": true
@@ -189260,6 +189673,10 @@
 "33110",
 "43290"
 ]
+},
+"name:irving s coach hire": {
+"looked_up": "2026-12-15",
+"not_found": true
 },
 "name:irwin m e": {
 "company_name": "IRWIN M&E LIMITED",
@@ -198100,6 +198517,25 @@
 },
 "sic_codes": [
 "86900"
+]
+},
+"name:mind professionals": {
+"company_name": "MIND PROFESSIONALS LIMITED",
+"company_number": "05122960",
+"company_status": "active",
+"date_of_creation": "2004-05-10",
+"looked_up": "2026-12-15",
+"registered_office": {
+"address_line_1": "900 The Crescent",
+"address_line_2": "Colchester Business Park",
+"country": "England",
+"locality": "Colchester",
+"postal_code": "CO4 9YQ",
+"region": "Essex"
+},
+"sic_codes": [
+"78109",
+"78200"
 ]
 },
 "name:mindler": {
@@ -207483,6 +207919,23 @@
 "region": "0113"
 },
 "sic_codes": []
+},
+"name:provide enterprises": {
+"company_name": "PROVIDE ENTERPRISES LIMITED",
+"company_number": "05843096",
+"company_status": "active",
+"date_of_creation": "2006-06-12",
+"looked_up": "2026-12-15",
+"registered_office": {
+"address_line_1": "900 The Crescent",
+"address_line_2": "Colchester Business Park",
+"country": "England",
+"locality": "Colchester",
+"postal_code": "CO4 9YQ"
+},
+"sic_codes": [
+"86220"
+]
 },
 "name:proxflyer as": {
 "looked_up": "2026-12-14",
@@ -217521,6 +217974,23 @@
 "46750"
 ]
 },
+"name:symbiant": {
+"company_name": "SYMBIANT LTD",
+"company_number": "04027419",
+"company_status": "active",
+"date_of_creation": "2000-07-05",
+"looked_up": "2026-12-15",
+"registered_office": {
+"address_line_1": "20-22 Wenlock Road",
+"country": "England",
+"locality": "London",
+"postal_code": "N1 7GU"
+},
+"sic_codes": [
+"62012",
+"62030"
+]
+},
 "name:symphony group": {
 "company_name": "THE SYMPHONY GROUP PLC",
 "company_number": "01022506",
@@ -218211,6 +218681,24 @@
 },
 "sic_codes": [
 "43330"
+]
+},
+"name:tdk mechanical services": {
+"company_name": "TDK MECHANICAL SERVICES (UK) LTD",
+"company_number": "08214707",
+"company_status": "active",
+"date_of_creation": "2012-09-14",
+"looked_up": "2026-12-15",
+"registered_office": {
+"address_line_1": "The Poplars",
+"address_line_2": "Epping Road",
+"country": "United Kingdom",
+"locality": "North Weald",
+"postal_code": "CM16 6LA",
+"region": "Epping"
+},
+"sic_codes": [
+"43999"
 ]
 },
 "name:teachers pet": {
@@ -219451,6 +219939,10 @@
 "26600",
 "47749"
 ]
+},
+"name:timothy clapcott": {
+"looked_up": "2026-12-15",
+"not_found": true
 },
 "name:tinderbox scotland": {
 "company_name": "TINDERBOX (SCOTLAND) LIMITED",
