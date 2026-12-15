@@ -106253,6 +106253,22 @@
 "96040"
 ]
 },
+"coh:11043685": {
+"company_name": "KEEPABL LTD",
+"company_number": "11043685",
+"company_status": "active",
+"date_of_creation": "2017-11-02",
+"looked_up": "2026-12-15",
+"registered_office": {
+"address_line_1": "86-90 Paul Street",
+"country": "United Kingdom",
+"locality": "London",
+"postal_code": "EC2A 4NE"
+},
+"sic_codes": [
+"70229"
+]
+},
 "coh:11046462": {
 "company_name": "AXIOM EVENTS LIMITED",
 "company_number": "11046462",
@@ -205632,6 +205648,10 @@
 "sic_codes": [
 "62090"
 ]
+},
+"name:public io": {
+"looked_up": "2026-12-15",
+"not_found": true
 },
 "name:public voice": {
 "company_name": "PUBLIC VOICE CIC",
