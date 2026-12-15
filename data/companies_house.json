@@ -3122,6 +3122,22 @@
 "41202"
 ]
 },
+"coh:00519868": {
+"company_name": "T. H. WHITE LIMITED",
+"company_number": "00519868",
+"company_status": "active",
+"date_of_creation": "1953-05-20",
+"looked_up": "2026-12-15",
+"registered_office": {
+"address_line_1": "Nursteed Road",
+"address_line_2": "Devizes",
+"locality": "Wiltshire",
+"postal_code": "SN10 3EA"
+},
+"sic_codes": [
+"33170"
+]
+},
 "coh:00520428": {
 "company_name": "WHIPPET COACHES LIMITED",
 "company_number": "00520428",
@@ -12881,6 +12897,10 @@
 "62090"
 ]
 },
+"coh:015814554": {
+"looked_up": "2026-12-15",
+"not_found": true
+},
 "coh:01583503": {
 "company_name": "TREMCO CPG STRUCTURECARE SERVICES LIMITED",
 "company_number": "01583503",
@@ -18868,6 +18888,23 @@
 "65120"
 ]
 },
+"coh:02160576": {
+"company_name": "GLASDON (UK) LIMITED",
+"company_number": "02160576",
+"company_status": "active",
+"date_of_creation": "1987-09-02",
+"looked_up": "2026-12-15",
+"registered_office": {
+"address_line_1": "Glasdon House",
+"address_line_2": "Preston New Road",
+"locality": "Blackpool",
+"postal_code": "FY4 4WA",
+"region": "Lancashire"
+},
+"sic_codes": [
+"22290"
+]
+},
 "coh:02161669": {
 "company_name": "AUREM CARE (WESTBANK) LIMITED",
 "company_number": "02161669",
@@ -24627,6 +24664,24 @@
 "sic_codes": [
 "43210",
 "43220"
+]
+},
+"coh:02633080": {
+"company_name": "ATLAS FM LIMITED",
+"company_number": "02633080",
+"company_status": "active",
+"date_of_creation": "1991-07-29",
+"looked_up": "2026-12-15",
+"registered_office": {
+"address_line_1": "Riding Court House",
+"address_line_2": "Riding Court Road",
+"country": "England",
+"locality": "Datchet",
+"postal_code": "SL3 9JT",
+"region": "Berkshire"
+},
+"sic_codes": [
+"81210"
 ]
 },
 "coh:02637000": {
@@ -69991,6 +70046,23 @@
 "43220"
 ]
 },
+"coh:06654142": {
+"company_name": "YOUR VOICE COUNTS",
+"company_number": "06654142",
+"company_status": "active",
+"date_of_creation": "2008-07-23",
+"looked_up": "2026-12-15",
+"registered_office": {
+"address_line_1": "Gateshead International Business Centre",
+"address_line_2": "Mulgrave Terrace",
+"country": "England",
+"locality": "Gateshead",
+"postal_code": "NE8 1AN"
+},
+"sic_codes": [
+"88990"
+]
+},
 "coh:06654748": {
 "company_name": "PEOPLE PLACES LIVES LIMITED",
 "company_number": "06654748",
@@ -74136,6 +74208,23 @@
 "81210",
 "87200",
 "88100"
+]
+},
+"coh:07030897": {
+"company_name": "SPECIALIST AUTISM SERVICES CIC",
+"company_number": "07030897",
+"company_status": "active",
+"date_of_creation": "2009-09-26",
+"looked_up": "2026-12-15",
+"registered_office": {
+"address_line_1": "Unit 7, Millfield Lodge Mill Field Road",
+"address_line_2": "Cottingley Business Park",
+"country": "England",
+"locality": "Bingley",
+"postal_code": "BD16 1PY"
+},
+"sic_codes": [
+"86900"
 ]
 },
 "coh:07033238": {
@@ -81513,6 +81602,23 @@
 },
 "sic_codes": [
 "62020"
+]
+},
+"coh:07801498": {
+"company_name": "MARINE & INDUSTRIAL DIESEL APPLIED SERVICES LIMITED",
+"company_number": "07801498",
+"company_status": "active",
+"date_of_creation": "2011-10-07",
+"looked_up": "2026-12-15",
+"registered_office": {
+"address_line_1": "Unit 9 15 Anchor Road",
+"country": "United Kingdom",
+"locality": "15 Anchor Rd",
+"postal_code": "CO15 1HP",
+"region": "Essex"
+},
+"sic_codes": [
+"71129"
 ]
 },
 "coh:07802550": {
@@ -97110,6 +97216,23 @@
 "sic_codes": [
 "43210",
 "43220"
+]
+},
+"coh:09751985": {
+"company_name": "ROLEVALE SERVICES LTD",
+"company_number": "09751985",
+"company_status": "active",
+"date_of_creation": "2015-08-27",
+"looked_up": "2026-12-15",
+"registered_office": {
+"address_line_1": "15 Cawley Road",
+"country": "United Kingdom",
+"locality": "Chichester",
+"postal_code": "PO19 1UZ",
+"region": "West Sussex"
+},
+"sic_codes": [
+"71121"
 ]
 },
 "coh:09752165": {
@@ -130899,6 +131022,24 @@
 "49320"
 ]
 },
+"coh:15374247": {
+"company_name": "MENTALWELL LTD",
+"company_number": "15374247",
+"company_status": "active",
+"date_of_creation": "2023-12-29",
+"looked_up": "2026-12-15",
+"registered_office": {
+"address_line_1": "3 Waterhouse Square",
+"address_line_2": "Holborn",
+"country": "England",
+"locality": "London",
+"postal_code": "EC1N 2SW"
+},
+"sic_codes": [
+"86900",
+"87200"
+]
+},
 "coh:15379383": {
 "company_name": "LIBERTY HOUSING SOLUTIONS LTD",
 "company_number": "15379383",
@@ -135471,6 +135612,23 @@
 "looked_up": "2026-11-23",
 "not_found": true
 },
+"coh:16726019": {
+"company_name": "WISHING YOU WELL MOBILITY LIMITED",
+"company_number": "16726019",
+"company_status": "active",
+"date_of_creation": "2025-09-18",
+"looked_up": "2026-12-15",
+"registered_office": {
+"address_line_1": "Unit 77 Kings Square",
+"address_line_2": "Sandwell Centre",
+"country": "England",
+"locality": "West Bromwich, West Midlands",
+"postal_code": "B70 7NW"
+},
+"sic_codes": [
+"47749"
+]
+},
 "coh:16729636": {
 "company_name": "JSOF HOLDINGS LIMITED",
 "company_number": "16729636",
@@ -138559,6 +138717,19 @@
 "address_line_1": "151 West George Street",
 "locality": "Glasgow",
 "postal_code": "G2 2JJ"
+},
+"sic_codes": []
+},
+"coh:BR018117": {
+"company_name": "PROTECTOR INSURANCE",
+"company_number": "BR018117",
+"company_status": "open",
+"date_of_creation": "2015-11-18",
+"looked_up": "2026-12-15",
+"registered_office": {
+"address_line_1": "7th Floor 3 Hardman Street",
+"locality": "Manchester",
+"postal_code": "M3 3HF"
 },
 "sic_codes": []
 },
@@ -147307,6 +147478,23 @@
 },
 "sic_codes": [
 "43999"
+]
+},
+"coh:SC138358": {
+"company_name": "PINPOINT LIMITED",
+"company_number": "SC138358",
+"company_status": "active",
+"date_of_creation": "1992-05-19",
+"looked_up": "2026-12-15",
+"registered_office": {
+"address_line_1": "Ajax Way",
+"address_line_2": "Methil Docks",
+"locality": "Leven",
+"postal_code": "KY8 3RS",
+"region": "Fife"
+},
+"sic_codes": [
+"82990"
 ]
 },
 "coh:SC138693": {
@@ -168246,6 +168434,10 @@
 "46499"
 ]
 },
+"name:city of bradford metropolitan district council as administering authority of west yorkshire pension fund": {
+"looked_up": "2026-12-15",
+"not_found": true
+},
 "name:city of bristol college": {
 "looked_up": "2026-11-23",
 "not_found": true
@@ -180959,6 +181151,23 @@
 },
 "sic_codes": [
 "71111"
+]
+},
+"name:glasdon": {
+"company_name": "GLASDON (UK) LIMITED",
+"company_number": "02160576",
+"company_status": "active",
+"date_of_creation": "1987-09-02",
+"looked_up": "2026-12-15",
+"registered_office": {
+"address_line_1": "Glasdon House",
+"address_line_2": "Preston New Road",
+"locality": "Blackpool",
+"postal_code": "FY4 4WA",
+"region": "Lancashire"
+},
+"sic_codes": [
+"22290"
 ]
 },
 "name:glaxosmithkline": {
@@ -194062,6 +194271,23 @@
 "looked_up": "2026-11-23",
 "not_found": true
 },
+"name:marine industrial diesel applied services": {
+"company_name": "MARINE & INDUSTRIAL DIESEL APPLIED SERVICES LIMITED",
+"company_number": "07801498",
+"company_status": "active",
+"date_of_creation": "2011-10-07",
+"looked_up": "2026-12-15",
+"registered_office": {
+"address_line_1": "Unit 9 15 Anchor Road",
+"country": "United Kingdom",
+"locality": "15 Anchor Rd",
+"postal_code": "CO15 1HP",
+"region": "Essex"
+},
+"sic_codes": [
+"71129"
+]
+},
 "name:marine masters b v": {
 "looked_up": "2026-11-23",
 "not_found": true
@@ -195540,6 +195766,24 @@
 "86900"
 ]
 },
+"name:mentalwell": {
+"company_name": "MENTALWELL LTD",
+"company_number": "15374247",
+"company_status": "active",
+"date_of_creation": "2023-12-29",
+"looked_up": "2026-12-15",
+"registered_office": {
+"address_line_1": "3 Waterhouse Square",
+"address_line_2": "Holborn",
+"country": "England",
+"locality": "London",
+"postal_code": "EC1N 2SW"
+},
+"sic_codes": [
+"86900",
+"87200"
+]
+},
 "name:mentimeter ab": {
 "looked_up": "2026-11-23",
 "not_found": true
@@ -196177,6 +196421,10 @@
 },
 "name:microwave power products": {
 "looked_up": "2026-11-24",
+"not_found": true
+},
+"name:mid lincs generators": {
+"looked_up": "2026-12-15",
 "not_found": true
 },
 "name:middlesbrough college": {
@@ -208940,6 +209188,23 @@
 "85590"
 ]
 },
+"name:rolevale services": {
+"company_name": "ROLEVALE SERVICES LTD",
+"company_number": "09751985",
+"company_status": "active",
+"date_of_creation": "2015-08-27",
+"looked_up": "2026-12-15",
+"registered_office": {
+"address_line_1": "15 Cawley Road",
+"country": "United Kingdom",
+"locality": "Chichester",
+"postal_code": "PO19 1UZ",
+"region": "West Sussex"
+},
+"sic_codes": [
+"71121"
+]
+},
 "name:romaquip": {
 "company_name": "ROMAQUIP UK",
 "company_number": "FC029368",
@@ -221486,6 +221751,10 @@
 "47190"
 ]
 },
+"name:walker mcdonald solicitors": {
+"looked_up": "2026-12-15",
+"not_found": true
+},
 "name:walker morris": {
 "company_name": "WALKER MORRIS LLP",
 "company_number": "OC338981",
@@ -222702,6 +222971,23 @@
 },
 "sic_codes": [
 "94990"
+]
+},
+"name:wishing you well mobility": {
+"company_name": "WISHING YOU WELL MOBILITY LIMITED",
+"company_number": "16726019",
+"company_status": "active",
+"date_of_creation": "2025-09-18",
+"looked_up": "2026-12-15",
+"registered_office": {
+"address_line_1": "Unit 77 Kings Square",
+"address_line_2": "Sandwell Centre",
+"country": "England",
+"locality": "West Bromwich, West Midlands",
+"postal_code": "B70 7NW"
+},
+"sic_codes": [
+"47749"
 ]
 },
 "name:withheld section94 supplier": {
