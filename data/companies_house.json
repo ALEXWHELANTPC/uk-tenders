@@ -124782,6 +124782,22 @@
 "74901"
 ]
 },
+"coh:13249313": {
+"company_name": "HOPEWAY LTD",
+"company_number": "13249313",
+"company_status": "dissolved",
+"date_of_creation": "2021-03-08",
+"looked_up": "2026-12-16",
+"registered_office": {
+"address_line_1": "14 Dawley Road",
+"country": "England",
+"locality": "Hayes",
+"postal_code": "UB3 1NA"
+},
+"sic_codes": [
+"87900"
+]
+},
 "coh:13249835": {
 "company_name": "CLEARSPACE TODAY LTD",
 "company_number": "13249835",
@@ -191695,6 +191711,22 @@
 "name:hootsuite": {
 "looked_up": "2026-12-15",
 "not_found": true
+},
+"name:hopeway": {
+"company_name": "HOPEWAY LTD",
+"company_number": "13249313",
+"company_status": "dissolved",
+"date_of_creation": "2021-03-08",
+"looked_up": "2026-12-16",
+"registered_office": {
+"address_line_1": "14 Dawley Road",
+"country": "England",
+"locality": "Hayes",
+"postal_code": "UB3 1NA"
+},
+"sic_codes": [
+"87900"
+]
 },
 "name:hopwood hall college": {
 "looked_up": "2026-11-23",
