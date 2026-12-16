@@ -17925,7 +17925,7 @@
 "company_number": "01958909",
 "company_status": "active",
 "date_of_creation": "1985-11-14",
-"looked_up": "2026-11-23",
+"looked_up": "2026-12-16",
 "registered_office": {
 "address_line_1": "Station Road",
 "address_line_2": "Batley",
@@ -32427,6 +32427,22 @@
 "33140"
 ]
 },
+"coh:02979911": {
+"company_name": "GENESYS TELECOMMUNICATIONS LABORATORIES - EUROPE LIMITED",
+"company_number": "02979911",
+"company_status": "active",
+"date_of_creation": "1994-10-18",
+"looked_up": "2026-12-16",
+"registered_office": {
+"address_line_1": "27 Old Gloucester Street",
+"country": "United Kingdom",
+"locality": "London",
+"postal_code": "WC1N 3AX"
+},
+"sic_codes": [
+"62090"
+]
+},
 "coh:02979996": {
 "company_name": "HYBRID CONSULTING LTD",
 "company_number": "02979996",
@@ -35219,6 +35235,22 @@
 },
 "sic_codes": [
 "70229"
+]
+},
+"coh:03171869": {
+"company_name": "W S TRAINING LTD.",
+"company_number": "03171869",
+"company_status": "active",
+"date_of_creation": "1996-03-07",
+"looked_up": "2026-12-16",
+"registered_office": {
+"address_line_1": "4 Babington Lane",
+"country": "England",
+"locality": "Derby",
+"postal_code": "DE1 1SU"
+},
+"sic_codes": [
+"85320"
 ]
 },
 "coh:03172000": {
@@ -49425,6 +49457,23 @@
 },
 "sic_codes": [
 "62020"
+]
+},
+"coh:04157398": {
+"company_name": "FAROL LIMITED",
+"company_number": "04157398",
+"company_status": "active",
+"date_of_creation": "2001-02-09",
+"looked_up": "2026-12-16",
+"registered_office": {
+"address_line_1": "Rycote Lane Farm",
+"address_line_2": "Milton Common",
+"locality": "Thame",
+"postal_code": "OX9 2NZ",
+"region": "Oxon"
+},
+"sic_codes": [
+"46610"
 ]
 },
 "coh:04157440": {
@@ -103539,6 +103588,23 @@
 "62012"
 ]
 },
+"coh:09459001": {
+"company_name": "EAST WICK AND SWEETWATER PROJECTS (HOLDINGS) LIMITED",
+"company_number": "09459001",
+"company_status": "active",
+"date_of_creation": "2015-02-25",
+"looked_up": "2026-12-16",
+"registered_office": {
+"address_line_1": "Q14 Quorum Business Park",
+"address_line_2": "Benton Lane",
+"country": "England",
+"locality": "Newcastle Upon Tyne",
+"postal_code": "NE12 8BU"
+},
+"sic_codes": [
+"64209"
+]
+},
 "coh:09466210": {
 "company_name": "VERA CHILLY CONSULTANCY SERVICES LIMITED",
 "company_number": "09466210",
@@ -105235,6 +105301,23 @@
 },
 "sic_codes": [
 "86900"
+]
+},
+"coh:09671771": {
+"company_name": "CULTUREAI LTD",
+"company_number": "09671771",
+"company_status": "active",
+"date_of_creation": "2015-07-06",
+"looked_up": "2026-12-16",
+"registered_office": {
+"address_line_1": "27 Old Gloucester Street",
+"address_line_2": "Holborn",
+"country": "England",
+"locality": "London",
+"postal_code": "WC1N 3AX"
+},
+"sic_codes": [
+"62012"
 ]
 },
 "coh:09675422": {
@@ -159774,6 +159857,21 @@
 },
 "sic_codes": []
 },
+"coh:OC407254": {
+"company_name": "HOARE LEA LLP",
+"company_number": "OC407254",
+"company_status": "active",
+"date_of_creation": "2016-03-14",
+"looked_up": "2026-12-16",
+"registered_office": {
+"address_line_1": "155 Aztec West",
+"address_line_2": "Almondsbury",
+"country": "England",
+"locality": "Bristol",
+"postal_code": "BS32 4UB"
+},
+"sic_codes": []
+},
 "coh:OC411588": {
 "company_name": "PREMIER SPORTS BOURNEMOUTH LLP",
 "company_number": "OC411588",
@@ -174749,6 +174847,21 @@
 "looked_up": "2026-11-23",
 "not_found": true
 },
+"name:angloco": {
+"company_name": "ANGLOCO LIMITED",
+"company_number": "01958909",
+"company_status": "active",
+"date_of_creation": "1985-11-14",
+"looked_up": "2026-12-16",
+"registered_office": {
+"address_line_1": "Station Road",
+"address_line_2": "Batley",
+"postal_code": "WF17 5TA"
+},
+"sic_codes": [
+"29100"
+]
+},
 "name:ann sterling": {
 "looked_up": "2026-12-09",
 "not_found": true
@@ -187867,6 +187980,23 @@
 "70229"
 ]
 },
+"name:cultureai": {
+"company_name": "CULTUREAI LTD",
+"company_number": "09671771",
+"company_status": "active",
+"date_of_creation": "2015-07-06",
+"looked_up": "2026-12-16",
+"registered_office": {
+"address_line_1": "27 Old Gloucester Street",
+"address_line_2": "Holborn",
+"country": "England",
+"locality": "London",
+"postal_code": "WC1N 3AX"
+},
+"sic_codes": [
+"62012"
+]
+},
 "name:culvertech t a culverdocs": {
 "looked_up": "2026-11-23",
 "not_found": true
@@ -190921,6 +191051,23 @@
 "name:east sussex college group": {
 "looked_up": "2026-11-23",
 "not_found": true
+},
+"name:east wick and sweetwater projects holdings": {
+"company_name": "EAST WICK AND SWEETWATER PROJECTS (HOLDINGS) LIMITED",
+"company_number": "09459001",
+"company_status": "active",
+"date_of_creation": "2015-02-25",
+"looked_up": "2026-12-16",
+"registered_office": {
+"address_line_1": "Q14 Quorum Business Park",
+"address_line_2": "Benton Lane",
+"country": "England",
+"locality": "Newcastle Upon Tyne",
+"postal_code": "NE12 8BU"
+},
+"sic_codes": [
+"64209"
+]
 },
 "name:eastbourne taxi": {
 "looked_up": "2026-12-01",
