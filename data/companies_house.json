@@ -13011,6 +13011,22 @@
 "62090"
 ]
 },
+"coh:01506299": {
+"company_name": "UNION CONTRACTORS (MIDLANDS) LIMITED",
+"company_number": "01506299",
+"company_status": "active",
+"date_of_creation": "1980-07-04",
+"looked_up": "2026-12-16",
+"registered_office": {
+"address_line_1": "804 Warwick Road",
+"address_line_2": "Solihull",
+"locality": "West Midlands",
+"postal_code": "B91 3EU"
+},
+"sic_codes": [
+"42990"
+]
+},
 "coh:01507274": {
 "company_name": "MARSH LIMITED",
 "company_number": "01507274",
@@ -14509,7 +14525,7 @@
 "company_number": "01667869",
 "company_status": "active",
 "date_of_creation": "1982-09-28",
-"looked_up": "2026-11-30",
+"looked_up": "2026-12-16",
 "registered_office": {
 "address_line_1": "Riverside House 1 Place Farm",
 "address_line_2": "Wheathampstead",
@@ -19458,6 +19474,22 @@
 },
 "sic_codes": [
 "62030"
+]
+},
+"coh:02122698": {
+"company_name": "COVENTRY CITIZENS ADVICE",
+"company_number": "02122698",
+"company_status": "active",
+"date_of_creation": "1987-04-13",
+"looked_up": "2026-12-16",
+"registered_office": {
+"address_line_1": "1-7 Station Street East",
+"country": "England",
+"locality": "Coventry",
+"postal_code": "CV6 5FL"
+},
+"sic_codes": [
+"88990"
 ]
 },
 "coh:02125263": {
@@ -29966,6 +29998,40 @@
 },
 "sic_codes": [
 "46750"
+]
+},
+"coh:02881894": {
+"company_name": "VERTICAL TECHNOLOGY LIMITED",
+"company_number": "02881894",
+"company_status": "active",
+"date_of_creation": "1993-12-17",
+"looked_up": "2026-12-16",
+"registered_office": {
+"address_line_1": "Unit 15 The Wren Centre",
+"address_line_2": "Westbourne Road",
+"locality": "Emsworth",
+"postal_code": "PO10 7SU",
+"region": "Hampshire"
+},
+"sic_codes": [
+"43999"
+]
+},
+"coh:02883961": {
+"company_name": "FISHER SCIENTIFIC U.K., LIMITED",
+"company_number": "02883961",
+"company_status": "active",
+"date_of_creation": "1993-12-24",
+"looked_up": "2026-12-16",
+"registered_office": {
+"address_line_1": "Bishop Meadow Road",
+"address_line_2": "Loughborough",
+"locality": "Leicestershire",
+"postal_code": "LE11 5RG"
+},
+"sic_codes": [
+"20130",
+"82990"
 ]
 },
 "coh:02884681": {
@@ -44950,6 +45016,24 @@
 "68201"
 ]
 },
+"coh:03956019": {
+"company_name": "BUILDING ASSOCIATES LTD",
+"company_number": "03956019",
+"company_status": "active",
+"date_of_creation": "2000-03-24",
+"looked_up": "2026-12-16",
+"registered_office": {
+"address_line_1": "Unit 2, Kent House Bexley Business Park",
+"address_line_2": "19 Bourne Road",
+"country": "England",
+"locality": "Bexley",
+"postal_code": "DA5 1LR",
+"region": "Kent"
+},
+"sic_codes": [
+"41201"
+]
+},
 "coh:03956433": {
 "company_name": "BUPA INSURANCE LIMITED",
 "company_number": "03956433",
@@ -48079,6 +48163,23 @@
 "70229"
 ]
 },
+"coh:04149673": {
+"company_name": "CENTRAL ENGLAND LAW CENTRE LIMITED",
+"company_number": "04149673",
+"company_status": "active",
+"date_of_creation": "2001-01-29",
+"looked_up": "2026-12-16",
+"registered_office": {
+"address_line_1": "Kirby House",
+"address_line_2": "Little Park Street",
+"country": "England",
+"locality": "Coventry",
+"postal_code": "CV1 2JZ"
+},
+"sic_codes": [
+"69102"
+]
+},
 "coh:04150627": {
 "company_name": "EUNOMIA RESEARCH & CONSULTING LIMITED",
 "company_number": "04150627",
@@ -49733,6 +49834,23 @@
 },
 "sic_codes": [
 "28990"
+]
+},
+"coh:04251717": {
+"company_name": "MIS ACTIVE MANAGEMENT SYSTEMS LIMITED",
+"company_number": "04251717",
+"company_status": "active",
+"date_of_creation": "2001-07-13",
+"looked_up": "2026-12-16",
+"registered_office": {
+"address_line_1": "International House,",
+"address_line_2": "36-38 Cornhill",
+"country": "England",
+"locality": "London",
+"postal_code": "EC3V 3NG"
+},
+"sic_codes": [
+"62012"
 ]
 },
 "coh:04251937": {
@@ -77432,6 +77550,24 @@
 "62090"
 ]
 },
+"coh:06933536": {
+"company_name": "DYNAMIC FM LTD",
+"company_number": "06933536",
+"company_status": "active",
+"date_of_creation": "2009-06-15",
+"looked_up": "2026-12-16",
+"registered_office": {
+"address_line_1": "6 Platinum Road",
+"address_line_2": "Urmston",
+"country": "England",
+"locality": "Manchester",
+"postal_code": "M41 7LJ"
+},
+"sic_codes": [
+"43210",
+"43220"
+]
+},
 "coh:06934972": {
 "company_name": "NG11 CARS LTD",
 "company_number": "06934972",
@@ -90988,6 +91124,23 @@
 "87900"
 ]
 },
+"coh:08324105": {
+"company_name": "CONSULT CONSTRUCT LIMITED",
+"company_number": "08324105",
+"company_status": "active",
+"date_of_creation": "2012-12-10",
+"looked_up": "2026-12-16",
+"registered_office": {
+"address_line_1": "Unit 12 & 13 Gunpowder Works Off Bysing Wood Road",
+"country": "England",
+"locality": "Faversham",
+"postal_code": "ME13 7UD",
+"region": "Kent"
+},
+"sic_codes": [
+"74902"
+]
+},
 "coh:08325015": {
 "company_name": "WORDFERN LIMITED",
 "company_number": "08325015",
@@ -93892,6 +94045,23 @@
 "74901"
 ]
 },
+"coh:08626900": {
+"company_name": "CHEMSTORE (UK) LIMITED",
+"company_number": "08626900",
+"company_status": "active",
+"date_of_creation": "2013-07-26",
+"looked_up": "2026-12-16",
+"registered_office": {
+"address_line_1": "Room B102 Trident Business Centre",
+"address_line_2": "89 Bickersteth Road",
+"country": "England",
+"locality": "London",
+"postal_code": "SW17 9SH"
+},
+"sic_codes": [
+"32990"
+]
+},
 "coh:08627563": {
 "company_name": "UNITE PROCUREMENT UK LIMITED",
 "company_number": "08627563",
@@ -96043,6 +96213,23 @@
 "88990"
 ]
 },
+"coh:08834019": {
+"company_name": "BRIGANTES CONSULTING LIMITED",
+"company_number": "08834019",
+"company_status": "active",
+"date_of_creation": "2014-01-07",
+"looked_up": "2026-12-16",
+"registered_office": {
+"address_line_1": "Alum House 5 Alum Chine Road",
+"address_line_2": "Westbourne",
+"country": "England",
+"locality": "Bournemouth",
+"postal_code": "BH4 8DT"
+},
+"sic_codes": [
+"84220"
+]
+},
 "coh:08834029": {
 "company_name": "HIVEMIND NETWORK LIMITED",
 "company_number": "08834029",
@@ -96642,6 +96829,22 @@
 },
 "sic_codes": [
 "39000"
+]
+},
+"coh:08899707": {
+"company_name": "FORTIS TRUST",
+"company_number": "08899707",
+"company_status": "active",
+"date_of_creation": "2014-02-18",
+"looked_up": "2026-12-16",
+"registered_office": {
+"address_line_1": "Churchill Avenue",
+"locality": "Chatham",
+"postal_code": "ME5 0LB",
+"region": "Kent"
+},
+"sic_codes": [
+"85590"
 ]
 },
 "coh:08900527": {
@@ -102385,6 +102588,23 @@
 "86102"
 ]
 },
+"coh:09646809": {
+"company_name": "COUNTRY INTERESTS LIMITED",
+"company_number": "09646809",
+"company_status": "active",
+"date_of_creation": "2015-06-18",
+"looked_up": "2026-12-16",
+"registered_office": {
+"address_line_1": "Mitre House Pitt Street West",
+"address_line_2": "Burslem",
+"country": "England",
+"locality": "Stoke-On-Trent",
+"postal_code": "ST6 3JW"
+},
+"sic_codes": [
+"47990"
+]
+},
 "coh:09647740": {
 "company_name": "SPG INNOVATION LIMITED",
 "company_number": "09647740",
@@ -103995,6 +104215,24 @@
 },
 "sic_codes": [
 "39000"
+]
+},
+"coh:09853252": {
+"company_name": "RIVERMEAD INCLUSIVE TRUST",
+"company_number": "09853252",
+"company_status": "active",
+"date_of_creation": "2015-11-03",
+"looked_up": "2026-12-16",
+"registered_office": {
+"address_line_1": "Rivermead Inclusive Trust",
+"address_line_2": "Long Catlis Road",
+"country": "England",
+"locality": "Gillingham",
+"postal_code": "ME8 9TX",
+"region": "Kent"
+},
+"sic_codes": [
+"85590"
 ]
 },
 "coh:09854156": {
@@ -109702,6 +109940,22 @@
 "90010"
 ]
 },
+"coh:10601029": {
+"company_name": "MCM GROUNDWORKS LIMITED",
+"company_number": "10601029",
+"company_status": "active",
+"date_of_creation": "2017-02-06",
+"looked_up": "2026-12-16",
+"registered_office": {
+"address_line_1": "73 Baker Avenue",
+"country": "United Kingdom",
+"locality": "Stratford-Upon-Avon",
+"postal_code": "CV37 9PN"
+},
+"sic_codes": [
+"42990"
+]
+},
 "coh:10601953": {
 "company_name": "VITAL SYNERGY LIMITED",
 "company_number": "10601953",
@@ -111769,6 +112023,25 @@
 },
 "sic_codes": [
 "82990"
+]
+},
+"coh:10880866": {
+"company_name": "SANDANT CARE LIMITED",
+"company_number": "10880866",
+"company_status": "active",
+"date_of_creation": "2017-07-24",
+"looked_up": "2026-12-16",
+"registered_office": {
+"address_line_1": "214 Cooks Lane",
+"country": "England",
+"locality": "Birmingham",
+"postal_code": "B37 6NH"
+},
+"sic_codes": [
+"87100",
+"87200",
+"87300",
+"87900"
 ]
 },
 "coh:10881242": {
@@ -117966,6 +118239,23 @@
 },
 "sic_codes": [
 "46740"
+]
+},
+"coh:11714098": {
+"company_name": "SPECIALIST BUILDING CONTRACTING LIMITED",
+"company_number": "11714098",
+"company_status": "active",
+"date_of_creation": "2018-12-05",
+"looked_up": "2026-12-16",
+"registered_office": {
+"address_line_1": "Friars Gate 1011 Stratford Road",
+"address_line_2": "Shirley",
+"country": "England",
+"locality": "Solihull",
+"postal_code": "B90 4BN"
+},
+"sic_codes": [
+"22290"
 ]
 },
 "coh:11715388": {
@@ -135094,6 +135384,26 @@
 "49320"
 ]
 },
+"coh:14585902": {
+"company_name": "PIXEL FUSION LTD",
+"company_number": "14585902",
+"company_status": "active",
+"date_of_creation": "2023-01-11",
+"looked_up": "2026-12-16",
+"registered_office": {
+"address_line_1": "Office 10 The Hive",
+"address_line_2": "St James Square",
+"country": "England",
+"locality": "Grimsby",
+"postal_code": "DN31 1EP",
+"region": "N E Lincolnshire"
+},
+"sic_codes": [
+"62012",
+"62020",
+"63110"
+]
+},
 "coh:14587085": {
 "company_name": "WESTERN MEDICAL SERVICES LIMITED",
 "company_number": "14587085",
@@ -144548,6 +144858,22 @@
 "82990"
 ]
 },
+"coh:16756429": {
+"company_name": "THE SEND TECH COMPANY LTD",
+"company_number": "16756429",
+"company_status": "active",
+"date_of_creation": "2025-10-01",
+"looked_up": "2026-12-16",
+"registered_office": {
+"address_line_1": "167-169 Great Portland Street",
+"country": "England",
+"locality": "London",
+"postal_code": "W1W 5PF"
+},
+"sic_codes": [
+"85590"
+]
+},
 "coh:16758602": {
 "company_name": "INCLUSION PATHWAY LIMITED",
 "company_number": "16758602",
@@ -145544,6 +145870,22 @@
 "41201",
 "43290",
 "43999"
+]
+},
+"coh:17053262": {
+"company_name": "ZA TAXIS LTD",
+"company_number": "17053262",
+"company_status": "active",
+"date_of_creation": "2026-02-25",
+"looked_up": "2026-12-16",
+"registered_office": {
+"address_line_1": "13 Mervyn Road",
+"country": "England",
+"locality": "Leicester",
+"postal_code": "LE5 5NH"
+},
+"sic_codes": [
+"49320"
 ]
 },
 "coh:17053722": {
@@ -147009,6 +147351,10 @@
 "looked_up": "2026-11-26",
 "not_found": true
 },
+"coh:2109168": {
+"looked_up": "2026-12-16",
+"not_found": true
+},
 "coh:21500688": {
 "looked_up": "2026-12-01",
 "not_found": true
@@ -147593,6 +147939,10 @@
 "looked_up": "2026-12-03",
 "not_found": true
 },
+"coh:8786975": {
+"looked_up": "2026-12-16",
+"not_found": true
+},
 "coh:879159": {
 "looked_up": "2026-11-23",
 "not_found": true
@@ -147891,6 +148241,15 @@
 "registered_office": {},
 "sic_codes": []
 },
+"coh:CE006117": {
+"company_name": "URBAN MBA",
+"company_number": "CE006117",
+"company_status": null,
+"date_of_creation": null,
+"looked_up": "2026-12-16",
+"registered_office": {},
+"sic_codes": []
+},
 "coh:CE006799": {
 "company_name": "AGE UK CAMBRIDGESHIRE AND PETERBOROUGH",
 "company_number": "CE006799",
@@ -147915,6 +148274,15 @@
 "company_status": null,
 "date_of_creation": null,
 "looked_up": "2026-11-30",
+"registered_office": {},
+"sic_codes": []
+},
+"coh:CE007437": {
+"company_name": "PLYMOUTH VCSE",
+"company_number": "CE007437",
+"company_status": null,
+"date_of_creation": null,
+"looked_up": "2026-12-16",
 "registered_office": {},
 "sic_codes": []
 },
@@ -149388,6 +149756,22 @@
 },
 "sic_codes": [
 "10110"
+]
+},
+"coh:NI017333": {
+"company_name": "RPP ARCHITECTS LIMITED",
+"company_number": "NI017333",
+"company_status": "active",
+"date_of_creation": "1984-03-09",
+"looked_up": "2026-12-16",
+"registered_office": {
+"address_line_1": "155 - 157 Donegall Pass",
+"locality": "Belfast",
+"postal_code": "BT7 1DT",
+"region": "Antrim"
+},
+"sic_codes": [
+"71111"
 ]
 },
 "coh:NI017799": {
@@ -178295,6 +178679,23 @@
 "looked_up": "2026-12-09",
 "not_found": true
 },
+"name:chemstore": {
+"company_name": "CHEMSTORE (UK) LIMITED",
+"company_number": "08626900",
+"company_status": "active",
+"date_of_creation": "2013-07-26",
+"looked_up": "2026-12-16",
+"registered_office": {
+"address_line_1": "Room B102 Trident Business Centre",
+"address_line_2": "89 Bickersteth Road",
+"country": "England",
+"locality": "London",
+"postal_code": "SW17 9SH"
+},
+"sic_codes": [
+"32990"
+]
+},
 "name:chequers contract services": {
 "company_name": "CHEQUERS CONTRACT SERVICES LIMITED",
 "company_number": "05134135",
@@ -189137,6 +189538,23 @@
 "looked_up": "2026-12-03",
 "not_found": true
 },
+"name:fisher scientific u k": {
+"company_name": "FISHER SCIENTIFIC U.K., LIMITED",
+"company_number": "02883961",
+"company_status": "active",
+"date_of_creation": "1993-12-24",
+"looked_up": "2026-12-16",
+"registered_office": {
+"address_line_1": "Bishop Meadow Road",
+"address_line_2": "Loughborough",
+"locality": "Leicestershire",
+"postal_code": "LE11 5RG"
+},
+"sic_codes": [
+"20130",
+"82990"
+]
+},
 "name:fitch learning": {
 "company_name": "FITCH LEARNING LIMITED",
 "company_number": "03928976",
@@ -189873,6 +190291,22 @@
 },
 "sic_codes": [
 "87900"
+]
+},
+"name:fortis trust": {
+"company_name": "FORTIS TRUST",
+"company_number": "08899707",
+"company_status": "active",
+"date_of_creation": "2014-02-18",
+"looked_up": "2026-12-16",
+"registered_office": {
+"address_line_1": "Churchill Avenue",
+"locality": "Chatham",
+"postal_code": "ME5 0LB",
+"region": "Kent"
+},
+"sic_codes": [
+"85590"
 ]
 },
 "name:fortius strategies": {
@@ -216029,6 +216463,26 @@
 "28990"
 ]
 },
+"name:pixel fusion": {
+"company_name": "PIXEL FUSION LTD",
+"company_number": "14585902",
+"company_status": "active",
+"date_of_creation": "2023-01-11",
+"looked_up": "2026-12-16",
+"registered_office": {
+"address_line_1": "Office 10 The Hive",
+"address_line_2": "St James Square",
+"country": "England",
+"locality": "Grimsby",
+"postal_code": "DN31 1EP",
+"region": "N E Lincolnshire"
+},
+"sic_codes": [
+"62012",
+"62020",
+"63110"
+]
+},
 "name:pk taxis": {
 "looked_up": "2026-11-23",
 "not_found": true
@@ -216371,6 +216825,15 @@
 "sic_codes": [
 "68209"
 ]
+},
+"name:plymouth vcse": {
+"company_name": "PLYMOUTH VCSE",
+"company_number": "CE007437",
+"company_status": null,
+"date_of_creation": null,
+"looked_up": "2026-12-16",
+"registered_office": {},
+"sic_codes": []
 },
 "name:pmf products 05476968": {
 "looked_up": "2026-12-01",
@@ -220909,6 +221372,24 @@
 "65120"
 ]
 },
+"name:rivermead inclusive trust": {
+"company_name": "RIVERMEAD INCLUSIVE TRUST",
+"company_number": "09853252",
+"company_status": "active",
+"date_of_creation": "2015-11-03",
+"looked_up": "2026-12-16",
+"registered_office": {
+"address_line_1": "Rivermead Inclusive Trust",
+"address_line_2": "Long Catlis Road",
+"country": "England",
+"locality": "Gillingham",
+"postal_code": "ME8 9TX",
+"region": "Kent"
+},
+"sic_codes": [
+"85590"
+]
+},
 "name:riverside group care support": {
 "looked_up": "2026-12-09",
 "not_found": true
@@ -221687,6 +222168,22 @@
 },
 "sic_codes": [
 "41201"
+]
+},
+"name:rpp architects": {
+"company_name": "RPP ARCHITECTS LIMITED",
+"company_number": "NI017333",
+"company_status": "active",
+"date_of_creation": "1984-03-09",
+"looked_up": "2026-12-16",
+"registered_office": {
+"address_line_1": "155 - 157 Donegall Pass",
+"locality": "Belfast",
+"postal_code": "BT7 1DT",
+"region": "Antrim"
+},
+"sic_codes": [
+"71111"
 ]
 },
 "name:rrr consultancy": {
@@ -223543,6 +224040,22 @@
 },
 "sic_codes": [
 "31090"
+]
+},
+"name:send tech": {
+"company_name": "THE SEND TECH COMPANY LTD",
+"company_number": "16756429",
+"company_status": "active",
+"date_of_creation": "2025-10-01",
+"looked_up": "2026-12-16",
+"registered_office": {
+"address_line_1": "167-169 Great Portland Street",
+"country": "England",
+"locality": "London",
+"postal_code": "W1W 5PF"
+},
+"sic_codes": [
+"85590"
 ]
 },
 "name:sense learning": {
@@ -225546,6 +226059,10 @@
 "sic_codes": [
 "47990"
 ]
+},
+"name:sovereign three pty limted": {
+"looked_up": "2026-12-16",
+"not_found": true
 },
 "name:sp services": {
 "looked_up": "2026-11-23",
@@ -228415,6 +228932,23 @@
 "name:t arran photo": {
 "looked_up": "2026-12-09",
 "not_found": true
+},
+"name:t b contractors": {
+"company_name": "T & B (CONTRACTORS) LIMITED",
+"company_number": "01667869",
+"company_status": "active",
+"date_of_creation": "1982-09-28",
+"looked_up": "2026-12-16",
+"registered_office": {
+"address_line_1": "Riverside House 1 Place Farm",
+"address_line_2": "Wheathampstead",
+"locality": "St. Albans",
+"postal_code": "AL4 8SB",
+"region": "Hertfordshire"
+},
+"sic_codes": [
+"41100"
+]
 },
 "name:t brown group": {
 "company_name": "T BROWN GROUP LIMITED",
@@ -232672,6 +233206,15 @@
 "82990"
 ]
 },
+"name:urban mba": {
+"company_name": "URBAN MBA",
+"company_number": "CE006117",
+"company_status": null,
+"date_of_creation": null,
+"looked_up": "2026-12-16",
+"registered_office": {},
+"sic_codes": []
+},
 "name:urban sympiotics aveo group": {
 "looked_up": "2026-11-23",
 "not_found": true
@@ -233338,6 +233881,23 @@
 },
 "sic_codes": [
 "62020"
+]
+},
+"name:vertical technology": {
+"company_name": "VERTICAL TECHNOLOGY LIMITED",
+"company_number": "02881894",
+"company_status": "active",
+"date_of_creation": "1993-12-17",
+"looked_up": "2026-12-16",
+"registered_office": {
+"address_line_1": "Unit 15 The Wren Centre",
+"address_line_2": "Westbourne Road",
+"locality": "Emsworth",
+"postal_code": "PO10 7SU",
+"region": "Hampshire"
+},
+"sic_codes": [
+"43999"
 ]
 },
 "name:vertu toyota": {
@@ -236814,6 +237374,22 @@
 "sic_codes": [
 "30990",
 "33170"
+]
+},
+"name:za taxis": {
+"company_name": "ZA TAXIS LTD",
+"company_number": "17053262",
+"company_status": "active",
+"date_of_creation": "2026-02-25",
+"looked_up": "2026-12-16",
+"registered_office": {
+"address_line_1": "13 Mervyn Road",
+"country": "England",
+"locality": "Leicester",
+"postal_code": "LE5 5NH"
+},
+"sic_codes": [
+"49320"
 ]
 },
 "name:zaha hadid": {
