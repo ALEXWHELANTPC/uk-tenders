@@ -2189,6 +2189,24 @@
 "43220"
 ]
 },
+"coh:00354883": {
+"company_name": "G4S CASH SOLUTIONS (UK) LIMITED",
+"company_number": "00354883",
+"company_status": "active",
+"date_of_creation": "1939-07-10",
+"looked_up": "2026-12-16",
+"registered_office": {
+"address_line_1": "6th Floor, Chancery House",
+"address_line_2": "St. Nicholas Way",
+"country": "England",
+"locality": "Sutton",
+"postal_code": "SM1 1JB",
+"region": "Surrey"
+},
+"sic_codes": [
+"80100"
+]
+},
 "coh:00359611": {
 "company_name": "CHAS BERGER LIMITED",
 "company_number": "00359611",
@@ -19950,6 +19968,22 @@
 "86101",
 "86220",
 "86900"
+]
+},
+"coh:02135745": {
+"company_name": "VOLKSWAGEN GROUP INSURANCE AND RISK MANAGEMENT SERVICES (UK) LIMITED",
+"company_number": "02135745",
+"company_status": "active",
+"date_of_creation": "1987-05-29",
+"looked_up": "2026-12-16",
+"registered_office": {
+"address_line_1": "Yeomans Drive",
+"address_line_2": "Blakelands",
+"locality": "Milton Keynes",
+"postal_code": "MK14 5AN"
+},
+"sic_codes": [
+"99999"
 ]
 },
 "coh:02135788": {
@@ -42418,6 +42452,24 @@
 },
 "sic_codes": [
 "63990"
+]
+},
+"coh:03718298": {
+"company_name": "SPIRES CONSULTANCY LIMITED",
+"company_number": "03718298",
+"company_status": "active",
+"date_of_creation": "1999-02-23",
+"looked_up": "2026-12-16",
+"registered_office": {
+"address_line_1": "Unit 1 Chancerygate 33 Tallon Road",
+"address_line_2": "Hutton",
+"country": "England",
+"locality": "Brentwood",
+"postal_code": "CM13 1TE",
+"region": "Essex"
+},
+"sic_codes": [
+"14190"
 ]
 },
 "coh:03718828": {
@@ -117306,6 +117358,26 @@
 "82990"
 ]
 },
+"coh:11172223": {
+"company_name": "WATER RESEARCH CENTRE LIMITED",
+"company_number": "11172223",
+"company_status": "active",
+"date_of_creation": "2018-01-26",
+"looked_up": "2026-12-16",
+"registered_office": {
+"address_line_1": "Spring Lodge",
+"address_line_2": "172 Chester Road",
+"country": "England",
+"locality": "Helsby",
+"postal_code": "WA6 0AR",
+"region": "Cheshire"
+},
+"sic_codes": [
+"71129",
+"72190",
+"82990"
+]
+},
 "coh:11180955": {
 "company_name": "RIFT SOCIAL REFORM COMMUNITY INTEREST COMPANY",
 "company_number": "11180955",
@@ -129694,6 +129766,24 @@
 },
 "sic_codes": [
 "77110"
+]
+},
+"coh:12934829": {
+"company_name": "VENTROLLA LIMITED",
+"company_number": "12934829",
+"company_status": "active",
+"date_of_creation": "2020-10-07",
+"looked_up": "2026-12-16",
+"registered_office": {
+"address_line_1": "Unit 2 Crimple Court",
+"address_line_2": "Hornbeam Park",
+"country": "England",
+"locality": "Harrogate",
+"postal_code": "HG2 8PB",
+"region": "North Yorkshire"
+},
+"sic_codes": [
+"43999"
 ]
 },
 "coh:12935411": {
@@ -160494,6 +160584,15 @@
 "registered_office": {},
 "sic_codes": []
 },
+"coh:RC000879": {
+"company_name": "CHARTERED TRADING STANDARDS INSTITUTE",
+"company_number": "RC000879",
+"company_status": "active",
+"date_of_creation": null,
+"looked_up": "2026-12-16",
+"registered_office": {},
+"sic_codes": []
+},
 "coh:RS004634": {
 "company_name": "SIGNALISE CO-OP LIMITED",
 "company_number": "RS004634",
@@ -170856,6 +170955,10 @@
 "35120",
 "35130"
 ]
+},
+"name:a j marine and solar": {
+"looked_up": "2026-12-16",
+"not_found": true
 },
 "name:a j pipeline anglesey": {
 "company_name": "A J PIPELINE (ANGLESEY) LIMITED",
@@ -184287,6 +184390,15 @@
 "looked_up": "2026-11-25",
 "not_found": true
 },
+"name:chartered trading standards institute": {
+"company_name": "CHARTERED TRADING STANDARDS INSTITUTE",
+"company_number": "RC000879",
+"company_status": "active",
+"date_of_creation": null,
+"looked_up": "2026-12-16",
+"registered_office": {},
+"sic_codes": []
+},
 "name:chartered trading standards institute ctsi": {
 "looked_up": "2026-12-11",
 "not_found": true
@@ -187273,6 +187385,10 @@
 },
 "name:craftsman restoration t a restoration services": {
 "looked_up": "2026-11-25",
+"not_found": true
+},
+"name:craigforth consultancy and research": {
+"looked_up": "2026-12-16",
 "not_found": true
 },
 "name:cranfield management development": {
@@ -197543,6 +197659,24 @@
 "84230"
 ]
 },
+"name:g4s cash solutions": {
+"company_name": "G4S CASH SOLUTIONS (UK) LIMITED",
+"company_number": "00354883",
+"company_status": "active",
+"date_of_creation": "1939-07-10",
+"looked_up": "2026-12-16",
+"registered_office": {
+"address_line_1": "6th Floor, Chancery House",
+"address_line_2": "St. Nicholas Way",
+"country": "England",
+"locality": "Sutton",
+"postal_code": "SM1 1JB",
+"region": "Surrey"
+},
+"sic_codes": [
+"80100"
+]
+},
 "name:g4s secure solutions mw": {
 "looked_up": "2026-12-11",
 "not_found": true
@@ -207085,6 +207219,10 @@
 "sic_codes": [
 "47110"
 ]
+},
+"name:jjl groundworks": {
+"looked_up": "2026-12-16",
+"not_found": true
 },
 "name:jjo": {
 "company_name": "JJO LIMITED",
