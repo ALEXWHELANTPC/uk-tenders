@@ -19016,6 +19016,24 @@
 "88990"
 ]
 },
+"coh:02054594": {
+"company_name": "COMPASS-SERVICES TO IMPROVE HEALTH AND WELLBEING",
+"company_number": "02054594",
+"company_status": "active",
+"date_of_creation": "1986-09-11",
+"looked_up": "2026-12-17",
+"registered_office": {
+"address_line_1": "2nd Floor, Marlborough House Second Floor,",
+"address_line_2": "Marlborough House, Westminster Place,",
+"country": "United Kingdom",
+"locality": "York",
+"postal_code": "YO26 6RW",
+"region": "North Yorkshire"
+},
+"sic_codes": [
+"86900"
+]
+},
 "coh:02055814": {
 "company_name": "SYSTEM CONCEPTS LIMITED",
 "company_number": "02055814",
@@ -21505,6 +21523,23 @@
 },
 "sic_codes": [
 "43220"
+]
+},
+"coh:02227962": {
+"company_name": "MATRIX SCM LIMITED",
+"company_number": "02227962",
+"company_status": "active",
+"date_of_creation": "1988-03-07",
+"looked_up": "2026-12-17",
+"registered_office": {
+"address_line_1": "2nd Floor Partis House",
+"address_line_2": "Knowlhill",
+"country": "United Kingdom",
+"locality": "Milton Keynes",
+"postal_code": "MK5 8HJ"
+},
+"sic_codes": [
+"82990"
 ]
 },
 "coh:02228297": {
@@ -24243,6 +24278,26 @@
 "71129"
 ]
 },
+"coh:02455705": {
+"company_name": "UNIVERSITY OF TEESSIDE ENTERPRISES LIMITED",
+"company_number": "02455705",
+"company_status": "dissolved",
+"date_of_creation": "1989-12-28",
+"looked_up": "2026-12-17",
+"registered_office": {
+"address_line_1": "Teesside University",
+"address_line_2": "Borough Road",
+"locality": "Middlesbrough",
+"postal_code": "TS1 3BA",
+"region": "Cleveland"
+},
+"sic_codes": [
+"72190",
+"74909",
+"82990",
+"85310"
+]
+},
 "coh:02462121": {
 "company_name": "RED SCIENTIFIC REPLY LIMITED",
 "company_number": "02462121",
@@ -24277,6 +24332,21 @@
 },
 "sic_codes": [
 "85600"
+]
+},
+"coh:02464270": {
+"company_name": "AVIVA HEALTH UK LIMITED",
+"company_number": "02464270",
+"company_status": "active",
+"date_of_creation": "1990-01-26",
+"looked_up": "2026-12-17",
+"registered_office": {
+"address_line_1": "8 Surrey Street",
+"address_line_2": "Norwich",
+"postal_code": "NR1 3NG"
+},
+"sic_codes": [
+"66110"
 ]
 },
 "coh:02465350": {
@@ -37272,6 +37342,22 @@
 },
 "sic_codes": [
 "71200"
+]
+},
+"coh:03297914": {
+"company_name": "GAMCARE",
+"company_number": "03297914",
+"company_status": "active",
+"date_of_creation": "1996-12-31",
+"looked_up": "2026-12-17",
+"registered_office": {
+"address_line_1": "Unit 751-760 Salisbury House 29 Finsbury Circus",
+"country": "England",
+"locality": "London",
+"postal_code": "EC2M 5SQ"
+},
+"sic_codes": [
+"82990"
 ]
 },
 "coh:03297927": {
@@ -54512,6 +54598,23 @@
 "43910"
 ]
 },
+"coh:04498683": {
+"company_name": "YORK ST JOHN UNIVERSITY",
+"company_number": "04498683",
+"company_status": "active",
+"date_of_creation": "2002-07-30",
+"looked_up": "2026-12-17",
+"registered_office": {
+"address_line_1": "Lord Mayors Walk",
+"address_line_2": "York",
+"locality": "North Yorkshire",
+"postal_code": "YO31 7EX"
+},
+"sic_codes": [
+"85421",
+"85422"
+]
+},
 "coh:04499567": {
 "company_name": "EXPONENTIAL-E LIMITED",
 "company_number": "04499567",
@@ -54683,6 +54786,22 @@
 "sic_codes": [
 "46460",
 "82990"
+]
+},
+"coh:04513692": {
+"company_name": "PARENTPAY LIMITED",
+"company_number": "04513692",
+"company_status": "active",
+"date_of_creation": "2002-08-16",
+"looked_up": "2026-12-17",
+"registered_office": {
+"address_line_1": "11 Kingsley Lodge 13 New Cavendish Street",
+"country": "England",
+"locality": "London",
+"postal_code": "W1G 9UG"
+},
+"sic_codes": [
+"62090"
 ]
 },
 "coh:04516079": {
@@ -68741,6 +68860,24 @@
 "71111"
 ]
 },
+"coh:05819252": {
+"company_name": "COLENA LTD.",
+"company_number": "05819252",
+"company_status": "active",
+"date_of_creation": "2006-05-17",
+"looked_up": "2026-12-17",
+"registered_office": {
+"address_line_1": "Unit 9, Jupiter Court",
+"address_line_2": "Orion Business Park",
+"country": "United Kingdom",
+"locality": "North Shields",
+"postal_code": "NE29 7SE",
+"region": "Tyne And Wear"
+},
+"sic_codes": [
+"47990"
+]
+},
 "coh:05829287": {
 "company_name": "11 KBW LIMITED",
 "company_number": "05829287",
@@ -72525,6 +72662,25 @@
 "78200"
 ]
 },
+"coh:06293129": {
+"company_name": "FAMILY FUND TRADING LIMITED",
+"company_number": "06293129",
+"company_status": "active",
+"date_of_creation": "2007-06-26",
+"looked_up": "2026-12-17",
+"registered_office": {
+"address_line_1": "Unit 3, Alpha Court Monks Cross Drive",
+"address_line_2": "Huntington",
+"country": "England",
+"locality": "York",
+"postal_code": "YO32 9WN"
+},
+"sic_codes": [
+"47190",
+"82990",
+"86900"
+]
+},
 "coh:06294877": {
 "company_name": "ABCA SYSTEMS LIMITED",
 "company_number": "06294877",
@@ -72768,6 +72924,23 @@
 "postal_code": "M4 4FB"
 },
 "sic_codes": [
+"86900"
+]
+},
+"coh:06317215": {
+"company_name": "AGFA HEALTHCARE UK LIMITED",
+"company_number": "06317215",
+"company_status": "active",
+"date_of_creation": "2007-07-18",
+"looked_up": "2026-12-17",
+"registered_office": {
+"address_line_1": "515 Coldhams Lane",
+"country": "England",
+"locality": "Cambridge",
+"postal_code": "CB1 3JS"
+},
+"sic_codes": [
+"62090",
 "86900"
 ]
 },
@@ -78574,6 +78747,24 @@
 "32990"
 ]
 },
+"coh:06838218": {
+"company_name": "VIAMASTER TRAINING LTD",
+"company_number": "06838218",
+"company_status": "active",
+"date_of_creation": "2009-03-05",
+"looked_up": "2026-12-17",
+"registered_office": {
+"address_line_1": "Viamaster Training Ltd Viamaster Training Ltd",
+"address_line_2": "Altofts Lane",
+"country": "United Kingdom",
+"locality": "Castleford",
+"postal_code": "WF10 5PZ",
+"region": "West Yorkshire"
+},
+"sic_codes": [
+"52290"
+]
+},
 "coh:06841310": {
 "company_name": "THE CURRICULUM FOUNDATION",
 "company_number": "06841310",
@@ -82570,6 +82761,23 @@
 "86101"
 ]
 },
+"coh:07190611": {
+"company_name": "BREAS MEDICAL LIMITED",
+"company_number": "07190611",
+"company_status": "active",
+"date_of_creation": "2010-03-16",
+"looked_up": "2026-12-17",
+"registered_office": {
+"address_line_1": "Barclays Bank Chambers",
+"address_line_2": "Bridge Street",
+"locality": "Stratford-Upon-Avon",
+"postal_code": "CV37 6AH",
+"region": "Warwickshire"
+},
+"sic_codes": [
+"32500"
+]
+},
 "coh:07193028": {
 "company_name": "CODIANCE LIMITED",
 "company_number": "07193028",
@@ -85367,6 +85575,22 @@
 "86900"
 ]
 },
+"coh:07462517": {
+"company_name": "OUTDO MEDIA GROUP LIMITED",
+"company_number": "07462517",
+"company_status": "active",
+"date_of_creation": "2010-12-07",
+"looked_up": "2026-12-17",
+"registered_office": {
+"address_line_1": "5a Clare Road",
+"country": "England",
+"locality": "Halifax",
+"postal_code": "HX1 2HX"
+},
+"sic_codes": [
+"73110"
+]
+},
 "coh:07463003": {
 "company_name": "ALTAIR CONSULTANCY AND ADVISORY SERVICES LIMITED",
 "company_number": "07463003",
@@ -86644,6 +86868,24 @@
 },
 "sic_codes": [
 "82990"
+]
+},
+"coh:07578366": {
+"company_name": "WORKBUZZ ANALYTICS LTD",
+"company_number": "07578366",
+"company_status": "active",
+"date_of_creation": "2011-03-25",
+"looked_up": "2026-12-17",
+"registered_office": {
+"address_line_1": "2nd Floor Medway Bridge House",
+"address_line_2": "1 - 8 Fairmeadow",
+"country": "England",
+"locality": "Maidstone",
+"postal_code": "ME14 1JP",
+"region": "Kent"
+},
+"sic_codes": [
+"46180"
 ]
 },
 "coh:07578432": {
@@ -89473,6 +89715,24 @@
 },
 "sic_codes": [
 "72200"
+]
+},
+"coh:07855491": {
+"company_name": "LIGHTHOUSE (TRAINING AND DEVELOPMENT) LTD",
+"company_number": "07855491",
+"company_status": "active",
+"date_of_creation": "2011-11-21",
+"looked_up": "2026-12-17",
+"registered_office": {
+"address_line_1": "Unit 10 Station Road",
+"address_line_2": "Melton",
+"country": "England",
+"locality": "Woodbridge",
+"postal_code": "IP12 1QT",
+"region": "Suffolk"
+},
+"sic_codes": [
+"70229"
 ]
 },
 "coh:07860312": {
@@ -92765,6 +93025,24 @@
 },
 "sic_codes": [
 "75000"
+]
+},
+"coh:08226390": {
+"company_name": "CAREER DEVELOPMENT INSTITUTE",
+"company_number": "08226390",
+"company_status": "active",
+"date_of_creation": "2012-09-24",
+"looked_up": "2026-12-17",
+"registered_office": {
+"address_line_1": "Copthall House",
+"address_line_2": "1 New Road",
+"country": "United Kingdom",
+"locality": "Stourbridge",
+"postal_code": "DY8 1PH",
+"region": "West Midlands"
+},
+"sic_codes": [
+"94120"
 ]
 },
 "coh:08229264": {
@@ -111585,6 +111863,23 @@
 "02100"
 ]
 },
+"coh:10407335": {
+"company_name": "GENERATION DIGITAL LIMITED",
+"company_number": "10407335",
+"company_status": "active",
+"date_of_creation": "2016-10-03",
+"looked_up": "2026-12-17",
+"registered_office": {
+"address_line_1": "Hilden Park Accountants Tonbridge Road",
+"address_line_2": "Hildenborough",
+"country": "England",
+"locality": "Tonbridge",
+"postal_code": "TN11 9BH"
+},
+"sic_codes": [
+"62020"
+]
+},
 "coh:10407730": {
 "company_name": "PRIMED TALENT LIMITED",
 "company_number": "10407730",
@@ -121857,6 +122152,23 @@
 "41100"
 ]
 },
+"coh:11717417": {
+"company_name": "HUBSPOT UK HOLDINGS LIMITED",
+"company_number": "11717417",
+"company_status": "active",
+"date_of_creation": "2018-12-07",
+"looked_up": "2026-12-17",
+"registered_office": {
+"address_line_1": "3rd Floor 1 Ashley Road",
+"country": "United Kingdom",
+"locality": "Altrincham",
+"postal_code": "WA14 2DT",
+"region": "Cheshire"
+},
+"sic_codes": [
+"58290"
+]
+},
 "coh:11721414": {
 "company_name": "HICO LTD.",
 "company_number": "11721414",
@@ -125914,6 +126226,22 @@
 "73200"
 ]
 },
+"coh:12302924": {
+"company_name": "EDUCATION TRAINING GROUP LIMITED",
+"company_number": "12302924",
+"company_status": "active",
+"date_of_creation": "2019-11-07",
+"looked_up": "2026-12-17",
+"registered_office": {
+"address_line_1": "340 The Crescent",
+"country": "England",
+"locality": "Colchester",
+"postal_code": "CO4 9AD"
+},
+"sic_codes": [
+"85600"
+]
+},
 "coh:12304859": {
 "company_name": "MEDICAL EMERGENCY SOLUTIONS LIMITED",
 "company_number": "12304859",
@@ -129420,6 +129748,23 @@
 },
 "sic_codes": [
 "71129"
+]
+},
+"coh:12801183": {
+"company_name": "LCN CONTRACT & HIRE LTD",
+"company_number": "12801183",
+"company_status": "active",
+"date_of_creation": "2020-08-10",
+"looked_up": "2026-12-17",
+"registered_office": {
+"address_line_1": "21-23 Clasketgate",
+"country": "United Kingdom",
+"locality": "Lincoln",
+"postal_code": "LN2 1JJ",
+"region": "Lincolnshire"
+},
+"sic_codes": [
+"49320"
 ]
 },
 "coh:12806965": {
@@ -160661,6 +161006,20 @@
 },
 "sic_codes": []
 },
+"coh:OC459365": {
+"company_name": "QUINTIC LLP",
+"company_number": "OC459365",
+"company_status": "active",
+"date_of_creation": "2026-01-12",
+"looked_up": "2026-12-17",
+"registered_office": {
+"address_line_1": "73 Cornhill",
+"country": "United Kingdom",
+"locality": "London",
+"postal_code": "EC3V 3QQ"
+},
+"sic_codes": []
+},
 "coh:OE029279": {
 "company_name": "PRIMACY HEALTHCARE 21 LIMITED",
 "company_number": "OE029279",
@@ -165271,6 +165630,23 @@
 "42990"
 ]
 },
+"coh:SC253093": {
+"company_name": "BIGGAR ECONOMICS LIMITED",
+"company_number": "SC253093",
+"company_status": "active",
+"date_of_creation": "2003-07-22",
+"looked_up": "2026-12-17",
+"registered_office": {
+"address_line_1": "67 Shandwick Place",
+"address_line_2": "Shandwick House (2f1)",
+"country": "Scotland",
+"locality": "Edinburgh",
+"postal_code": "EH2 4SD"
+},
+"sic_codes": [
+"74909"
+]
+},
 "coh:SC253590": {
 "company_name": "CAMSCAFF LTD.",
 "company_number": "SC253590",
@@ -166421,6 +166797,22 @@
 "09100",
 "50200",
 "82990"
+]
+},
+"coh:SC333170": {
+"company_name": "AARDVARK CONTRACTING LIMITED",
+"company_number": "SC333170",
+"company_status": "active",
+"date_of_creation": "2007-10-31",
+"looked_up": "2026-12-17",
+"registered_office": {
+"address_line_1": "Whitebog Farm",
+"address_line_2": "Fortrose",
+"locality": "Ross-Shire",
+"postal_code": "IV10 8SW"
+},
+"sic_codes": [
+"43999"
 ]
 },
 "coh:SC333425": {
@@ -171340,6 +171732,10 @@
 "looked_up": "2026-12-09",
 "not_found": true
 },
+"name:a algeo": {
+"looked_up": "2026-12-17",
+"not_found": true
+},
 "name:a b taxis boston": {
 "looked_up": "2026-12-04",
 "not_found": true
@@ -171670,6 +172066,22 @@
 },
 "sic_codes": [
 "43910"
+]
+},
+"name:aardvark contracting": {
+"company_name": "AARDVARK CONTRACTING LIMITED",
+"company_number": "SC333170",
+"company_status": "active",
+"date_of_creation": "2007-10-31",
+"looked_up": "2026-12-17",
+"registered_office": {
+"address_line_1": "Whitebog Farm",
+"address_line_2": "Fortrose",
+"locality": "Ross-Shire",
+"postal_code": "IV10 8SW"
+},
+"sic_codes": [
+"43999"
 ]
 },
 "name:aaron dean engineering": {
@@ -177863,6 +178275,10 @@
 "93199"
 ]
 },
+"name:azoom taxi": {
+"looked_up": "2026-12-17",
+"not_found": true
+},
 "name:azoom taxis": {
 "looked_up": "2026-11-23",
 "not_found": true
@@ -179602,6 +180018,23 @@
 "38120",
 "38210",
 "38220"
+]
+},
+"name:biggar economics": {
+"company_name": "BIGGAR ECONOMICS LIMITED",
+"company_number": "SC253093",
+"company_status": "active",
+"date_of_creation": "2003-07-22",
+"looked_up": "2026-12-17",
+"registered_office": {
+"address_line_1": "67 Shandwick Place",
+"address_line_2": "Shandwick House (2f1)",
+"country": "Scotland",
+"locality": "Edinburgh",
+"postal_code": "EH2 4SD"
+},
+"sic_codes": [
+"74909"
 ]
 },
 "name:billigence europe": {
@@ -183320,6 +183753,24 @@
 "87300"
 ]
 },
+"name:career development institute": {
+"company_name": "CAREER DEVELOPMENT INSTITUTE",
+"company_number": "08226390",
+"company_status": "active",
+"date_of_creation": "2012-09-24",
+"looked_up": "2026-12-17",
+"registered_office": {
+"address_line_1": "Copthall House",
+"address_line_2": "1 New Road",
+"country": "United Kingdom",
+"locality": "Stourbridge",
+"postal_code": "DY8 1PH",
+"region": "West Midlands"
+},
+"sic_codes": [
+"94120"
+]
+},
 "name:career group courses": {
 "company_name": "CAREER GROUP COURSES LIMITED",
 "company_number": "10897129",
@@ -186679,6 +187130,24 @@
 },
 "sic_codes": [
 "08930"
+]
+},
+"name:compass services to improve health and wellbeing": {
+"company_name": "COMPASS-SERVICES TO IMPROVE HEALTH AND WELLBEING",
+"company_number": "02054594",
+"company_status": "active",
+"date_of_creation": "1986-09-11",
+"looked_up": "2026-12-17",
+"registered_office": {
+"address_line_1": "2nd Floor, Marlborough House Second Floor,",
+"address_line_2": "Marlborough House, Westminster Place,",
+"country": "United Kingdom",
+"locality": "York",
+"postal_code": "YO26 6RW",
+"region": "North Yorkshire"
+},
+"sic_codes": [
+"86900"
 ]
 },
 "name:compleo health": {
@@ -197686,6 +198155,10 @@
 "86220"
 ]
 },
+"name:frimley health nhs foundation trust": {
+"looked_up": "2026-12-17",
+"not_found": true
+},
 "name:frobishers wigs": {
 "company_name": "FROBISHERS WIGS LTD",
 "company_number": "07378511",
@@ -198879,6 +199352,23 @@
 },
 "sic_codes": [
 "49320"
+]
+},
+"name:generation digital": {
+"company_name": "GENERATION DIGITAL LIMITED",
+"company_number": "10407335",
+"company_status": "active",
+"date_of_creation": "2016-10-03",
+"looked_up": "2026-12-17",
+"registered_office": {
+"address_line_1": "Hilden Park Accountants Tonbridge Road",
+"address_line_2": "Hildenborough",
+"country": "England",
+"locality": "Tonbridge",
+"postal_code": "TN11 9BH"
+},
+"sic_codes": [
+"62020"
 ]
 },
 "name:genesis marketing events": {
@@ -213818,6 +214308,23 @@
 "looked_up": "2026-12-03",
 "not_found": true
 },
+"name:matrix scm": {
+"company_name": "MATRIX SCM LIMITED",
+"company_number": "02227962",
+"company_status": "active",
+"date_of_creation": "1988-03-07",
+"looked_up": "2026-12-17",
+"registered_office": {
+"address_line_1": "2nd Floor Partis House",
+"address_line_2": "Knowlhill",
+"country": "United Kingdom",
+"locality": "Milton Keynes",
+"postal_code": "MK5 8HJ"
+},
+"sic_codes": [
+"82990"
+]
+},
 "name:matthew algie": {
 "company_name": "MATTHEW ALGIE & COMPANY LIMITED",
 "company_number": "SC028433",
@@ -222086,6 +222593,22 @@
 },
 "sic_codes": [
 "74902"
+]
+},
+"name:parentpay": {
+"company_name": "PARENTPAY LIMITED",
+"company_number": "04513692",
+"company_status": "active",
+"date_of_creation": "2002-08-16",
+"looked_up": "2026-12-17",
+"registered_office": {
+"address_line_1": "11 Kingsley Lodge 13 New Cavendish Street",
+"country": "England",
+"locality": "London",
+"postal_code": "W1G 9UG"
+},
+"sic_codes": [
+"62090"
 ]
 },
 "name:parity computers": {
@@ -241809,6 +242332,24 @@
 "name:vialto partners australia 2 pty": {
 "looked_up": "2026-12-01",
 "not_found": true
+},
+"name:viamaster training": {
+"company_name": "VIAMASTER TRAINING LTD",
+"company_number": "06838218",
+"company_status": "active",
+"date_of_creation": "2009-03-05",
+"looked_up": "2026-12-17",
+"registered_office": {
+"address_line_1": "Viamaster Training Ltd Viamaster Training Ltd",
+"address_line_2": "Altofts Lane",
+"country": "United Kingdom",
+"locality": "Castleford",
+"postal_code": "WF10 5PZ",
+"region": "West Yorkshire"
+},
+"sic_codes": [
+"52290"
+]
 },
 "name:vic tec sia": {
 "looked_up": "2026-12-14",
