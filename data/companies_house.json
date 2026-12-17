@@ -19622,6 +19622,23 @@
 "28110"
 ]
 },
+"coh:02114287": {
+"company_name": "EXPERIS LIMITED",
+"company_number": "02114287",
+"company_status": "active",
+"date_of_creation": "1987-03-23",
+"looked_up": "2026-12-17",
+"registered_office": {
+"address_line_1": "Capital Court",
+"address_line_2": "30 Windsor Street",
+"country": "England",
+"locality": "Uxbridge",
+"postal_code": "UB8 1AB"
+},
+"sic_codes": [
+"78200"
+]
+},
 "coh:02114954": {
 "company_name": "COMPASS CONTRACT SERVICES (U.K.) LIMITED",
 "company_number": "02114954",
@@ -34710,6 +34727,25 @@
 "74909"
 ]
 },
+"coh:03142447": {
+"company_name": "MIDDLESBROUGH FOOTBALL CLUB FOUNDATION",
+"company_number": "03142447",
+"company_status": "active",
+"date_of_creation": "1995-12-29",
+"looked_up": "2026-12-17",
+"registered_office": {
+"address_line_1": "Brignell Road",
+"address_line_2": "Riverside Park Industrial Estate",
+"locality": "Middlesbrough",
+"postal_code": "TS2 1PS"
+},
+"sic_codes": [
+"85510",
+"86900",
+"93110",
+"93199"
+]
+},
 "coh:03144924": {
 "company_name": "TRYCARE LIMITED",
 "company_number": "03144924",
@@ -44993,6 +45029,24 @@
 "82990"
 ]
 },
+"coh:03891219": {
+"company_name": "HILLSIDE ELECTRICAL (SOUTHERN) LIMITED",
+"company_number": "03891219",
+"company_status": "active",
+"date_of_creation": "1999-12-09",
+"looked_up": "2026-12-17",
+"registered_office": {
+"address_line_1": "Unit 5a The Tanneries East Street",
+"address_line_2": "Titchfield",
+"country": "England",
+"locality": "Fareham",
+"postal_code": "PO14 4AR",
+"region": "Hampshire"
+},
+"sic_codes": [
+"43210"
+]
+},
 "coh:03892289": {
 "company_name": "CONTENUR (UK) LIMITED",
 "company_number": "03892289",
@@ -47256,6 +47310,24 @@
 },
 "sic_codes": [
 "43991"
+]
+},
+"coh:04040804": {
+"company_name": "EXPLORE 2050 MANUFACTURING LIMITED",
+"company_number": "04040804",
+"company_status": "active",
+"date_of_creation": "2000-07-26",
+"looked_up": "2026-12-17",
+"registered_office": {
+"address_line_1": "Bridge Place Anchor Boulevard",
+"address_line_2": "Admirals Park Crossways",
+"locality": "Dartford",
+"postal_code": "DA2 6SN",
+"region": "Kent"
+},
+"sic_codes": [
+"23610",
+"41201"
 ]
 },
 "coh:04041477": {
@@ -59648,6 +59720,23 @@
 "68100"
 ]
 },
+"coh:04912562": {
+"company_name": "MAGENTA LIVING",
+"company_number": "04912562",
+"company_status": "active",
+"date_of_creation": "2003-09-26",
+"looked_up": "2026-12-17",
+"registered_office": {
+"address_line_1": "Partnership Building",
+"address_line_2": "Hamilton Street",
+"locality": "Birkenhead",
+"postal_code": "CH41 5AA",
+"region": "Merseyside"
+},
+"sic_codes": [
+"68201"
+]
+},
 "coh:04912774": {
 "company_name": "POWER ON CONNECTIONS LTD",
 "company_number": "04912774",
@@ -60551,6 +60640,24 @@
 "69102"
 ]
 },
+"coh:05014538": {
+"company_name": "BLUE SCREEN IT LIMITED",
+"company_number": "05014538",
+"company_status": "active",
+"date_of_creation": "2004-01-13",
+"looked_up": "2026-12-17",
+"registered_office": {
+"address_line_1": "Ground Floor Centenary House",
+"address_line_2": "Peninsula Park, Rydon Lane",
+"country": "United Kingdom",
+"locality": "Exeter",
+"postal_code": "EX2 7XE"
+},
+"sic_codes": [
+"62020",
+"62090"
+]
+},
 "coh:05019306": {
 "company_name": "KAYAKOJACKO LIMITED",
 "company_number": "05019306",
@@ -60633,6 +60740,23 @@
 },
 "sic_codes": [
 "47990"
+]
+},
+"coh:05025194": {
+"company_name": "SKERN LODGE LIMITED",
+"company_number": "05025194",
+"company_status": "active",
+"date_of_creation": "2004-01-26",
+"looked_up": "2026-12-17",
+"registered_office": {
+"address_line_1": "35 Churchill Park",
+"address_line_2": "Colwick Business Estate",
+"country": "United Kingdom",
+"locality": "Nottingham",
+"postal_code": "NG4 2HF"
+},
+"sic_codes": [
+"93199"
 ]
 },
 "coh:05025213": {
@@ -85170,6 +85294,24 @@
 },
 "sic_codes": [
 "86900"
+]
+},
+"coh:07465523": {
+"company_name": "SOUTH WEST ASSOCIATION OF TRAINING PROVIDERS LIMITED",
+"company_number": "07465523",
+"company_status": "active",
+"date_of_creation": "2010-12-09",
+"looked_up": "2026-12-17",
+"registered_office": {
+"address_line_1": "Goodwood House",
+"address_line_2": "Blackbrook Park Avenue",
+"country": "United Kingdom",
+"locality": "Taunton",
+"postal_code": "TA1 2PX",
+"region": "Somerset"
+},
+"sic_codes": [
+"85410"
 ]
 },
 "coh:07467640": {
@@ -113579,6 +113721,22 @@
 },
 "sic_codes": [
 "74909"
+]
+},
+"coh:10703888": {
+"company_name": "BATE & HOLLAND FUNERAL SERVICES LIMITED",
+"company_number": "10703888",
+"company_status": "active",
+"date_of_creation": "2017-04-03",
+"looked_up": "2026-12-17",
+"registered_office": {
+"address_line_1": "2 Prescot Road",
+"country": "England",
+"locality": "St. Helens",
+"postal_code": "WA10 3UB"
+},
+"sic_codes": [
+"96030"
 ]
 },
 "coh:10704573": {
@@ -147621,6 +147779,24 @@
 "42110"
 ]
 },
+"coh:16229297": {
+"company_name": "EVERYTHING ULTRASOUND LIMITED",
+"company_number": "16229297",
+"company_status": "active",
+"date_of_creation": "2025-02-04",
+"looked_up": "2026-12-17",
+"registered_office": {
+"address_line_1": "19 Cromfield",
+"address_line_2": "Aughton",
+"country": "United Kingdom",
+"locality": "Ormskirk",
+"postal_code": "L39 5AB",
+"region": "Lancashire"
+},
+"sic_codes": [
+"86900"
+]
+},
 "coh:16231176": {
 "company_name": "ENDGRAIN CNC LIMITED",
 "company_number": "16231176",
@@ -178103,6 +178279,22 @@
 "73200"
 ]
 },
+"name:bate holland funeral services": {
+"company_name": "BATE & HOLLAND FUNERAL SERVICES LIMITED",
+"company_number": "10703888",
+"company_status": "active",
+"date_of_creation": "2017-04-03",
+"looked_up": "2026-12-17",
+"registered_office": {
+"address_line_1": "2 Prescot Road",
+"country": "England",
+"locality": "St. Helens",
+"postal_code": "WA10 3UB"
+},
+"sic_codes": [
+"96030"
+]
+},
 "name:bates office services": {
 "company_name": "BATES OFFICE SERVICES LTD",
 "company_number": "03352929",
@@ -184980,6 +185172,10 @@
 "looked_up": "2026-11-23",
 "not_found": true
 },
+"name:city college plymouth": {
+"looked_up": "2026-12-17",
+"not_found": true
+},
 "name:city electrical factors": {
 "company_name": "CITY ELECTRICAL FACTORS LIMITED",
 "company_number": "00336408",
@@ -187228,6 +187424,10 @@
 },
 "name:counselling and family centre": {
 "looked_up": "2026-12-14",
+"not_found": true
+},
+"name:countess of chester hospital nhs foundation trust": {
+"looked_up": "2026-12-17",
 "not_found": true
 },
 "name:countryside services": {
@@ -194271,6 +194471,24 @@
 "looked_up": "2026-12-11",
 "not_found": true
 },
+"name:everything ultrasound": {
+"company_name": "EVERYTHING ULTRASOUND LIMITED",
+"company_number": "16229297",
+"company_status": "active",
+"date_of_creation": "2025-02-04",
+"looked_up": "2026-12-17",
+"registered_office": {
+"address_line_1": "19 Cromfield",
+"address_line_2": "Aughton",
+"country": "United Kingdom",
+"locality": "Ormskirk",
+"postal_code": "L39 5AB",
+"region": "Lancashire"
+},
+"sic_codes": [
+"86900"
+]
+},
 "name:evident europe gmbh": {
 "company_name": "EVIDENT EUROPE GMBH",
 "company_number": "FC039030",
@@ -194515,6 +194733,10 @@
 "sic_codes": [
 "84250"
 ]
+},
+"name:exeter and north devon colleges group": {
+"looked_up": "2026-12-17",
+"not_found": true
 },
 "name:exi group holdings": {
 "company_name": "EXI GROUP HOLDINGS LIMITED",
@@ -218697,6 +218919,10 @@
 "33190"
 ]
 },
+"name:north east regional employers organisation": {
+"looked_up": "2026-12-17",
+"not_found": true
+},
 "name:north east truck van": {
 "company_name": "NORTH EAST TRUCK & VAN LIMITED",
 "company_number": "02786349",
@@ -232832,6 +233058,10 @@
 },
 "name:south cave tractors 05668085": {
 "looked_up": "2026-12-14",
+"not_found": true
+},
+"name:south devon college": {
+"looked_up": "2026-12-17",
 "not_found": true
 },
 "name:south east london mind": {
