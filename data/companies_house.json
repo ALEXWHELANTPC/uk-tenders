@@ -80110,6 +80110,24 @@
 "43390"
 ]
 },
+"coh:06720110": {
+"company_name": "ISLAND CHOICES LTD",
+"company_number": "06720110",
+"company_status": "active",
+"date_of_creation": "2008-10-09",
+"looked_up": "2026-12-17",
+"registered_office": {
+"address_line_1": "East Quay",
+"address_line_2": "Kite Hill",
+"country": "United Kingdom",
+"locality": "Wootton Bridge",
+"postal_code": "PO33 4LA",
+"region": "Isle Of Wight"
+},
+"sic_codes": [
+"87900"
+]
+},
 "coh:06721648": {
 "company_name": "INNOVATE HEALTHCARE LIMITED",
 "company_number": "06721648",
@@ -84304,7 +84322,7 @@
 "company_number": "07069072",
 "company_status": "active",
 "date_of_creation": "2009-11-06",
-"looked_up": "2026-11-23",
+"looked_up": "2026-12-17",
 "registered_office": {
 "address_line_1": "Suites 1 & 2 Jarman House",
 "country": "England",
@@ -171860,6 +171878,22 @@
 "43210"
 ]
 },
+"coh:SC266140": {
+"company_name": "SPORTEX GROUP LIMITED",
+"company_number": "SC266140",
+"company_status": "active",
+"date_of_creation": "2004-04-07",
+"looked_up": "2026-12-17",
+"registered_office": {
+"address_line_1": "13-17 Abbotsinch Road",
+"country": "Scotland",
+"locality": "Grangemouth",
+"postal_code": "FK3 9UX"
+},
+"sic_codes": [
+"81300"
+]
+},
 "coh:SC267310": {
 "company_name": "HAYDOCK MUSIC LIMITED",
 "company_number": "SC267310",
@@ -176727,6 +176761,26 @@
 "postal_code": "G74 5QD"
 },
 "sic_codes": [
+"70229"
+]
+},
+"coh:SC735148": {
+"company_name": "FEYNIC TECHNOLOGY LTD",
+"company_number": "SC735148",
+"company_status": "active",
+"date_of_creation": "2022-06-10",
+"looked_up": "2026-12-17",
+"registered_office": {
+"address_line_1": "C/O Cloch Solicitors",
+"address_line_2": "94 Hope Street",
+"country": "Scotland",
+"locality": "Glasgow",
+"postal_code": "G2 6PH"
+},
+"sic_codes": [
+"62020",
+"62090",
+"64303",
 "70229"
 ]
 },
@@ -202993,6 +203047,26 @@
 "looked_up": "2026-11-23",
 "not_found": true
 },
+"name:feynic technology": {
+"company_name": "FEYNIC TECHNOLOGY LTD",
+"company_number": "SC735148",
+"company_status": "active",
+"date_of_creation": "2022-06-10",
+"looked_up": "2026-12-17",
+"registered_office": {
+"address_line_1": "C/O Cloch Solicitors",
+"address_line_2": "94 Hope Street",
+"country": "Scotland",
+"locality": "Glasgow",
+"postal_code": "G2 6PH"
+},
+"sic_codes": [
+"62020",
+"62090",
+"64303",
+"70229"
+]
+},
 "name:fidelity energy": {
 "company_name": "FIDELITY ENERGY LIMITED",
 "company_number": "09258334",
@@ -213919,6 +213993,24 @@
 "sic_codes": [
 "62012",
 "62020"
+]
+},
+"name:island choices": {
+"company_name": "ISLAND CHOICES LTD",
+"company_number": "06720110",
+"company_status": "active",
+"date_of_creation": "2008-10-09",
+"looked_up": "2026-12-17",
+"registered_office": {
+"address_line_1": "East Quay",
+"address_line_2": "Kite Hill",
+"country": "United Kingdom",
+"locality": "Wootton Bridge",
+"postal_code": "PO33 4LA",
+"region": "Isle Of Wight"
+},
+"sic_codes": [
+"87900"
 ]
 },
 "name:it drone and software services": {
@@ -242081,6 +242173,22 @@
 "looked_up": "2026-11-23",
 "not_found": true
 },
+"name:sportex group": {
+"company_name": "SPORTEX GROUP LIMITED",
+"company_number": "SC266140",
+"company_status": "active",
+"date_of_creation": "2004-04-07",
+"looked_up": "2026-12-17",
+"registered_office": {
+"address_line_1": "13-17 Abbotsinch Road",
+"country": "Scotland",
+"locality": "Grangemouth",
+"postal_code": "FK3 9UX"
+},
+"sic_codes": [
+"81300"
+]
+},
 "name:sports leisure management": {
 "looked_up": "2026-12-09",
 "not_found": true
@@ -245142,6 +245250,22 @@
 "sic_codes": [
 "78109",
 "78200"
+]
+},
+"name:team safety services": {
+"company_name": "TEAM SAFETY SERVICES LIMITED",
+"company_number": "07069072",
+"company_status": "active",
+"date_of_creation": "2009-11-06",
+"looked_up": "2026-12-17",
+"registered_office": {
+"address_line_1": "Suites 1 & 2 Jarman House",
+"country": "England",
+"locality": "Redbourn",
+"postal_code": "AL3 7LN"
+},
+"sic_codes": [
+"82990"
 ]
 },
 "name:teamkinetic": {
