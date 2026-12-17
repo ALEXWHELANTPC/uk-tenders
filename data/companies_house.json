@@ -58388,6 +58388,23 @@
 "70229"
 ]
 },
+"coh:04801836": {
+"company_name": "FISCAL TECHNOLOGIES LTD.",
+"company_number": "04801836",
+"company_status": "active",
+"date_of_creation": "2003-06-17",
+"looked_up": "2026-12-17",
+"registered_office": {
+"address_line_1": "448 Basingstoke Road",
+"country": "United Kingdom",
+"locality": "Reading",
+"postal_code": "RG2 0LP",
+"region": "Berkshire"
+},
+"sic_codes": [
+"62012"
+]
+},
 "coh:04802074": {
 "company_name": "C & S CLEANERS LIMITED",
 "company_number": "04802074",
@@ -75924,6 +75941,24 @@
 },
 "sic_codes": [
 "86900"
+]
+},
+"coh:06643776": {
+"company_name": "A.D. SYSTEMS (UK) LTD",
+"company_number": "06643776",
+"company_status": "active",
+"date_of_creation": "2008-07-11",
+"looked_up": "2026-12-17",
+"registered_office": {
+"address_line_1": "Bomber Command Unit 14 Squires Gate Business Park",
+"address_line_2": "Squires Gate Lane",
+"country": "England",
+"locality": "Blackpool",
+"postal_code": "FY4 3RN"
+},
+"sic_codes": [
+"33130",
+"33140"
 ]
 },
 "coh:06644146": {
@@ -189371,6 +189406,10 @@
 "looked_up": "2026-12-15",
 "not_found": true
 },
+"name:deep foundation": {
+"looked_up": "2026-12-17",
+"not_found": true
+},
 "name:deep mine sas harmattan ai": {
 "looked_up": "2026-12-14",
 "not_found": true
@@ -195685,6 +195724,23 @@
 "name:fis capital markets us": {
 "looked_up": "2026-12-09",
 "not_found": true
+},
+"name:fiscal technologies": {
+"company_name": "FISCAL TECHNOLOGIES LTD.",
+"company_number": "04801836",
+"company_status": "active",
+"date_of_creation": "2003-06-17",
+"looked_up": "2026-12-17",
+"registered_office": {
+"address_line_1": "448 Basingstoke Road",
+"country": "United Kingdom",
+"locality": "Reading",
+"postal_code": "RG2 0LP",
+"region": "Berkshire"
+},
+"sic_codes": [
+"62012"
+]
 },
 "name:fisher paykel healthcare": {
 "company_name": "FISHER & PAYKEL HEALTHCARE LIMITED",
