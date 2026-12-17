@@ -8691,7 +8691,7 @@
 "company_number": "01068186",
 "company_status": "active",
 "date_of_creation": "1972-08-29",
-"looked_up": "2026-12-15",
+"looked_up": "2026-12-17",
 "registered_office": {
 "address_line_1": "34 Wharf Road",
 "country": "England",
@@ -34585,6 +34585,25 @@
 "82990"
 ]
 },
+"coh:03131863": {
+"company_name": "TEND TRAINING LTD",
+"company_number": "03131863",
+"company_status": "active",
+"date_of_creation": "1995-11-29",
+"looked_up": "2026-12-17",
+"registered_office": {
+"address_line_1": "Floor 5 156 Great Charles Street",
+"address_line_2": "Queensway",
+"country": "United Kingdom",
+"locality": "Birmingham",
+"postal_code": "B3 3HN"
+},
+"sic_codes": [
+"85320",
+"85410",
+"85590"
+]
+},
 "coh:03132937": {
 "company_name": "KAEFER LIMITED",
 "company_number": "03132937",
@@ -35972,6 +35991,24 @@
 },
 "sic_codes": [
 "86900"
+]
+},
+"coh:03203844": {
+"company_name": "DE HAVILLAND FABRICATION & WELDING LIMITED",
+"company_number": "03203844",
+"company_status": "active",
+"date_of_creation": "1996-05-24",
+"looked_up": "2026-12-17",
+"registered_office": {
+"address_line_1": "Lawrence Land Quarhouse Lane",
+"address_line_2": "Brimscombe",
+"country": "United Kingdom",
+"locality": "Stroud",
+"postal_code": "GL5 2RR",
+"region": "Gloucestershire"
+},
+"sic_codes": [
+"25990"
 ]
 },
 "coh:03206088": {
@@ -41477,6 +41514,23 @@
 "78200"
 ]
 },
+"coh:03644452": {
+"company_name": "SABIO LTD",
+"company_number": "03644452",
+"company_status": "active",
+"date_of_creation": "1998-10-05",
+"looked_up": "2026-12-17",
+"registered_office": {
+"address_line_1": "12th Floor, Blue Fin Building",
+"address_line_2": "110 Southwark Street",
+"country": "England",
+"locality": "London",
+"postal_code": "SE1 0SU"
+},
+"sic_codes": [
+"61900"
+]
+},
 "coh:03644723": {
 "company_name": "AQA EDUCATION",
 "company_number": "03644723",
@@ -43421,6 +43475,22 @@
 },
 "sic_codes": [
 "49319"
+]
+},
+"coh:03786914": {
+"company_name": "VISION33 LIMITED",
+"company_number": "03786914",
+"company_status": "active",
+"date_of_creation": "1999-06-10",
+"looked_up": "2026-12-17",
+"registered_office": {
+"address_line_1": "260/268 Chapel Street",
+"address_line_2": "Salford",
+"locality": "Lancashire",
+"postal_code": "M3 5JZ"
+},
+"sic_codes": [
+"62090"
 ]
 },
 "coh:03789362": {
@@ -76119,6 +76189,22 @@
 "86210"
 ]
 },
+"coh:06647192": {
+"company_name": "BLUEPOINT TECHNOLOGIES LIMITED",
+"company_number": "06647192",
+"company_status": "active",
+"date_of_creation": "2008-07-15",
+"looked_up": "2026-12-17",
+"registered_office": {
+"address_line_1": "82b High Street",
+"address_line_2": "Sawston",
+"locality": "Cambridge",
+"postal_code": "CB22 3HJ"
+},
+"sic_codes": [
+"43290"
+]
+},
 "coh:06647372": {
 "company_name": "TRS GROUP (SOUTH WEST) LIMITED",
 "company_number": "06647372",
@@ -76253,6 +76339,23 @@
 },
 "sic_codes": [
 "43220"
+]
+},
+"coh:06662182": {
+"company_name": "EDWARDS RECYCLING LIMITED",
+"company_number": "06662182",
+"company_status": "active",
+"date_of_creation": "2008-08-01",
+"looked_up": "2026-12-17",
+"registered_office": {
+"address_line_1": "Old Station Road",
+"country": "England",
+"locality": "Loughton",
+"postal_code": "IG10 4PL",
+"region": "Essex"
+},
+"sic_codes": [
+"82990"
 ]
 },
 "coh:06662303": {
@@ -101166,6 +101269,26 @@
 "71121"
 ]
 },
+"coh:09131544": {
+"company_name": "NORDIC PRODUCTS & SERVICES LTD",
+"company_number": "09131544",
+"company_status": "active",
+"date_of_creation": "2014-07-15",
+"looked_up": "2026-12-17",
+"registered_office": {
+"address_line_1": "Nordic Products & Services",
+"address_line_2": "Church Road",
+"country": "England",
+"locality": "Stockton-On-Tees",
+"postal_code": "TS18 2HN"
+},
+"sic_codes": [
+"71129",
+"81222",
+"81299",
+"85590"
+]
+},
 "coh:09139469": {
 "company_name": "SERENITY INMIND LIMITED",
 "company_number": "09139469",
@@ -111955,6 +112078,22 @@
 "84250"
 ]
 },
+"coh:10480307": {
+"company_name": "LANDSCAPE LOGISTICS LTD",
+"company_number": "10480307",
+"company_status": "active",
+"date_of_creation": "2016-11-15",
+"looked_up": "2026-12-17",
+"registered_office": {
+"address_line_1": "252 Rugby Road",
+"country": "England",
+"locality": "Dagenham",
+"postal_code": "RM9 4AS"
+},
+"sic_codes": [
+"43120"
+]
+},
 "coh:10484185": {
 "company_name": "HEALTHII PEOPLE LIMITED",
 "company_number": "10484185",
@@ -118605,6 +118744,10 @@
 "47910",
 "85590"
 ]
+},
+"coh:1129631": {
+"looked_up": "2026-12-17",
+"not_found": true
 },
 "coh:11297449": {
 "company_name": "GLYNDWR CONSULTING LTD",
@@ -129670,6 +129813,24 @@
 "70229",
 "74100",
 "85590"
+]
+},
+"coh:12883039": {
+"company_name": "EMFS GROUP LIMITED",
+"company_number": "12883039",
+"company_status": "active",
+"date_of_creation": "2020-09-16",
+"looked_up": "2026-12-17",
+"registered_office": {
+"address_line_1": "First Floor 1 Des Roches Square",
+"address_line_2": "Witan Way",
+"country": "United Kingdom",
+"locality": "Witney",
+"postal_code": "OX28 4BE",
+"region": "Oxon"
+},
+"sic_codes": [
+"64209"
 ]
 },
 "coh:12883850": {
@@ -154953,6 +155114,22 @@
 },
 "sic_codes": []
 },
+"coh:NI001003": {
+"company_name": "MAXOL OIL LIMITED",
+"company_number": "NI001003",
+"company_status": "active",
+"date_of_creation": "1935-08-12",
+"looked_up": "2026-12-17",
+"registered_office": {
+"address_line_1": "48 Trench Road",
+"address_line_2": "Mallusk",
+"locality": "Newtownabbey",
+"postal_code": "BT36 4TY"
+},
+"sic_codes": [
+"47300"
+]
+},
 "coh:NI001071": {
 "company_name": "HUNTER APPAREL SOLUTIONS LIMITED",
 "company_number": "NI001071",
@@ -161216,6 +161393,21 @@
 "77110"
 ]
 },
+"coh:SC040040": {
+"company_name": "INSPECTAHIRE INSTRUMENT CO. LIMITED",
+"company_number": "SC040040",
+"company_status": "active",
+"date_of_creation": "1964-03-13",
+"looked_up": "2026-12-17",
+"registered_office": {
+"address_line_1": "1 Ferniegair Avenue",
+"address_line_2": "Helensburgh",
+"postal_code": "G84 8HB"
+},
+"sic_codes": [
+"74909"
+]
+},
 "coh:SC040891": {
 "company_name": "I. & H. BROWN LIMITED",
 "company_number": "SC040891",
@@ -161837,6 +162029,23 @@
 "43220"
 ]
 },
+"coh:SC071900": {
+"company_name": "ILASCO LIMITED",
+"company_number": "SC071900",
+"company_status": "active",
+"date_of_creation": "1980-06-18",
+"looked_up": "2026-12-17",
+"registered_office": {
+"address_line_1": "52-53 Nasmyth Road",
+"address_line_2": "Southfield Industrial Estate",
+"locality": "Glenrothes",
+"postal_code": "KY6 2SD",
+"region": "Fife"
+},
+"sic_codes": [
+"46420"
+]
+},
 "coh:SC072669": {
 "company_name": "H.R.N. TRACTORS LIMITED",
 "company_number": "SC072669",
@@ -162278,6 +162487,24 @@
 "sic_codes": [
 "43999",
 "49410"
+]
+},
+"coh:SC105726": {
+"company_name": "T. & N. GILMARTIN (CONTRACTORS) LIMITED",
+"company_number": "SC105726",
+"company_status": "active",
+"date_of_creation": "1987-07-20",
+"looked_up": "2026-12-17",
+"registered_office": {
+"address_line_1": "Mont-View House Mont View House",
+"address_line_2": "Hangmans Lane",
+"country": "United Kingdom",
+"locality": "Cupar",
+"postal_code": "KY15 4PG",
+"region": "Fife"
+},
+"sic_codes": [
+"42990"
 ]
 },
 "coh:SC106247": {
@@ -166476,6 +166703,23 @@
 "70229"
 ]
 },
+"coh:SC344471": {
+"company_name": "CONTEC DESIGN SERVICES LTD",
+"company_number": "SC344471",
+"company_status": "active",
+"date_of_creation": "2008-06-17",
+"looked_up": "2026-12-17",
+"registered_office": {
+"address_line_1": "Tor Ness House",
+"address_line_2": "Thurso Enterprise Park",
+"country": "Scotland",
+"locality": "Thurso",
+"postal_code": "KW14 7XW"
+},
+"sic_codes": [
+"82990"
+]
+},
 "coh:SC345525": {
 "company_name": "EDEN MEDICAL (UK) LIMITED",
 "company_number": "SC345525",
@@ -167565,6 +167809,22 @@
 },
 "sic_codes": [
 "71111"
+]
+},
+"coh:SC430741": {
+"company_name": "MICONEX LTD.",
+"company_number": "SC430741",
+"company_status": "active",
+"date_of_creation": "2012-08-20",
+"looked_up": "2026-12-17",
+"registered_office": {
+"address_line_1": "13 Rose Terrace",
+"country": "Scotland",
+"locality": "Perth",
+"postal_code": "PH1 5HA"
+},
+"sic_codes": [
+"73110"
 ]
 },
 "coh:SC431052": {
@@ -170493,6 +170753,20 @@
 "coh:SCO64413": {
 "looked_up": "2026-12-11",
 "not_found": true
+},
+"coh:SO300365": {
+"company_name": "DLA PIPER SCOTLAND LLP",
+"company_number": "SO300365",
+"company_status": "active",
+"date_of_creation": "2004-05-04",
+"looked_up": "2026-12-17",
+"registered_office": {
+"address_line_1": "Collins House",
+"address_line_2": "Rutland Square",
+"locality": "Edinburgh",
+"postal_code": "EH1 2AA"
+},
+"sic_codes": []
 },
 "coh:SO300405": {
 "company_name": "RYDEN LLP",
@@ -182752,6 +183026,10 @@
 "looked_up": "2026-12-08",
 "not_found": true
 },
+"name:car hire day of swansea t a days rental": {
+"looked_up": "2026-12-17",
+"not_found": true
+},
 "name:car service": {
 "company_name": "UK CAR SERVICE LTD",
 "company_number": "05501379",
@@ -189443,6 +189721,24 @@
 "looked_up": "2026-11-23",
 "not_found": true
 },
+"name:de havilland fabrication welding": {
+"company_name": "DE HAVILLAND FABRICATION & WELDING LIMITED",
+"company_number": "03203844",
+"company_status": "active",
+"date_of_creation": "1996-05-24",
+"looked_up": "2026-12-17",
+"registered_office": {
+"address_line_1": "Lawrence Land Quarhouse Lane",
+"address_line_2": "Brimscombe",
+"country": "United Kingdom",
+"locality": "Stroud",
+"postal_code": "GL5 2RR",
+"region": "Gloucestershire"
+},
+"sic_codes": [
+"25990"
+]
+},
 "name:de havilland information services": {
 "company_name": "DE HAVILLAND INFORMATION SERVICES LIMITED",
 "company_number": "08297488",
@@ -190485,6 +190781,20 @@
 },
 "sic_codes": []
 },
+"name:dla piper scotland": {
+"company_name": "DLA PIPER SCOTLAND LLP",
+"company_number": "SO300365",
+"company_status": "active",
+"date_of_creation": "2004-05-04",
+"looked_up": "2026-12-17",
+"registered_office": {
+"address_line_1": "Collins House",
+"address_line_2": "Rutland Square",
+"locality": "Edinburgh",
+"postal_code": "EH1 2AA"
+},
+"sic_codes": []
+},
 "name:dm property maintenance": {
 "company_name": "DM PROPERTY MAINTENANCE LIMITED",
 "company_number": "17118847",
@@ -191424,6 +191734,10 @@
 "looked_up": "2026-11-23",
 "not_found": true
 },
+"name:east sussex healthcare nhs trust st anne s house 729 ridge st leonards on sea east sussex": {
+"looked_up": "2026-12-17",
+"not_found": true
+},
 "name:east wick and sweetwater projects holdings": {
 "company_name": "EAST WICK AND SWEETWATER PROJECTS (HOLDINGS) LIMITED",
 "company_number": "09459001",
@@ -192180,6 +192494,23 @@
 },
 "sic_codes": [
 "71122"
+]
+},
+"name:edwards recycling": {
+"company_name": "EDWARDS RECYCLING LIMITED",
+"company_number": "06662182",
+"company_status": "active",
+"date_of_creation": "2008-08-01",
+"looked_up": "2026-12-17",
+"registered_office": {
+"address_line_1": "Old Station Road",
+"country": "England",
+"locality": "Loughton",
+"postal_code": "IG10 4PL",
+"region": "Essex"
+},
+"sic_codes": [
+"82990"
 ]
 },
 "name:efacec energia m quinas e equipamentos el ctricos sa": {
@@ -195216,6 +195547,22 @@
 "name:falkland surgery": {
 "looked_up": "2026-11-23",
 "not_found": true
+},
+"name:family action": {
+"company_name": "FAMILY ACTION",
+"company_number": "01068186",
+"company_status": "active",
+"date_of_creation": "1972-08-29",
+"looked_up": "2026-12-17",
+"registered_office": {
+"address_line_1": "34 Wharf Road",
+"country": "England",
+"locality": "London",
+"postal_code": "N1 7GR"
+},
+"sic_codes": [
+"88990"
+]
 },
 "name:family friends wrexham": {
 "company_name": "Family Friends (Wrexham)",
@@ -210162,6 +210509,22 @@
 "looked_up": "2026-12-01",
 "not_found": true
 },
+"name:landscape logistics": {
+"company_name": "LANDSCAPE LOGISTICS LTD",
+"company_number": "10480307",
+"company_status": "active",
+"date_of_creation": "2016-11-15",
+"looked_up": "2026-12-17",
+"registered_office": {
+"address_line_1": "252 Rugby Road",
+"country": "England",
+"locality": "Dagenham",
+"postal_code": "RM9 4AS"
+},
+"sic_codes": [
+"43120"
+]
+},
 "name:landscope": {
 "company_name": "LANDSCOPE LIMITED",
 "company_number": "10767520",
@@ -213525,6 +213888,22 @@
 "41201"
 ]
 },
+"name:maxol oil": {
+"company_name": "MAXOL OIL LIMITED",
+"company_number": "NI001003",
+"company_status": "active",
+"date_of_creation": "1935-08-12",
+"looked_up": "2026-12-17",
+"registered_office": {
+"address_line_1": "48 Trench Road",
+"address_line_2": "Mallusk",
+"locality": "Newtownabbey",
+"postal_code": "BT36 4TY"
+},
+"sic_codes": [
+"47300"
+]
+},
 "name:maxwell biosystems ag": {
 "looked_up": "2026-11-23",
 "not_found": true
@@ -215264,6 +215643,22 @@
 "sic_codes": [
 "39000",
 "43999"
+]
+},
+"name:miconex": {
+"company_name": "MICONEX LTD.",
+"company_number": "SC430741",
+"company_status": "active",
+"date_of_creation": "2012-08-20",
+"looked_up": "2026-12-17",
+"registered_office": {
+"address_line_1": "13 Rose Terrace",
+"country": "Scotland",
+"locality": "Perth",
+"postal_code": "PH1 5HA"
+},
+"sic_codes": [
+"73110"
 ]
 },
 "name:microsite": {
@@ -236273,6 +236668,24 @@
 "looked_up": "2026-12-11",
 "not_found": true
 },
+"name:t n gilmartin contractors": {
+"company_name": "T. & N. GILMARTIN (CONTRACTORS) LIMITED",
+"company_number": "SC105726",
+"company_status": "active",
+"date_of_creation": "1987-07-20",
+"looked_up": "2026-12-17",
+"registered_office": {
+"address_line_1": "Mont-View House Mont View House",
+"address_line_2": "Hangmans Lane",
+"country": "United Kingdom",
+"locality": "Cupar",
+"postal_code": "KY15 4PG",
+"region": "Fife"
+},
+"sic_codes": [
+"42990"
+]
+},
 "name:t squared p1": {
 "looked_up": "2026-11-25",
 "not_found": true
@@ -241061,6 +241474,10 @@
 "42220",
 "96090"
 ]
+},
+"name:veolia environmental services": {
+"looked_up": "2026-12-17",
+"not_found": true
 },
 "name:veolia es": {
 "company_name": "VEOLIA ES (UK) LIMITED",
