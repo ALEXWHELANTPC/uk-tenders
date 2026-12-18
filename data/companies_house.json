@@ -6585,7 +6585,7 @@
 "company_number": "00836946",
 "company_status": "active",
 "date_of_creation": "1965-02-08",
-"looked_up": "2026-11-25",
+"looked_up": "2026-12-18",
 "registered_office": {
 "address_line_1": "Kent House",
 "address_line_2": "14 - 17 Market Place",
@@ -66270,6 +66270,22 @@
 },
 "sic_codes": [
 "82302"
+]
+},
+"coh:05059906": {
+"company_name": "TDX GROUP LIMITED",
+"company_number": "05059906",
+"company_status": "active",
+"date_of_creation": "2004-03-02",
+"looked_up": "2026-12-18",
+"registered_office": {
+"address_line_1": "1 Angel Court",
+"country": "United Kingdom",
+"locality": "London",
+"postal_code": "EC2R 7HJ"
+},
+"sic_codes": [
+"82990"
 ]
 },
 "coh:05060103": {
@@ -238386,6 +238402,22 @@
 "71122"
 ]
 },
+"name:overbury": {
+"company_name": "OVERBURY PLC",
+"company_number": "00836946",
+"company_status": "active",
+"date_of_creation": "1965-02-08",
+"looked_up": "2026-12-18",
+"registered_office": {
+"address_line_1": "Kent House",
+"address_line_2": "14 - 17 Market Place",
+"locality": "London",
+"postal_code": "W1W 8AJ"
+},
+"sic_codes": [
+"41201"
+]
+},
 "name:overit s p a": {
 "looked_up": "2026-12-15",
 "not_found": true
@@ -255370,6 +255402,22 @@
 },
 "sic_codes": [
 "43999"
+]
+},
+"name:tdx group": {
+"company_name": "TDX GROUP LIMITED",
+"company_number": "05059906",
+"company_status": "active",
+"date_of_creation": "2004-03-02",
+"looked_up": "2026-12-18",
+"registered_office": {
+"address_line_1": "1 Angel Court",
+"country": "United Kingdom",
+"locality": "London",
+"postal_code": "EC2R 7HJ"
+},
+"sic_codes": [
+"82990"
 ]
 },
 "name:teachers pet": {
