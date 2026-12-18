@@ -140550,6 +140550,24 @@
 "96090"
 ]
 },
+"coh:12988726": {
+"company_name": "CLOUDWICK UK LIMITED",
+"company_number": "12988726",
+"company_status": "active",
+"date_of_creation": "2020-11-02",
+"looked_up": "2026-12-18",
+"registered_office": {
+"address_line_1": "Devonshire House",
+"address_line_2": "Suite 305, 29-31 Elmfield Road",
+"country": "United Kingdom",
+"locality": "Bromley",
+"postal_code": "BR1 1LT"
+},
+"sic_codes": [
+"62020",
+"62090"
+]
+},
 "coh:12999630": {
 "company_name": "MIGHTY RECRUITMENT LTD",
 "company_number": "12999630",
@@ -173072,6 +173090,15 @@
 "registered_office": {},
 "sic_codes": []
 },
+"coh:RC000890": {
+"company_name": "ASSOCIATION FOR PROJECT MANAGEMENT",
+"company_number": "RC000890",
+"company_status": null,
+"date_of_creation": null,
+"looked_up": "2026-12-18",
+"registered_office": {},
+"sic_codes": []
+},
 "coh:RS004634": {
 "company_name": "SIGNALISE CO-OP LIMITED",
 "company_number": "RS004634",
@@ -190262,6 +190289,15 @@
 "looked_up": "2026-11-26",
 "not_found": true
 },
+"name:association for project management": {
+"company_name": "ASSOCIATION FOR PROJECT MANAGEMENT",
+"company_number": "RC000890",
+"company_status": null,
+"date_of_creation": null,
+"looked_up": "2026-12-18",
+"registered_office": {},
+"sic_codes": []
+},
 "name:assura support": {
 "company_name": "ASSURA SUPPORT LTD",
 "company_number": "14387466",
@@ -193847,6 +193883,10 @@
 "84110",
 "84220"
 ]
+},
+"name:bnp paribas real estate advisory property management li": {
+"looked_up": "2026-12-18",
+"not_found": true
 },
 "name:bnp paribas real estate strutt parker": {
 "looked_up": "2026-12-08",
@@ -200044,6 +200084,24 @@
 },
 "sic_codes": [
 "62020"
+]
+},
+"name:cloudwick": {
+"company_name": "CLOUDWICK UK LIMITED",
+"company_number": "12988726",
+"company_status": "active",
+"date_of_creation": "2020-11-02",
+"looked_up": "2026-12-18",
+"registered_office": {
+"address_line_1": "Devonshire House",
+"address_line_2": "Suite 305, 29-31 Elmfield Road",
+"country": "United Kingdom",
+"locality": "Bromley",
+"postal_code": "BR1 1LT"
+},
+"sic_codes": [
+"62020",
+"62090"
 ]
 },
 "name:cloverleaf advocacy 2000": {
@@ -220968,6 +221026,10 @@
 "55202",
 "87900"
 ]
+},
+"name:independent board adviser": {
+"looked_up": "2026-12-18",
+"not_found": true
 },
 "name:independent fire inspections": {
 "company_name": "INDEPENDENT FIRE INSPECTIONS LTD",
