@@ -2344,6 +2344,22 @@
 "47782"
 ]
 },
+"coh:00384620": {
+"company_name": "JOHNSONS WELLFIELD LTD",
+"company_number": "00384620",
+"company_status": "active",
+"date_of_creation": "1943-12-30",
+"looked_up": "2026-12-18",
+"registered_office": {
+"address_line_1": "5 Barr Street",
+"address_line_2": "Off Leeds Road",
+"locality": "Huddersfield",
+"postal_code": "HD1 6PB"
+},
+"sic_codes": [
+"08110"
+]
+},
 "coh:00386730": {
 "company_name": "ARCHITECTURAL DECORATORS LIMITED",
 "company_number": "00386730",
@@ -21490,7 +21506,7 @@
 "company_number": "02183240",
 "company_status": "active",
 "date_of_creation": "1987-10-26",
-"looked_up": "2026-11-24",
+"looked_up": "2026-12-18",
 "registered_office": {
 "address_line_1": "Marlborough House Westminster Place",
 "address_line_2": "York Business Park",
@@ -25165,6 +25181,23 @@
 },
 "sic_codes": [
 "30300"
+]
+},
+"coh:02454226": {
+"company_name": "IDEXX LABORATORIES LIMITED",
+"company_number": "02454226",
+"company_status": "active",
+"date_of_creation": "1989-12-20",
+"looked_up": "2026-12-18",
+"registered_office": {
+"address_line_1": "Grange House",
+"address_line_2": "Sandbeck Way",
+"locality": "Wetherby",
+"postal_code": "LS22 7DN",
+"region": "West Yorkshire"
+},
+"sic_codes": [
+"75000"
 ]
 },
 "coh:02454242": {
@@ -72683,6 +72716,22 @@
 "64999"
 ]
 },
+"coh:05943167": {
+"company_name": "THOUGHTBOT LIMITED",
+"company_number": "05943167",
+"company_status": "active",
+"date_of_creation": "2006-09-21",
+"looked_up": "2026-12-18",
+"registered_office": {
+"address_line_1": "128 City Road",
+"country": "England",
+"locality": "London",
+"postal_code": "EC1V 2NX"
+},
+"sic_codes": [
+"62020"
+]
+},
 "coh:05943447": {
 "company_name": "LIKE TECHNOLOGIES LTD",
 "company_number": "05943447",
@@ -77436,6 +77485,23 @@
 "43999"
 ]
 },
+"coh:06468643": {
+"company_name": "TURNER & TOWNSEND LIMITED",
+"company_number": "06468643",
+"company_status": "active",
+"date_of_creation": "2008-01-09",
+"looked_up": "2026-12-18",
+"registered_office": {
+"address_line_1": "Low Hall",
+"address_line_2": "Calverley Lane",
+"locality": "Horsforth",
+"postal_code": "LS18 4GH",
+"region": "Leeds"
+},
+"sic_codes": [
+"82990"
+]
+},
 "coh:06469333": {
 "company_name": "MECHATECH SYSTEMS LIMITED",
 "company_number": "06469333",
@@ -79854,6 +79920,23 @@
 },
 "sic_codes": [
 "82990"
+]
+},
+"coh:06693293": {
+"company_name": "FITTON ESTATES.COM LTD",
+"company_number": "06693293",
+"company_status": "active",
+"date_of_creation": "2008-09-09",
+"looked_up": "2026-12-18",
+"registered_office": {
+"address_line_1": "209 Liverpool Road",
+"address_line_2": "Birkdale",
+"locality": "Southport",
+"postal_code": "PR8 4PH",
+"region": "Merseyside"
+},
+"sic_codes": [
+"68310"
 ]
 },
 "coh:06695717": {
@@ -83595,6 +83678,22 @@
 },
 "sic_codes": [
 "86900"
+]
+},
+"coh:06992542": {
+"company_name": "MAND (PLS) LTD",
+"company_number": "06992542",
+"company_status": "active",
+"date_of_creation": "2009-08-17",
+"looked_up": "2026-12-18",
+"registered_office": {
+"address_line_1": "Adams & Moore House",
+"address_line_2": "Instone Road",
+"locality": "Dartford",
+"postal_code": "DA1 2AG"
+},
+"sic_codes": [
+"43999"
 ]
 },
 "coh:06993052": {
@@ -98068,6 +98167,23 @@
 },
 "sic_codes": [
 "86900"
+]
+},
+"coh:08382648": {
+"company_name": "MATIQ SHEFFIELD LTD",
+"company_number": "08382648",
+"company_status": "active",
+"date_of_creation": "2013-01-31",
+"looked_up": "2026-12-18",
+"registered_office": {
+"address_line_1": "Matiq Building",
+"address_line_2": "Garter Street",
+"country": "England",
+"locality": "Sheffield",
+"postal_code": "S4 7QX"
+},
+"sic_codes": [
+"39000"
 ]
 },
 "coh:08383336": {
@@ -116563,7 +116679,7 @@
 "company_number": "10501301",
 "company_status": "active",
 "date_of_creation": "2016-11-29",
-"looked_up": "2026-12-09",
+"looked_up": "2026-12-18",
 "registered_office": {
 "address_line_1": "2 New Bailey",
 "address_line_2": "6 Stanley Street",
@@ -166445,7 +166561,7 @@
 "company_number": "OC397443",
 "company_status": "active",
 "date_of_creation": "2015-01-12",
-"looked_up": "2026-12-15",
+"looked_up": "2026-12-18",
 "registered_office": {
 "address_line_1": "One London Wall",
 "locality": "London",
@@ -199618,6 +199734,10 @@
 "85520"
 ]
 },
+"name:edumundo b v": {
+"looked_up": "2026-12-18",
+"not_found": true
+},
 "name:edwards": {
 "company_name": "EDWARDS LIMITED",
 "company_number": "06124750",
@@ -201978,6 +202098,24 @@
 "86900"
 ]
 },
+"name:eversheds sutherland": {
+"company_name": "EVERSHEDS SUTHERLAND LIMITED",
+"company_number": "10501301",
+"company_status": "active",
+"date_of_creation": "2016-11-29",
+"looked_up": "2026-12-18",
+"registered_office": {
+"address_line_1": "2 New Bailey",
+"address_line_2": "6 Stanley Street",
+"country": "United Kingdom",
+"locality": "Salford",
+"postal_code": "M3 5GS",
+"region": "Greater Manchester"
+},
+"sic_codes": [
+"82990"
+]
+},
 "name:eversheds sutherland international": {
 "company_name": "EVERSHEDS SUTHERLAND (INTERNATIONAL) LLP",
 "company_number": "OC304065",
@@ -203651,6 +203789,23 @@
 },
 "sic_codes": [
 "64999"
+]
+},
+"name:fitton estates com": {
+"company_name": "FITTON ESTATES.COM LTD",
+"company_number": "06693293",
+"company_status": "active",
+"date_of_creation": "2008-09-09",
+"looked_up": "2026-12-18",
+"registered_office": {
+"address_line_1": "209 Liverpool Road",
+"address_line_2": "Birkdale",
+"locality": "Southport",
+"postal_code": "PR8 4PH",
+"region": "Merseyside"
+},
+"sic_codes": [
+"68310"
 ]
 },
 "name:five one taxis": {
@@ -212319,6 +212474,23 @@
 "82990"
 ]
 },
+"name:idexx laboratories": {
+"company_name": "IDEXX LABORATORIES LIMITED",
+"company_number": "02454226",
+"company_status": "active",
+"date_of_creation": "1989-12-20",
+"looked_up": "2026-12-18",
+"registered_office": {
+"address_line_1": "Grange House",
+"address_line_2": "Sandbeck Way",
+"locality": "Wetherby",
+"postal_code": "LS22 7DN",
+"region": "West Yorkshire"
+},
+"sic_codes": [
+"75000"
+]
+},
 "name:idox software": {
 "company_name": "IDOX SOFTWARE LTD",
 "company_number": "02933889",
@@ -218536,6 +218708,10 @@
 },
 "name:lee omar": {
 "looked_up": "2026-12-03",
+"not_found": true
+},
+"name:leeds and york partnership nhs foundation trust": {
+"looked_up": "2026-12-18",
 "not_found": true
 },
 "name:leeds commercial": {
@@ -224772,6 +224948,10 @@
 "looked_up": "2026-12-07",
 "not_found": true
 },
+"name:mr s bassan and miss i bhamber dental surgery": {
+"looked_up": "2026-12-18",
+"not_found": true
+},
 "name:mrc holland": {
 "looked_up": "2026-11-23",
 "not_found": true
@@ -226901,6 +227081,10 @@
 "sic_codes": [
 "74909"
 ]
+},
+"name:nmi taxi": {
+"looked_up": "2026-12-18",
+"not_found": true
 },
 "name:no 8 chambers": {
 "looked_up": "2026-12-09",
@@ -229240,6 +229424,19 @@
 "country": "Ireland",
 "locality": "Little Island",
 "region": "Co Cork T45yn92"
+},
+"sic_codes": []
+},
+"name:osborne clarke": {
+"company_name": "OSBORNE CLARKE LLP",
+"company_number": "OC397443",
+"company_status": "active",
+"date_of_creation": "2015-01-12",
+"looked_up": "2026-12-18",
+"registered_office": {
+"address_line_1": "One London Wall",
+"locality": "London",
+"postal_code": "EC2Y 5EB"
 },
 "sic_codes": []
 },
@@ -233543,6 +233740,10 @@
 "sic_codes": [
 "73200"
 ]
+},
+"name:project automation s p a": {
+"looked_up": "2026-12-18",
+"not_found": true
 },
 "name:project furniture": {
 "company_name": "PROJECT FURNITURE LIMITED",
@@ -241705,6 +241906,10 @@
 "38320"
 ]
 },
+"name:south west yorkshire partnership teaching nhs foundation trust": {
+"looked_up": "2026-12-18",
+"not_found": true
+},
 "name:southbank centre": {
 "company_name": "SOUTHBANK CENTRE LIMITED",
 "company_number": "02238415",
@@ -247986,6 +248191,24 @@
 "looked_up": "2026-11-23",
 "not_found": true
 },
+"name:trustmarque solutions": {
+"company_name": "TRUSTMARQUE SOLUTIONS LIMITED",
+"company_number": "02183240",
+"company_status": "active",
+"date_of_creation": "1987-10-26",
+"looked_up": "2026-12-18",
+"registered_office": {
+"address_line_1": "Marlborough House Westminster Place",
+"address_line_2": "York Business Park",
+"country": "England",
+"locality": "York",
+"postal_code": "YO26 6RW"
+},
+"sic_codes": [
+"62020",
+"62090"
+]
+},
 "name:truvio solutions": {
 "company_name": "TRUVIO SOLUTIONS UK LTD",
 "company_number": "14520333",
@@ -248141,6 +248364,23 @@
 },
 "sic_codes": [
 "46390"
+]
+},
+"name:turner townsend": {
+"company_name": "TURNER & TOWNSEND LIMITED",
+"company_number": "06468643",
+"company_status": "active",
+"date_of_creation": "2008-01-09",
+"looked_up": "2026-12-18",
+"registered_office": {
+"address_line_1": "Low Hall",
+"address_line_2": "Calverley Lane",
+"locality": "Horsforth",
+"postal_code": "LS18 4GH",
+"region": "Leeds"
+},
+"sic_codes": [
+"82990"
 ]
 },
 "name:turner townsend consulting": {
@@ -253142,6 +253382,10 @@
 "sic_codes": [
 "81299"
 ]
+},
+"name:yeovil college": {
+"looked_up": "2026-12-18",
+"not_found": true
 },
 "name:yes make": {
 "company_name": "YES MAKE LTD",
