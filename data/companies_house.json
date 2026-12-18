@@ -24851,6 +24851,26 @@
 "36000"
 ]
 },
+"coh:02426132": {
+"company_name": "LEONARDO UK LTD",
+"company_number": "02426132",
+"company_status": "active",
+"date_of_creation": "1989-09-25",
+"looked_up": "2026-12-18",
+"registered_office": {
+"address_line_1": "1 Eagle Place",
+"address_line_2": "St James's",
+"country": "England",
+"locality": "London",
+"postal_code": "SW1Y 6AF"
+},
+"sic_codes": [
+"26309",
+"26511",
+"30300",
+"33160"
+]
+},
 "coh:02426466": {
 "company_name": "M & A DOOCEY CIVIL ENGINEERING LIMITED",
 "company_number": "02426466",
@@ -59810,6 +59830,24 @@
 "43390"
 ]
 },
+"coh:04716514": {
+"company_name": "EAST SUSSEX HEARING",
+"company_number": "04716514",
+"company_status": "active",
+"date_of_creation": "2003-03-31",
+"looked_up": "2026-12-18",
+"registered_office": {
+"address_line_1": "Chantry House C/O Caladine",
+"address_line_2": "22 Upperton Road",
+"country": "United Kingdom",
+"locality": "Eastbourne",
+"postal_code": "BN21 1BF",
+"region": "East Sussex"
+},
+"sic_codes": [
+"63990"
+]
+},
 "coh:04720986": {
 "company_name": "ANGLIA DOOR SYSTEMS LIMITED",
 "company_number": "04720986",
@@ -66815,6 +66853,24 @@
 },
 "sic_codes": [
 "33160"
+]
+},
+"coh:05348371": {
+"company_name": "GEOSYNTEC CONSULTANTS LTD",
+"company_number": "05348371",
+"company_status": "active",
+"date_of_creation": "2005-01-31",
+"looked_up": "2026-12-18",
+"registered_office": {
+"address_line_1": "1st Floor Gatehead Business Park",
+"address_line_2": "Delph New Road",
+"locality": "Delph",
+"postal_code": "OL3 5DE",
+"region": "Oldham"
+},
+"sic_codes": [
+"71122",
+"82990"
 ]
 },
 "coh:05348761": {
@@ -77209,6 +77265,24 @@
 },
 "sic_codes": [
 "87900"
+]
+},
+"coh:06455886": {
+"company_name": "SHERWOODS LTD",
+"company_number": "06455886",
+"company_status": "active",
+"date_of_creation": "2007-12-18",
+"looked_up": "2026-12-18",
+"registered_office": {
+"address_line_1": "The Beren, Blisworth Hill Business Park",
+"address_line_2": "Stoke Road",
+"country": "England",
+"locality": "Blisworth",
+"postal_code": "NN7 3DB",
+"region": "Northamptonshire"
+},
+"sic_codes": [
+"69201"
 ]
 },
 "coh:06456867": {
@@ -206324,6 +206398,24 @@
 "52219"
 ]
 },
+"name:geosyntec consultants": {
+"company_name": "GEOSYNTEC CONSULTANTS LTD",
+"company_number": "05348371",
+"company_status": "active",
+"date_of_creation": "2005-01-31",
+"looked_up": "2026-12-18",
+"registered_office": {
+"address_line_1": "1st Floor Gatehead Business Park",
+"address_line_2": "Delph New Road",
+"locality": "Delph",
+"postal_code": "OL3 5DE",
+"region": "Oldham"
+},
+"sic_codes": [
+"71122",
+"82990"
+]
+},
 "name:gerod barthley": {
 "looked_up": "2026-12-11",
 "not_found": true
@@ -217117,6 +217209,10 @@
 },
 "name:kirby group engineering ulc": {
 "looked_up": "2026-12-11",
+"not_found": true
+},
+"name:kirklees calderdale and wakefield rape and sexual abuse centre rasac": {
+"looked_up": "2026-12-18",
 "not_found": true
 },
 "name:kirkless and calderdale care association": {
@@ -240209,6 +240305,24 @@
 "49390"
 ]
 },
+"name:sherwoods": {
+"company_name": "SHERWOODS LTD",
+"company_number": "06455886",
+"company_status": "active",
+"date_of_creation": "2007-12-18",
+"looked_up": "2026-12-18",
+"registered_office": {
+"address_line_1": "The Beren, Blisworth Hill Business Park",
+"address_line_2": "Stoke Road",
+"country": "England",
+"locality": "Blisworth",
+"postal_code": "NN7 3DB",
+"region": "Northamptonshire"
+},
+"sic_codes": [
+"69201"
+]
+},
 "name:sherwoods sw": {
 "company_name": "SHERWOODS (SW) LIMITED",
 "company_number": "04750554",
@@ -250119,6 +250233,10 @@
 "71129",
 "71200"
 ]
+},
+"name:virtusa consulting and services": {
+"looked_up": "2026-12-18",
+"not_found": true
 },
 "name:vision built structures": {
 "company_name": "VISION BUILT STRUCTURES LIMITED",
