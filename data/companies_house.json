@@ -26491,7 +26491,7 @@
 "company_number": "02562870",
 "company_status": "active",
 "date_of_creation": "1990-11-27",
-"looked_up": "2026-12-08",
+"looked_up": "2026-12-18",
 "registered_office": {
 "address_line_1": "Hill Park Court",
 "address_line_2": "Springfield Drive",
@@ -204712,6 +204712,25 @@
 "name:frasia wright associates fwa scotland": {
 "looked_up": "2026-11-23",
 "not_found": true
+},
+"name:frazer nash consultancy": {
+"company_name": "FRAZER-NASH CONSULTANCY LIMITED",
+"company_number": "02562870",
+"company_status": "active",
+"date_of_creation": "1990-11-27",
+"looked_up": "2026-12-18",
+"registered_office": {
+"address_line_1": "Hill Park Court",
+"address_line_2": "Springfield Drive",
+"country": "England",
+"locality": "Leatherhead",
+"postal_code": "KT22 7NL",
+"region": "Surrey"
+},
+"sic_codes": [
+"71129",
+"72190"
+]
 },
 "name:fred margarson": {
 "company_name": "FRED MARGARSON LIMITED",
