@@ -73432,6 +73432,23 @@
 "84250"
 ]
 },
+"coh:06031628": {
+"company_name": "ASPIRE TECHNOLOGY SOLUTIONS LTD",
+"company_number": "06031628",
+"company_status": "active",
+"date_of_creation": "2006-12-18",
+"looked_up": "2026-12-18",
+"registered_office": {
+"address_line_1": "Pipewell Quay",
+"address_line_2": "Pipewellgate",
+"country": "England",
+"locality": "Gateshead",
+"postal_code": "NE8 2BJ"
+},
+"sic_codes": [
+"62020"
+]
+},
 "coh:06035172": {
 "company_name": "MEDCENTRES PLC",
 "company_number": "06035172",
@@ -183394,6 +183411,10 @@
 },
 "name:asiatic experiential marketing": {
 "looked_up": "2026-12-16",
+"not_found": true
+},
+"name:asiaworks television pte": {
+"looked_up": "2026-12-18",
 "not_found": true
 },
 "name:asite": {
