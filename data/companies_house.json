@@ -32683,6 +32683,23 @@
 "81300"
 ]
 },
+"coh:02858442": {
+"company_name": "HOLLYWELL BUILDING SERVICES LIMITED",
+"company_number": "02858442",
+"company_status": "active",
+"date_of_creation": "1993-09-30",
+"looked_up": "2026-12-18",
+"registered_office": {
+"address_line_1": "First Floor, 251 The Boulevard",
+"address_line_2": "Capability Green",
+"country": "England",
+"locality": "Luton",
+"postal_code": "LU1 3LU"
+},
+"sic_codes": [
+"43390"
+]
+},
 "coh:02858916": {
 "company_name": "QIAGEN LIMITED",
 "company_number": "02858916",
@@ -176200,6 +176217,23 @@
 },
 "sic_codes": [
 "71111"
+]
+},
+"coh:SC172358": {
+"company_name": "ETHOS GROUP SERVICES LIMITED",
+"company_number": "SC172358",
+"company_status": "active",
+"date_of_creation": "1997-02-14",
+"looked_up": "2026-12-18",
+"registered_office": {
+"address_line_1": "10 Empress Court",
+"address_line_2": "St Andrew Street",
+"locality": "Greenock",
+"postal_code": "PA15 4RW",
+"region": "Inverclyde"
+},
+"sic_codes": [
+"81299"
 ]
 },
 "coh:SC173499": {
