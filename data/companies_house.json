@@ -33473,6 +33473,21 @@
 "43290"
 ]
 },
+"coh:02897750": {
+"company_name": "SISTER CIRCLE LTD.",
+"company_number": "02897750",
+"company_status": "active",
+"date_of_creation": "1994-02-14",
+"looked_up": "2026-12-19",
+"registered_office": {
+"address_line_1": "The Brady Centre 192-196 Hanbury Street",
+"locality": "London",
+"postal_code": "E1 5HU"
+},
+"sic_codes": [
+"86900"
+]
+},
 "coh:02898742": {
 "company_name": "P.S.V. TRANSPORT SYSTEMS LIMITED",
 "company_number": "02898742",
@@ -42313,6 +42328,24 @@
 "62020"
 ]
 },
+"coh:03443520": {
+"company_name": "FUTURE MEN",
+"company_number": "03443520",
+"company_status": "active",
+"date_of_creation": "1997-10-02",
+"looked_up": "2026-12-19",
+"registered_office": {
+"address_line_1": "17 The Foundry",
+"address_line_2": "Oval Way",
+"country": "United Kingdom",
+"locality": "London",
+"postal_code": "SE11 5RR",
+"region": "Se11 5rr"
+},
+"sic_codes": [
+"86900"
+]
+},
 "coh:03443533": {
 "company_name": "ICE WATCH LTD",
 "company_number": "03443533",
@@ -47453,6 +47486,25 @@
 },
 "sic_codes": [
 "71111"
+]
+},
+"coh:03817762": {
+"company_name": "CORAM FAMILY LIVES LTD.",
+"company_number": "03817762",
+"company_status": "active",
+"date_of_creation": "1999-08-02",
+"looked_up": "2026-12-19",
+"registered_office": {
+"address_line_1": "Coram Campus",
+"address_line_2": "41 Brunswick Square",
+"country": "United Kingdom",
+"locality": "London",
+"postal_code": "WC1N 1AZ"
+},
+"sic_codes": [
+"85590",
+"88990",
+"96090"
 ]
 },
 "coh:03819220": {
@@ -83438,6 +83490,24 @@
 "71200"
 ]
 },
+"coh:06713945": {
+"company_name": "THE FOR BABY'S SAKE TRUST",
+"company_number": "06713945",
+"company_status": "active",
+"date_of_creation": "2008-10-02",
+"looked_up": "2026-12-19",
+"registered_office": {
+"address_line_1": "Unit 1b Meadway Court",
+"address_line_2": "Rutherford Close",
+"country": "England",
+"locality": "Stevenage",
+"postal_code": "SG1 2EF",
+"region": "Hertfordshire"
+},
+"sic_codes": [
+"96090"
+]
+},
 "coh:06714946": {
 "company_name": "MJE CONTRACTS (LEICESTER) LIMITED",
 "company_number": "06714946",
@@ -106029,6 +106099,26 @@
 "88990"
 ]
 },
+"coh:08750033": {
+"company_name": "SLINGSHOT AEROSPACE LTD",
+"company_number": "08750033",
+"company_status": "active",
+"date_of_creation": "2013-10-28",
+"looked_up": "2026-12-19",
+"registered_office": {
+"address_line_1": "Space Systems Operations Facility Spaceport Cornwall",
+"address_line_2": "St Mawgan,",
+"country": "United Kingdom",
+"locality": "Newquay",
+"postal_code": "TR8 4HP",
+"region": "Cornwall"
+},
+"sic_codes": [
+"58290",
+"63110",
+"74909"
+]
+},
 "coh:08751761": {
 "company_name": "LIGHTNING SOLUTIONS (WALES) LIMITED",
 "company_number": "08751761",
@@ -107153,6 +107243,22 @@
 },
 "sic_codes": [
 "99999"
+]
+},
+"coh:08847200": {
+"company_name": "PHYGITAL LIMITED",
+"company_number": "08847200",
+"company_status": "active",
+"date_of_creation": "2014-01-16",
+"looked_up": "2026-12-19",
+"registered_office": {
+"address_line_1": "4 Market Mews",
+"country": "England",
+"locality": "Godalming",
+"postal_code": "GU7 1GN"
+},
+"sic_codes": [
+"70210"
 ]
 },
 "coh:08850737": {
@@ -125046,6 +125152,23 @@
 "99999"
 ]
 },
+"coh:10984444": {
+"company_name": "SIMPLY KIDS UK LTD",
+"company_number": "10984444",
+"company_status": "active",
+"date_of_creation": "2017-09-27",
+"looked_up": "2026-12-19",
+"registered_office": {
+"address_line_1": "Addiscombe Boys And Girls Club",
+"address_line_2": "Stroud Green Way",
+"country": "United Kingdom",
+"locality": "Croydon",
+"postal_code": "CR0 7BE"
+},
+"sic_codes": [
+"88910"
+]
+},
 "coh:10985649": {
 "company_name": "ROAD LINK GATWICK LTD",
 "company_number": "10985649",
@@ -129590,6 +129713,23 @@
 "sic_codes": [
 "87200",
 "88990"
+]
+},
+"coh:11485792": {
+"company_name": "LATCHAID LTD",
+"company_number": "11485792",
+"company_status": "active",
+"date_of_creation": "2018-07-26",
+"looked_up": "2026-12-19",
+"registered_office": {
+"address_line_1": "Bowood Cottage Windmill Road",
+"address_line_2": "Kemble",
+"locality": "Cirencester",
+"postal_code": "GL7 6AL",
+"region": "Gloucestershire"
+},
+"sic_codes": [
+"62012"
 ]
 },
 "coh:11487764": {
@@ -139479,7 +139619,7 @@
 "company_number": "12795371",
 "company_status": "active",
 "date_of_creation": "2020-08-05",
-"looked_up": "2026-12-11",
+"looked_up": "2026-12-19",
 "registered_office": {
 "address_line_1": "220 Aztec Studios Park Avenue",
 "address_line_2": "Almondsbury",
@@ -156517,6 +156657,26 @@
 "71122",
 "74902",
 "81100"
+]
+},
+"coh:15672226": {
+"company_name": "RISING OHANA'S CIC",
+"company_number": "15672226",
+"company_status": "active",
+"date_of_creation": "2024-04-23",
+"looked_up": "2026-12-19",
+"registered_office": {
+"address_line_1": "167  169 5th  Floor",
+"address_line_2": "Great Portland Street",
+"country": "England",
+"locality": "London",
+"postal_code": "W1W 5PF"
+},
+"sic_codes": [
+"55900",
+"85600",
+"87900",
+"88990"
 ]
 },
 "coh:15692917": {
@@ -191988,6 +192148,10 @@
 "looked_up": "2026-12-02",
 "not_found": true
 },
+"name:barnados": {
+"looked_up": "2026-12-19",
+"not_found": true
+},
 "name:barnardo s": {
 "company_name": "BARNARDO'S",
 "company_number": "00061625",
@@ -194461,6 +194625,10 @@
 },
 "name:breastfeeding network bfn": {
 "looked_up": "2026-12-10",
+"not_found": true
+},
+"name:breathe arts health research": {
+"looked_up": "2026-12-19",
 "not_found": true
 },
 "name:breathe safety": {
@@ -201583,6 +201751,25 @@
 },
 "sic_codes": [
 "86210"
+]
+},
+"name:coram family lives": {
+"company_name": "CORAM FAMILY LIVES LTD.",
+"company_number": "03817762",
+"company_status": "active",
+"date_of_creation": "1999-08-02",
+"looked_up": "2026-12-19",
+"registered_office": {
+"address_line_1": "Coram Campus",
+"address_line_2": "41 Brunswick Square",
+"country": "United Kingdom",
+"locality": "London",
+"postal_code": "WC1N 1AZ"
+},
+"sic_codes": [
+"85590",
+"88990",
+"96090"
 ]
 },
 "name:core coaching": {
@@ -211959,6 +212146,24 @@
 "74901"
 ]
 },
+"name:for baby s sake trust": {
+"company_name": "THE FOR BABY'S SAKE TRUST",
+"company_number": "06713945",
+"company_status": "active",
+"date_of_creation": "2008-10-02",
+"looked_up": "2026-12-19",
+"registered_office": {
+"address_line_1": "Unit 1b Meadway Court",
+"address_line_2": "Rutherford Close",
+"country": "England",
+"locality": "Stevenage",
+"postal_code": "SG1 2EF",
+"region": "Hertfordshire"
+},
+"sic_codes": [
+"96090"
+]
+},
 "name:for individual contract awards by lancashire county council see https www lancashire gov business tenders and procurement tenders dynamic purchasing system for supply of asphalt aggregates and concrete lcc43233": {
 "looked_up": "2026-11-30",
 "not_found": true
@@ -213235,6 +213440,24 @@
 "14120",
 "46420",
 "47990"
+]
+},
+"name:future men": {
+"company_name": "FUTURE MEN",
+"company_number": "03443520",
+"company_status": "active",
+"date_of_creation": "1997-10-02",
+"looked_up": "2026-12-19",
+"registered_office": {
+"address_line_1": "17 The Foundry",
+"address_line_2": "Oval Way",
+"country": "United Kingdom",
+"locality": "London",
+"postal_code": "SE11 5RR",
+"region": "Se11 5rr"
+},
+"sic_codes": [
+"86900"
 ]
 },
 "name:future of london 2011": {
@@ -226729,6 +226952,23 @@
 },
 "sic_codes": [
 "75000"
+]
+},
+"name:latchaid": {
+"company_name": "LATCHAID LTD",
+"company_number": "11485792",
+"company_status": "active",
+"date_of_creation": "2018-07-26",
+"looked_up": "2026-12-19",
+"registered_office": {
+"address_line_1": "Bowood Cottage Windmill Road",
+"address_line_2": "Kemble",
+"locality": "Cirencester",
+"postal_code": "GL7 6AL",
+"region": "Gloucestershire"
+},
+"sic_codes": [
+"62012"
 ]
 },
 "name:latcham direct": {
@@ -240806,6 +241046,22 @@
 "looked_up": "2026-11-23",
 "not_found": true
 },
+"name:phygital": {
+"company_name": "PHYGITAL LIMITED",
+"company_number": "08847200",
+"company_status": "active",
+"date_of_creation": "2014-01-16",
+"looked_up": "2026-12-19",
+"registered_office": {
+"address_line_1": "4 Market Mews",
+"country": "England",
+"locality": "Godalming",
+"postal_code": "GU7 1GN"
+},
+"sic_codes": [
+"70210"
+]
+},
 "name:phylum forge t a data thistle": {
 "looked_up": "2026-11-23",
 "not_found": true
@@ -244853,6 +245109,24 @@
 "70100"
 ]
 },
+"name:rc fornax": {
+"company_name": "RC FORNAX PLC",
+"company_number": "12795371",
+"company_status": "active",
+"date_of_creation": "2020-08-05",
+"looked_up": "2026-12-19",
+"registered_office": {
+"address_line_1": "220 Aztec Studios Park Avenue",
+"address_line_2": "Almondsbury",
+"country": "England",
+"locality": "Bristol",
+"postal_code": "BS32 4SY"
+},
+"sic_codes": [
+"71122",
+"71129"
+]
+},
 "name:rd construction private": {
 "looked_up": "2026-11-23",
 "not_found": true
@@ -246472,6 +246746,26 @@
 "sic_codes": [
 "78109",
 "78200"
+]
+},
+"name:rising ohana s": {
+"company_name": "RISING OHANA'S CIC",
+"company_number": "15672226",
+"company_status": "active",
+"date_of_creation": "2024-04-23",
+"looked_up": "2026-12-19",
+"registered_office": {
+"address_line_1": "167  169 5th  Floor",
+"address_line_2": "Great Portland Street",
+"country": "England",
+"locality": "London",
+"postal_code": "W1W 5PF"
+},
+"sic_codes": [
+"55900",
+"85600",
+"87900",
+"88990"
 ]
 },
 "name:risk management partners": {
@@ -250542,6 +250836,21 @@
 "78200"
 ]
 },
+"name:sister circle": {
+"company_name": "SISTER CIRCLE LTD.",
+"company_number": "02897750",
+"company_status": "active",
+"date_of_creation": "1994-02-14",
+"looked_up": "2026-12-19",
+"registered_office": {
+"address_line_1": "The Brady Centre 192-196 Hanbury Street",
+"locality": "London",
+"postal_code": "E1 5HU"
+},
+"sic_codes": [
+"86900"
+]
+},
 "name:six plus cars": {
 "looked_up": "2026-11-23",
 "not_found": true
@@ -250770,6 +251079,26 @@
 },
 "sic_codes": [
 "49390"
+]
+},
+"name:slingshot aerospace": {
+"company_name": "SLINGSHOT AEROSPACE LTD",
+"company_number": "08750033",
+"company_status": "active",
+"date_of_creation": "2013-10-28",
+"looked_up": "2026-12-19",
+"registered_office": {
+"address_line_1": "Space Systems Operations Facility Spaceport Cornwall",
+"address_line_2": "St Mawgan,",
+"country": "United Kingdom",
+"locality": "Newquay",
+"postal_code": "TR8 4HP",
+"region": "Cornwall"
+},
+"sic_codes": [
+"58290",
+"63110",
+"74909"
 ]
 },
 "name:slinter mining": {
