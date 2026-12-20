@@ -91705,6 +91705,23 @@
 "46750"
 ]
 },
+"coh:07384142": {
+"company_name": "FRANCIS-JONES CARPENTER LIMITED",
+"company_number": "07384142",
+"company_status": "active",
+"date_of_creation": "2010-09-22",
+"looked_up": "2026-12-20",
+"registered_office": {
+"address_line_1": "Quastels Llp 55 Baker Street",
+"address_line_2": "2nd Floor South",
+"country": "United Kingdom",
+"locality": "London",
+"postal_code": "W1U 8EW"
+},
+"sic_codes": [
+"71111"
+]
+},
 "coh:07384528": {
 "company_name": "MEDIA SAVVY TRAINING SOLUTIONS COMMUNITY INTEREST COMPANY",
 "company_number": "07384528",
@@ -212691,6 +212708,23 @@
 "name:francis homecare services": {
 "looked_up": "2026-11-27",
 "not_found": true
+},
+"name:francis jones carpenter": {
+"company_name": "FRANCIS-JONES CARPENTER LIMITED",
+"company_number": "07384142",
+"company_status": "active",
+"date_of_creation": "2010-09-22",
+"looked_up": "2026-12-20",
+"registered_office": {
+"address_line_1": "Quastels Llp 55 Baker Street",
+"address_line_2": "2nd Floor South",
+"country": "United Kingdom",
+"locality": "London",
+"postal_code": "W1U 8EW"
+},
+"sic_codes": [
+"71111"
+]
 },
 "name:francis mini travel": {
 "looked_up": "2026-12-18",
