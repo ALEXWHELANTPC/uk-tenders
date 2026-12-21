@@ -32254,6 +32254,23 @@
 "46900"
 ]
 },
+"coh:02800814": {
+"company_name": "NEWPORT RECYCLING LIMITED",
+"company_number": "02800814",
+"company_status": "active",
+"date_of_creation": "1993-03-18",
+"looked_up": "2026-12-21",
+"registered_office": {
+"address_line_1": "Aston House",
+"address_line_2": "3 Springfield Industrial Estate",
+"locality": "Newport",
+"postal_code": "TF10 7NB",
+"region": "Shropshire"
+},
+"sic_codes": [
+"38110"
+]
+},
 "coh:02800892": {
 "company_name": "B.D.C. (DERWENTSIDE COLLEGE) LIMITED",
 "company_number": "02800892",
@@ -44668,6 +44685,23 @@
 },
 "sic_codes": [
 "62090"
+]
+},
+"coh:03557123": {
+"company_name": "TETRA CONSULTING LIMITED",
+"company_number": "03557123",
+"company_status": "active",
+"date_of_creation": "1998-05-01",
+"looked_up": "2026-12-21",
+"registered_office": {
+"address_line_1": "8 Bloomsbury Street",
+"country": "England",
+"locality": "London",
+"postal_code": "WC1B 3SR",
+"region": "Greater London"
+},
+"sic_codes": [
+"74909"
 ]
 },
 "coh:03558803": {
@@ -62049,6 +62083,23 @@
 "looked_up": "2026-11-23",
 "not_found": true
 },
+"coh:04654582": {
+"company_name": "SOUTH OF ENGLAND FOUNDATION",
+"company_number": "04654582",
+"company_status": "active",
+"date_of_creation": "2003-02-03",
+"looked_up": "2026-12-21",
+"registered_office": {
+"address_line_1": "Sparrows Lane",
+"address_line_2": "New Eltham",
+"care_of": "CHARLTON ATHLETIC COMMUNITY TRUST",
+"locality": "London",
+"postal_code": "SE9 2JR"
+},
+"sic_codes": [
+"93120"
+]
+},
 "coh:04656708": {
 "company_name": "HOWARD CIVIL ENGINEERING LIMITED",
 "company_number": "04656708",
@@ -66678,6 +66729,23 @@
 },
 "sic_codes": [
 "86900"
+]
+},
+"coh:05010090": {
+"company_name": "MULTIVERSE LIMITED",
+"company_number": "05010090",
+"company_status": "active",
+"date_of_creation": "2004-01-08",
+"looked_up": "2026-12-21",
+"registered_office": {
+"address_line_1": "Park House",
+"address_line_2": "10 Park Street",
+"care_of": "ZEN CHARTERED ACCOUNTANTS",
+"locality": "Bristol",
+"postal_code": "BS1 5HX"
+},
+"sic_codes": [
+"90020"
 ]
 },
 "coh:05011888": {
@@ -72598,6 +72666,22 @@
 "78200"
 ]
 },
+"coh:05490303": {
+"company_name": "CHECK YOUR SECURITY LIMITED",
+"company_number": "05490303",
+"company_status": "active",
+"date_of_creation": "2005-06-24",
+"looked_up": "2026-12-21",
+"registered_office": {
+"address_line_1": "The Grange, Cottage Road",
+"address_line_2": "West Somerton",
+"locality": "Norfolk",
+"postal_code": "NR29 4DL"
+},
+"sic_codes": [
+"80200"
+]
+},
 "coh:05494158": {
 "company_name": "DJS RESEARCH LIMITED",
 "company_number": "05494158",
@@ -74676,6 +74760,24 @@
 },
 "sic_codes": [
 "49320"
+]
+},
+"coh:05699470": {
+"company_name": "EMBRACE MEDIA LIMITED",
+"company_number": "05699470",
+"company_status": "active",
+"date_of_creation": "2006-02-06",
+"looked_up": "2026-12-21",
+"registered_office": {
+"address_line_1": "5 Imperial Court",
+"address_line_2": "Laporte Way",
+"country": "England",
+"locality": "Luton",
+"postal_code": "LU4 8FE",
+"region": "Bedfordshire"
+},
+"sic_codes": [
+"73110"
 ]
 },
 "coh:05701181": {
@@ -86924,6 +87026,23 @@
 "65120"
 ]
 },
+"coh:06878060": {
+"company_name": "PEACOCK CARTER LIMITED",
+"company_number": "06878060",
+"company_status": "active",
+"date_of_creation": "2009-04-15",
+"looked_up": "2026-12-21",
+"registered_office": {
+"address_line_1": "Portland House",
+"address_line_2": "Belmont Business Park",
+"country": "United Kingdom",
+"locality": "Durham",
+"postal_code": "DH1 1TW"
+},
+"sic_codes": [
+"62030"
+]
+},
 "coh:06879295": {
 "company_name": "HOME SUPPORT MATTERS CIC",
 "company_number": "06879295",
@@ -90229,6 +90348,23 @@
 "locality": "Canterbury",
 "postal_code": "CT1 2AN",
 "region": "Kent"
+},
+"sic_codes": [
+"85600"
+]
+},
+"coh:07133624": {
+"company_name": "THE RESTORE TRUST",
+"company_number": "07133624",
+"company_status": "active",
+"date_of_creation": "2010-01-22",
+"looked_up": "2026-12-21",
+"registered_office": {
+"address_line_1": "4 To 6 Longmead Avenue",
+"address_line_2": "Horfield",
+"country": "England",
+"locality": "Bristol",
+"postal_code": "BS7 8QD"
 },
 "sic_codes": [
 "85600"
@@ -93901,6 +94037,22 @@
 "sic_codes": [
 "38110"
 ]
+},
+"coh:07453837": {
+"company_name": "GO BUS LIMITED",
+"company_number": "07453837",
+"company_status": "dissolved",
+"date_of_creation": "2010-11-29",
+"looked_up": "2026-12-21",
+"registered_office": {
+"address_line_1": "32 Grosvenor Rd",
+"address_line_2": "Maghull",
+"country": "United Kingdom",
+"locality": "Liverpool",
+"postal_code": "L31 5NN",
+"region": "Merseyside"
+},
+"sic_codes": []
 },
 "coh:07456637": {
 "company_name": "SHAW CONSULTING LTD",
@@ -116134,6 +116286,23 @@
 "85600"
 ]
 },
+"coh:09651472": {
+"company_name": "LEB CONSTRUCTION LIMITED",
+"company_number": "09651472",
+"company_status": "active",
+"date_of_creation": "2015-06-22",
+"looked_up": "2026-12-21",
+"registered_office": {
+"address_line_1": "Leb Construction Ltd",
+"address_line_2": "Glan Yr Afon Industrial Estate",
+"country": "Wales",
+"locality": "Aberystwyth",
+"postal_code": "SY23 3JQ"
+},
+"sic_codes": [
+"41202"
+]
+},
 "coh:09652491": {
 "company_name": "4 OAKS GROUP LTD",
 "company_number": "09652491",
@@ -119146,6 +119315,24 @@
 },
 "sic_codes": [
 "87200"
+]
+},
+"coh:09984464": {
+"company_name": "DIGITAL SCIENCE & RESEARCH SOLUTIONS LIMITED",
+"company_number": "09984464",
+"company_status": "active",
+"date_of_creation": "2016-02-03",
+"looked_up": "2026-12-21",
+"registered_office": {
+"address_line_1": "The Smithson",
+"address_line_2": "6 Briset Street",
+"country": "United Kingdom",
+"locality": "London",
+"postal_code": "EC1M 5NR"
+},
+"sic_codes": [
+"62012",
+"70100"
 ]
 },
 "coh:09989738": {
@@ -127941,6 +128128,22 @@
 },
 "sic_codes": [
 "90020"
+]
+},
+"coh:11047105": {
+"company_name": "TOP CLASS CARS LTD",
+"company_number": "11047105",
+"company_status": "active",
+"date_of_creation": "2017-11-03",
+"looked_up": "2026-12-21",
+"registered_office": {
+"address_line_1": "5 Temple Grove",
+"country": "United Kingdom",
+"locality": "Burgess Hill",
+"postal_code": "RH15 9XN"
+},
+"sic_codes": [
+"49320"
 ]
 },
 "coh:11049457": {
@@ -144257,6 +144460,23 @@
 "62090"
 ]
 },
+"coh:13149357": {
+"company_name": "CIG SW LTD",
+"company_number": "13149357",
+"company_status": "active",
+"date_of_creation": "2021-01-21",
+"looked_up": "2026-12-21",
+"registered_office": {
+"address_line_1": "Unit C22 Backfield Farm",
+"address_line_2": "Wotton Road",
+"country": "England",
+"locality": "Bristol",
+"postal_code": "BS37 9XD"
+},
+"sic_codes": [
+"41100"
+]
+},
 "coh:13153011": {
 "company_name": "AEG CONSTRUCTION LTD",
 "company_number": "13153011",
@@ -147162,6 +147382,22 @@
 "68209",
 "68310",
 "68320"
+]
+},
+"coh:13638273": {
+"company_name": "GATWICK WHEELCHAIR CARS LTD",
+"company_number": "13638273",
+"company_status": "active",
+"date_of_creation": "2021-09-23",
+"looked_up": "2026-12-21",
+"registered_office": {
+"address_line_1": "85 Sunnymead",
+"country": "England",
+"locality": "Crawley",
+"postal_code": "RH11 7DY"
+},
+"sic_codes": [
+"49320"
 ]
 },
 "coh:13639058": {
@@ -159028,6 +159264,25 @@
 "43210"
 ]
 },
+"coh:15583379": {
+"company_name": "BADDOWPHARMA LIMITED",
+"company_number": "15583379",
+"company_status": "active",
+"date_of_creation": "2024-03-21",
+"looked_up": "2026-12-21",
+"registered_office": {
+"address_line_1": "The Vineyards Pharmacy 8 The Vineyards",
+"address_line_2": "Great Baddow",
+"country": "England",
+"locality": "Chelmsford",
+"postal_code": "CM2 7QS",
+"region": "Essex"
+},
+"sic_codes": [
+"86210",
+"86900"
+]
+},
 "coh:15585386": {
 "company_name": "MAPLETONAV LTD",
 "company_number": "15585386",
@@ -160444,6 +160699,23 @@
 },
 "sic_codes": [
 "72190"
+]
+},
+"coh:15860568": {
+"company_name": "BLUESTAR PRE-TRIAL SUPPORT C.I.C.",
+"company_number": "15860568",
+"company_status": "active",
+"date_of_creation": "2024-07-26",
+"looked_up": "2026-12-21",
+"registered_office": {
+"address_line_1": "Unit 7a Abbey Business Park",
+"address_line_2": "Monks Walk",
+"country": "England",
+"locality": "Farnham",
+"postal_code": "GU9 8HT"
+},
+"sic_codes": [
+"88990"
 ]
 },
 "coh:15862442": {
@@ -168679,6 +168951,15 @@
 "locality": "London",
 "postal_code": "EC3A 8EP"
 },
+"sic_codes": []
+},
+"coh:CE000417": {
+"company_name": "HARTLEPOOL FOODBANK CIO",
+"company_number": "CE000417",
+"company_status": null,
+"date_of_creation": null,
+"looked_up": "2026-12-21",
+"registered_office": {},
 "sic_codes": []
 },
 "coh:CE001186": {
@@ -202850,6 +203131,22 @@
 "43220"
 ]
 },
+"name:check your security": {
+"company_name": "CHECK YOUR SECURITY LIMITED",
+"company_number": "05490303",
+"company_status": "active",
+"date_of_creation": "2005-06-24",
+"looked_up": "2026-12-21",
+"registered_office": {
+"address_line_1": "The Grange, Cottage Road",
+"address_line_2": "West Somerton",
+"locality": "Norfolk",
+"postal_code": "NR29 4DL"
+},
+"sic_codes": [
+"80200"
+]
+},
 "name:checkmate fire solutions": {
 "company_name": "CHECKMATE FIRE SOLUTIONS LIMITED",
 "company_number": "04849245",
@@ -209039,6 +209336,10 @@
 "looked_up": "2026-12-03",
 "not_found": true
 },
+"name:department of biology university of oxford": {
+"looked_up": "2026-12-21",
+"not_found": true
+},
 "name:department of security energy net zero": {
 "looked_up": "2026-12-03",
 "not_found": true
@@ -209378,6 +209679,24 @@
 },
 "sic_codes": [
 "73200"
+]
+},
+"name:digital science research solutions": {
+"company_name": "DIGITAL SCIENCE & RESEARCH SOLUTIONS LIMITED",
+"company_number": "09984464",
+"company_status": "active",
+"date_of_creation": "2016-02-03",
+"looked_up": "2026-12-21",
+"registered_office": {
+"address_line_1": "The Smithson",
+"address_line_2": "6 Briset Street",
+"country": "United Kingdom",
+"locality": "London",
+"postal_code": "EC1M 5NR"
+},
+"sic_codes": [
+"62012",
+"70100"
 ]
 },
 "name:dignicare": {
@@ -212345,6 +212664,24 @@
 },
 "sic_codes": [
 "47710"
+]
+},
+"name:embrace media": {
+"company_name": "EMBRACE MEDIA LIMITED",
+"company_number": "05699470",
+"company_status": "active",
+"date_of_creation": "2006-02-06",
+"looked_up": "2026-12-21",
+"registered_office": {
+"address_line_1": "5 Imperial Court",
+"address_line_2": "Laporte Way",
+"country": "England",
+"locality": "Luton",
+"postal_code": "LU4 8FE",
+"region": "Bedfordshire"
+},
+"sic_codes": [
+"73110"
 ]
 },
 "name:emcon services": {
@@ -218349,6 +218686,22 @@
 "looked_up": "2026-11-24",
 "not_found": true
 },
+"name:gatwick wheelchair cars": {
+"company_name": "GATWICK WHEELCHAIR CARS LTD",
+"company_number": "13638273",
+"company_status": "active",
+"date_of_creation": "2021-09-23",
+"looked_up": "2026-12-21",
+"registered_office": {
+"address_line_1": "85 Sunnymead",
+"country": "England",
+"locality": "Crawley",
+"postal_code": "RH11 7DY"
+},
+"sic_codes": [
+"49320"
+]
+},
 "name:gavin jones": {
 "company_name": "GAVIN JONES LIMITED",
 "company_number": "02222355",
@@ -219534,6 +219887,22 @@
 "sic_codes": [
 "87900"
 ]
+},
+"name:go bus": {
+"company_name": "GO BUS LIMITED",
+"company_number": "07453837",
+"company_status": "dissolved",
+"date_of_creation": "2010-11-29",
+"looked_up": "2026-12-21",
+"registered_office": {
+"address_line_1": "32 Grosvenor Rd",
+"address_line_2": "Maghull",
+"country": "United Kingdom",
+"locality": "Liverpool",
+"postal_code": "L31 5NN",
+"region": "Merseyside"
+},
+"sic_codes": []
 },
 "name:go goodwins clwyd": {
 "looked_up": "2026-12-18",
@@ -232033,6 +232402,23 @@
 "looked_up": "2026-12-17",
 "not_found": true
 },
+"name:leb construction": {
+"company_name": "LEB CONSTRUCTION LIMITED",
+"company_number": "09651472",
+"company_status": "active",
+"date_of_creation": "2015-06-22",
+"looked_up": "2026-12-21",
+"registered_office": {
+"address_line_1": "Leb Construction Ltd",
+"address_line_2": "Glan Yr Afon Industrial Estate",
+"country": "Wales",
+"locality": "Aberystwyth",
+"postal_code": "SY23 3JQ"
+},
+"sic_codes": [
+"41202"
+]
+},
 "name:leda orthopaedics": {
 "company_name": "LEDA ORTHOPAEDICS LIMITED",
 "company_number": "08730490",
@@ -238998,6 +239384,23 @@
 "looked_up": "2026-11-23",
 "not_found": true
 },
+"name:multiverse": {
+"company_name": "MULTIVERSE LIMITED",
+"company_number": "05010090",
+"company_status": "active",
+"date_of_creation": "2004-01-08",
+"looked_up": "2026-12-21",
+"registered_office": {
+"address_line_1": "Park House",
+"address_line_2": "10 Park Street",
+"care_of": "ZEN CHARTERED ACCOUNTANTS",
+"locality": "Bristol",
+"postal_code": "BS1 5HX"
+},
+"sic_codes": [
+"90020"
+]
+},
 "name:museum platform": {
 "company_name": "THE MUSEUM PLATFORM LIMITED",
 "company_number": "12536706",
@@ -240592,6 +240995,23 @@
 "01500",
 "41202",
 "68100"
+]
+},
+"name:newport recycling": {
+"company_name": "NEWPORT RECYCLING LIMITED",
+"company_number": "02800814",
+"company_status": "active",
+"date_of_creation": "1993-03-18",
+"looked_up": "2026-12-21",
+"registered_office": {
+"address_line_1": "Aston House",
+"address_line_2": "3 Springfield Industrial Estate",
+"locality": "Newport",
+"postal_code": "TF10 7NB",
+"region": "Shropshire"
+},
+"sic_codes": [
+"38110"
 ]
 },
 "name:newport spectra physics": {
@@ -251583,6 +252003,23 @@
 "82990"
 ]
 },
+"name:restore trust": {
+"company_name": "THE RESTORE TRUST",
+"company_number": "07133624",
+"company_status": "active",
+"date_of_creation": "2010-01-22",
+"looked_up": "2026-12-21",
+"registered_office": {
+"address_line_1": "4 To 6 Longmead Avenue",
+"address_line_2": "Horfield",
+"country": "England",
+"locality": "Bristol",
+"postal_code": "BS7 8QD"
+},
+"sic_codes": [
+"85600"
+]
+},
 "name:restruct": {
 "company_name": "RESTRUCT LIMITED",
 "company_number": "01898715",
@@ -258034,6 +258471,10 @@
 "68320"
 ]
 },
+"name:spectra logic": {
+"looked_up": "2026-12-21",
+"not_found": true
+},
 "name:spectranetics international b v": {
 "looked_up": "2026-11-23",
 "not_found": true
@@ -262164,6 +262605,10 @@
 "looked_up": "2026-12-08",
 "not_found": true
 },
+"name:tesltd": {
+"looked_up": "2026-12-21",
+"not_found": true
+},
 "name:tessaa": {
 "company_name": "TESSAA LIMITED",
 "company_number": "14916990",
@@ -262230,6 +262675,23 @@
 },
 "sic_codes": [
 "49319"
+]
+},
+"name:tetra consulting": {
+"company_name": "TETRA CONSULTING LIMITED",
+"company_number": "03557123",
+"company_status": "active",
+"date_of_creation": "1998-05-01",
+"looked_up": "2026-12-21",
+"registered_office": {
+"address_line_1": "8 Bloomsbury Street",
+"country": "England",
+"locality": "London",
+"postal_code": "WC1B 3SR",
+"region": "Greater London"
+},
+"sic_codes": [
+"74909"
 ]
 },
 "name:tetra tech": {
@@ -263344,6 +263806,22 @@
 },
 "sic_codes": [
 "86101"
+]
+},
+"name:top class cars": {
+"company_name": "TOP CLASS CARS LTD",
+"company_number": "11047105",
+"company_status": "active",
+"date_of_creation": "2017-11-03",
+"looked_up": "2026-12-21",
+"registered_office": {
+"address_line_1": "5 Temple Grove",
+"country": "United Kingdom",
+"locality": "Burgess Hill",
+"postal_code": "RH15 9XN"
+},
+"sic_codes": [
+"49320"
 ]
 },
 "name:top priority healthcare": {
