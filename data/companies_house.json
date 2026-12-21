@@ -37165,7 +37165,7 @@
 "company_number": "03117531",
 "company_status": "active",
 "date_of_creation": "1995-10-24",
-"looked_up": "2026-11-23",
+"looked_up": "2026-12-21",
 "registered_office": {
 "address_line_1": "97 Judd Street",
 "address_line_2": "London",
@@ -233124,6 +233124,21 @@
 "name:mmrhomecare": {
 "looked_up": "2026-11-27",
 "not_found": true
+},
+"name:mnm property services": {
+"company_name": "MNM PROPERTY SERVICES LIMITED",
+"company_number": "03117531",
+"company_status": "active",
+"date_of_creation": "1995-10-24",
+"looked_up": "2026-12-21",
+"registered_office": {
+"address_line_1": "97 Judd Street",
+"address_line_2": "London",
+"postal_code": "WC1H 9JG"
+},
+"sic_codes": [
+"68320"
+]
 },
 "name:mobile worker plus": {
 "company_name": "MOBILE WORKER PLUS LIMITED",
