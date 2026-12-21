@@ -130430,6 +130430,23 @@
 "70229"
 ]
 },
+"coh:11279010": {
+"company_name": "UK LAND & UNDERGROUND SURVEYS LIMITED",
+"company_number": "11279010",
+"company_status": "active",
+"date_of_creation": "2018-03-27",
+"looked_up": "2026-12-21",
+"registered_office": {
+"address_line_1": "Business Innovation Centre Binley Business Park",
+"address_line_2": "Harry Weston Road",
+"country": "England",
+"locality": "Coventry",
+"postal_code": "CV3 2TX"
+},
+"sic_codes": [
+"71122"
+]
+},
 "coh:11279355": {
 "company_name": "MIDSUMMER FIRE PROTECTION LTD",
 "company_number": "11279355",
@@ -208758,6 +208775,10 @@
 },
 "name:dcg sp z o o": {
 "looked_up": "2026-11-23",
+"not_found": true
+},
+"name:dcvs trading trading as herts interpreting and translation": {
+"looked_up": "2026-12-21",
 "not_found": true
 },
 "name:de havilland fabrication welding": {
