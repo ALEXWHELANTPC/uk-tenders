@@ -44283,7 +44283,7 @@
 "company_number": "03534682",
 "company_status": "active",
 "date_of_creation": "1998-03-25",
-"looked_up": "2026-11-23",
+"looked_up": "2026-12-21",
 "registered_office": {
 "address_line_1": "Delaware Drive",
 "address_line_2": "Tongwell",
@@ -146364,6 +146364,22 @@
 "63990"
 ]
 },
+"coh:13444638": {
+"company_name": "WESTERN COMMERCIAL LTD",
+"company_number": "13444638",
+"company_status": "dissolved",
+"date_of_creation": "2021-06-08",
+"looked_up": "2026-12-21",
+"registered_office": {
+"address_line_1": "128 City Road",
+"country": "United Kingdom",
+"locality": "London",
+"postal_code": "EC1V 2NX"
+},
+"sic_codes": [
+"64922"
+]
+},
 "coh:13448570": {
 "company_name": "THE DOT CONSULTING COLLECTIVE LIMITED",
 "company_number": "13448570",
@@ -168823,6 +168839,15 @@
 "registered_office": {},
 "sic_codes": []
 },
+"coh:AC001645": {
+"company_name": "HSB ENGINEERING INSURANCE LIMITED",
+"company_number": "AC001645",
+"company_status": "active",
+"date_of_creation": null,
+"looked_up": "2026-12-21",
+"registered_office": {},
+"sic_codes": []
+},
 "coh:BR000105": {
 "company_name": "ZURICH INSURANCE COMPANY LTD",
 "company_number": "BR000105",
@@ -177727,6 +177752,23 @@
 "32990"
 ]
 },
+"coh:SC060031": {
+"company_name": "LUCE BAY PLANT HIRE LIMITED",
+"company_number": "SC060031",
+"company_status": "active",
+"date_of_creation": "1976-05-19",
+"looked_up": "2026-12-21",
+"registered_office": {
+"address_line_1": "Droughduil",
+"address_line_2": "Dunragit",
+"country": "United Kingdom",
+"locality": "Stranraer",
+"postal_code": "DG9 8QA"
+},
+"sic_codes": [
+"43999"
+]
+},
 "coh:SC062202": {
 "company_name": "LANGSTANE PRESS LIMITED",
 "company_number": "SC062202",
@@ -178267,6 +178309,24 @@
 "sic_codes": [
 "31020",
 "31090"
+]
+},
+"coh:SC100191": {
+"company_name": "AGRICAR LIMITED",
+"company_number": "SC100191",
+"company_status": "active",
+"date_of_creation": "1986-07-23",
+"looked_up": "2026-12-21",
+"registered_office": {
+"address_line_1": "Milton",
+"address_line_2": "Padanaram",
+"country": "Scotland",
+"locality": "By Forfar",
+"postal_code": "DD8 1PF",
+"region": "Angus"
+},
+"sic_codes": [
+"46140"
 ]
 },
 "coh:SC100704": {
@@ -190607,6 +190667,24 @@
 "looked_up": "2026-11-23",
 "not_found": true
 },
+"name:agricar": {
+"company_name": "AGRICAR LIMITED",
+"company_number": "SC100191",
+"company_status": "active",
+"date_of_creation": "1986-07-23",
+"looked_up": "2026-12-21",
+"registered_office": {
+"address_line_1": "Milton",
+"address_line_2": "Padanaram",
+"country": "Scotland",
+"locality": "By Forfar",
+"postal_code": "DD8 1PF",
+"region": "Angus"
+},
+"sic_codes": [
+"46140"
+]
+},
 "name:agrovista": {
 "company_name": "AGROVISTA UK LIMITED",
 "company_number": "03525529",
@@ -194498,6 +194576,24 @@
 "name:athletics northern ireland": {
 "looked_up": "2026-12-15",
 "not_found": true
+},
+"name:athlon mobility services": {
+"company_name": "ATHLON MOBILITY SERVICES UK LIMITED",
+"company_number": "03534682",
+"company_status": "active",
+"date_of_creation": "1998-03-25",
+"looked_up": "2026-12-21",
+"registered_office": {
+"address_line_1": "Delaware Drive",
+"address_line_2": "Tongwell",
+"country": "England",
+"locality": "Milton Keynes",
+"postal_code": "MK15 8BA"
+},
+"sic_codes": [
+"64910",
+"77110"
+]
 },
 "name:athona": {
 "company_name": "ATHONA LIMITED",
@@ -220839,6 +220935,10 @@
 "43210"
 ]
 },
+"name:griesbach associates": {
+"looked_up": "2026-12-21",
+"not_found": true
+},
 "name:grills renovations and refurbishments": {
 "looked_up": "2026-11-24",
 "not_found": true
@@ -224835,6 +224935,15 @@
 "sic_codes": [
 "86220"
 ]
+},
+"name:hsb engineering insurance": {
+"company_name": "HSB ENGINEERING INSURANCE LIMITED",
+"company_number": "AC001645",
+"company_status": "active",
+"date_of_creation": null,
+"looked_up": "2026-12-21",
+"registered_office": {},
+"sic_codes": []
 },
 "name:hsqe partnership": {
 "company_name": "THE HSQE PARTNERSHIP LTD",
@@ -234103,6 +234212,23 @@
 },
 "sic_codes": [
 "62020"
+]
+},
+"name:luce bay plant hire": {
+"company_name": "LUCE BAY PLANT HIRE LIMITED",
+"company_number": "SC060031",
+"company_status": "active",
+"date_of_creation": "1976-05-19",
+"looked_up": "2026-12-21",
+"registered_office": {
+"address_line_1": "Droughduil",
+"address_line_2": "Dunragit",
+"country": "United Kingdom",
+"locality": "Stranraer",
+"postal_code": "DG9 8QA"
+},
+"sic_codes": [
+"43999"
 ]
 },
 "name:lucion services": {
@@ -255086,6 +255212,10 @@
 "65202"
 ]
 },
+"name:scot j c b": {
+"looked_up": "2026-12-21",
+"not_found": true
+},
 "name:scot jcb": {
 "company_name": "SCOT JCB LIMITED",
 "company_number": "SC051692",
@@ -268988,6 +269118,22 @@
 },
 "sic_codes": [
 "39000"
+]
+},
+"name:western commercial": {
+"company_name": "WESTERN COMMERCIAL LTD",
+"company_number": "13444638",
+"company_status": "dissolved",
+"date_of_creation": "2021-06-08",
+"looked_up": "2026-12-21",
+"registered_office": {
+"address_line_1": "128 City Road",
+"country": "United Kingdom",
+"locality": "London",
+"postal_code": "EC1V 2NX"
+},
+"sic_codes": [
+"64922"
 ]
 },
 "name:western lightning": {
