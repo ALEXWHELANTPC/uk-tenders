@@ -1050,7 +1050,7 @@
 "company_number": "00187261",
 "company_status": "active",
 "date_of_creation": "1923-01-22",
-"looked_up": "2026-12-08",
+"looked_up": "2026-12-21",
 "registered_office": {
 "address_line_1": "7 Doman Road",
 "address_line_2": "Camberley",
@@ -37638,7 +37638,7 @@
 "company_number": "03149947",
 "company_status": "active",
 "date_of_creation": "1996-01-23",
-"looked_up": "2026-12-02",
+"looked_up": "2026-12-21",
 "registered_office": {
 "address_line_1": "Bridge Innovation Centre",
 "country": "United Kingdom",
@@ -43221,6 +43221,26 @@
 "94110"
 ]
 },
+"coh:03503805": {
+"company_name": "MARTIN ENVIRONMENTAL SERVICES LIMITED",
+"company_number": "03503805",
+"company_status": "active",
+"date_of_creation": "1998-02-03",
+"looked_up": "2026-12-21",
+"registered_office": {
+"address_line_1": "Unit 1 Forward Way",
+"address_line_2": "Laker Road",
+"locality": "Rochester",
+"postal_code": "ME1 3QX",
+"region": "Kent"
+},
+"sic_codes": [
+"43210",
+"43220",
+"71129",
+"74100"
+]
+},
 "coh:03503886": {
 "company_name": "KING TRAILERS LIMITED",
 "company_number": "03503886",
@@ -45831,7 +45851,7 @@
 "company_number": "03702902",
 "company_status": "active",
 "date_of_creation": "1999-01-27",
-"looked_up": "2026-12-18",
+"looked_up": "2026-12-21",
 "registered_office": {
 "address_line_1": "Unit 4 Woodside Court",
 "address_line_2": "Clayton Wood Rise",
@@ -52301,7 +52321,7 @@
 "company_number": "04098055",
 "company_status": "active",
 "date_of_creation": "2000-10-27",
-"looked_up": "2026-11-23",
+"looked_up": "2026-12-21",
 "registered_office": {
 "address_line_1": "16 Palewell Park",
 "address_line_2": "East Sheen London",
@@ -55588,6 +55608,23 @@
 },
 "sic_codes": [
 "33170"
+]
+},
+"coh:04279856": {
+"company_name": "SCC PLC",
+"company_number": "04279856",
+"company_status": "active",
+"date_of_creation": "2001-08-31",
+"looked_up": "2026-12-21",
+"registered_office": {
+"address_line_1": "James House",
+"address_line_2": "Warwick Road",
+"locality": "Birmingham",
+"postal_code": "B11 2LE",
+"region": "West Midlands"
+},
+"sic_codes": [
+"70100"
 ]
 },
 "coh:04283131": {
@@ -71871,6 +71908,22 @@
 "74300"
 ]
 },
+"coh:05536287": {
+"company_name": "HARBOURSIDE WINDOWS AND CONSERVATORIES LIMITED",
+"company_number": "05536287",
+"company_status": "active",
+"date_of_creation": "2005-08-15",
+"looked_up": "2026-12-21",
+"registered_office": {
+"address_line_1": "2 Downley Road",
+"country": "England",
+"locality": "Havant",
+"postal_code": "PO9 2NJ"
+},
+"sic_codes": [
+"43290"
+]
+},
 "coh:05536416": {
 "company_name": "LET ME PLAY LIMITED",
 "company_number": "05536416",
@@ -75607,6 +75660,24 @@
 },
 "sic_codes": [
 "80100",
+"82990"
+]
+},
+"coh:05913240": {
+"company_name": "PRESCRIBING SERVICES LTD",
+"company_number": "05913240",
+"company_status": "active",
+"date_of_creation": "2006-08-22",
+"looked_up": "2026-12-21",
+"registered_office": {
+"address_line_1": "The Norfolk Clinical Park Rowan House",
+"address_line_2": "Buxton",
+"country": "England",
+"locality": "Norwich",
+"postal_code": "NR10 5RH",
+"region": "Norfolk"
+},
+"sic_codes": [
 "82990"
 ]
 },
@@ -100480,6 +100551,23 @@
 "85600"
 ]
 },
+"coh:08223635": {
+"company_name": "TONY PEERS LIMITED",
+"company_number": "08223635",
+"company_status": "active",
+"date_of_creation": "2012-09-21",
+"looked_up": "2026-12-21",
+"registered_office": {
+"address_line_1": "5&6 Manor Court Manor Garth",
+"country": "England",
+"locality": "Scarborough",
+"postal_code": "YO11 3TU",
+"region": "North Yorkshire"
+},
+"sic_codes": [
+"93290"
+]
+},
 "coh:08224672": {
 "company_name": "LARKMEAD VETERINARY GROUP LIMITED",
 "company_number": "08224672",
@@ -100993,6 +101081,23 @@
 "sic_codes": [
 "71200",
 "82990"
+]
+},
+"coh:08275455": {
+"company_name": "COOK MEDICAL LIMITED",
+"company_number": "08275455",
+"company_status": "dissolved",
+"date_of_creation": "2012-10-31",
+"looked_up": "2026-12-21",
+"registered_office": {
+"address_line_1": "Havenside Beach Road",
+"address_line_2": "Llanreath",
+"locality": "Pembroke Dock",
+"postal_code": "SA72 6TP",
+"region": "Dyfed"
+},
+"sic_codes": [
+"86900"
 ]
 },
 "coh:08275579": {
@@ -109591,6 +109696,24 @@
 },
 "sic_codes": [
 "87900"
+]
+},
+"coh:09115837": {
+"company_name": "AUTOLUS LIMITED",
+"company_number": "09115837",
+"company_status": "active",
+"date_of_creation": "2014-07-03",
+"looked_up": "2026-12-21",
+"registered_office": {
+"address_line_1": "The Mediaworks",
+"address_line_2": "191 Wood Lane",
+"country": "England",
+"locality": "London",
+"postal_code": "W12 7FP"
+},
+"sic_codes": [
+"21100",
+"46460"
 ]
 },
 "coh:09119078": {
@@ -132049,6 +132172,23 @@
 "35130"
 ]
 },
+"coh:11775832": {
+"company_name": "GAIACODE LTD",
+"company_number": "11775832",
+"company_status": "active",
+"date_of_creation": "2019-01-18",
+"looked_up": "2026-12-21",
+"registered_office": {
+"address_line_1": "Dickers Farm Bramley Road",
+"address_line_2": "Silchester",
+"country": "United Kingdom",
+"locality": "Reading",
+"postal_code": "RG7 2LU"
+},
+"sic_codes": [
+"26511"
+]
+},
 "coh:11779744": {
 "company_name": "INFORMATION GOVERNANCE SERVICES LIMITED",
 "company_number": "11779744",
@@ -132416,6 +132556,24 @@
 },
 "sic_codes": [
 "43210"
+]
+},
+"coh:11836325": {
+"company_name": "HUMAN ECONOMICS LIMITED",
+"company_number": "11836325",
+"company_status": "active",
+"date_of_creation": "2019-02-19",
+"looked_up": "2026-12-21",
+"registered_office": {
+"address_line_1": "20 Leeside",
+"country": "England",
+"locality": "Barnet",
+"postal_code": "EN5 2PG",
+"region": "Hertfordshire"
+},
+"sic_codes": [
+"70229",
+"72200"
 ]
 },
 "coh:11839046": {
@@ -187707,6 +187865,22 @@
 "29201"
 ]
 },
+"name:alfa laval": {
+"company_name": "ALFA LAVAL LIMITED",
+"company_number": "00187261",
+"company_status": "active",
+"date_of_creation": "1923-01-22",
+"looked_up": "2026-12-21",
+"registered_office": {
+"address_line_1": "7 Doman Road",
+"address_line_2": "Camberley",
+"locality": "Surrey",
+"postal_code": "GU15 3DN"
+},
+"sic_codes": [
+"28290"
+]
+},
 "name:alfred bagnall sons midlands": {
 "company_name": "ALFRED BAGNALL & SONS (MIDLANDS) LIMITED",
 "company_number": "01042421",
@@ -194738,6 +194912,23 @@
 "70229"
 ]
 },
+"name:bridge civil engineering": {
+"company_name": "BRIDGE CIVIL ENGINEERING LIMITED",
+"company_number": "03149947",
+"company_status": "active",
+"date_of_creation": "1996-01-23",
+"looked_up": "2026-12-21",
+"registered_office": {
+"address_line_1": "Bridge Innovation Centre",
+"country": "United Kingdom",
+"locality": "Chudleigh",
+"postal_code": "TQ13 0DG",
+"region": "Newton Abbot"
+},
+"sic_codes": [
+"42990"
+]
+},
 "name:bridge homelessness to hope": {
 "company_name": "THE BRIDGE HOMELESSNESS TO HOPE",
 "company_number": "06883209",
@@ -196467,6 +196658,22 @@
 "sic_codes": [
 "62020",
 "70229"
+]
+},
+"name:calder conferences": {
+"company_name": "CALDER CONFERENCES LIMITED",
+"company_number": "03702902",
+"company_status": "active",
+"date_of_creation": "1999-01-27",
+"looked_up": "2026-12-21",
+"registered_office": {
+"address_line_1": "Unit 4 Woodside Court",
+"address_line_2": "Clayton Wood Rise",
+"locality": "Leeds",
+"postal_code": "LS16 6RF"
+},
+"sic_codes": [
+"55100"
 ]
 },
 "name:calderdale and huddersfield nhs foundation trust": {
@@ -201678,6 +201885,23 @@
 "looked_up": "2026-12-02",
 "not_found": true
 },
+"name:cook medical": {
+"company_name": "COOK MEDICAL LIMITED",
+"company_number": "08275455",
+"company_status": "dissolved",
+"date_of_creation": "2012-10-31",
+"looked_up": "2026-12-21",
+"registered_office": {
+"address_line_1": "Havenside Beach Road",
+"address_line_2": "Llanreath",
+"locality": "Pembroke Dock",
+"postal_code": "SA72 6TP",
+"region": "Dyfed"
+},
+"sic_codes": [
+"86900"
+]
+},
 "name:cool cats air conditioning services": {
 "company_name": "COOL CATS AIR CONDITIONING SERVICES LIMITED",
 "company_number": "14354123",
@@ -203063,6 +203287,10 @@
 "sic_codes": [
 "88990"
 ]
+},
+"name:cryo engineering gmbh": {
+"looked_up": "2026-12-21",
+"not_found": true
 },
 "name:csd gas": {
 "company_name": "CSD GAS LIMITED",
@@ -213783,6 +214011,23 @@
 "71111"
 ]
 },
+"name:gaiacode": {
+"company_name": "GAIACODE LTD",
+"company_number": "11775832",
+"company_status": "active",
+"date_of_creation": "2019-01-18",
+"looked_up": "2026-12-21",
+"registered_office": {
+"address_line_1": "Dickers Farm Bramley Road",
+"address_line_2": "Silchester",
+"country": "United Kingdom",
+"locality": "Reading",
+"postal_code": "RG7 2LU"
+},
+"sic_codes": [
+"26511"
+]
+},
 "name:gains cabs": {
 "looked_up": "2026-12-16",
 "not_found": true
@@ -220080,6 +220325,24 @@
 },
 "sic_codes": [
 "68209"
+]
+},
+"name:human economics": {
+"company_name": "HUMAN ECONOMICS LIMITED",
+"company_number": "11836325",
+"company_status": "active",
+"date_of_creation": "2019-02-19",
+"looked_up": "2026-12-21",
+"registered_office": {
+"address_line_1": "20 Leeside",
+"country": "England",
+"locality": "Barnet",
+"postal_code": "EN5 2PG",
+"region": "Hertfordshire"
+},
+"sic_codes": [
+"70229",
+"72200"
 ]
 },
 "name:human support group t as homecare support": {
@@ -238592,6 +238855,21 @@
 "43290"
 ]
 },
+"name:orrcam": {
+"company_name": "ORRCAM LIMITED",
+"company_number": "04098055",
+"company_status": "active",
+"date_of_creation": "2000-10-27",
+"looked_up": "2026-12-21",
+"registered_office": {
+"address_line_1": "16 Palewell Park",
+"address_line_2": "East Sheen London",
+"postal_code": "SW14 8JG"
+},
+"sic_codes": [
+"71121"
+]
+},
 "name:orsted power": {
 "company_name": "ORSTED POWER (UK) LIMITED",
 "company_number": "04984787",
@@ -248982,6 +249260,23 @@
 },
 "sic_codes": [
 "29201"
+]
+},
+"name:scc": {
+"company_name": "SCC PLC",
+"company_number": "04279856",
+"company_status": "active",
+"date_of_creation": "2001-08-31",
+"looked_up": "2026-12-21",
+"registered_office": {
+"address_line_1": "James House",
+"address_line_2": "Warwick Road",
+"locality": "Birmingham",
+"postal_code": "B11 2LE",
+"region": "West Midlands"
+},
+"sic_codes": [
+"70100"
 ]
 },
 "name:scheidt bachmann fare collection systems gmbh": {
