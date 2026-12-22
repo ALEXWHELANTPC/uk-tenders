@@ -1324,6 +1324,22 @@
 "47520"
 ]
 },
+"coh:00204227": {
+"company_name": "TAYCARE MEDICAL LIMITED",
+"company_number": "00204227",
+"company_status": "active",
+"date_of_creation": "1925-03-03",
+"looked_up": "2026-12-22",
+"registered_office": {
+"address_line_1": "Unit 2 Royds Close",
+"address_line_2": "Leeds",
+"postal_code": "LS12 6LL"
+},
+"sic_codes": [
+"32990",
+"47749"
+]
+},
 "coh:00206893": {
 "company_name": "THE SWISS LAUNDRY,LIMITED",
 "company_number": "00206893",
@@ -102264,6 +102280,22 @@
 "62090"
 ]
 },
+"coh:07725890": {
+"company_name": "INNAXYS LTD",
+"company_number": "07725890",
+"company_status": "active",
+"date_of_creation": "2011-08-02",
+"looked_up": "2026-12-22",
+"registered_office": {
+"address_line_1": "11 Monarch Way",
+"locality": "Heanor",
+"postal_code": "DE75 7SZ",
+"region": "Derbyshire"
+},
+"sic_codes": [
+"62090"
+]
+},
 "coh:07727357": {
 "company_name": "HEIDELBERG ENGINEERING LIMITED",
 "company_number": "07727357",
@@ -142083,6 +142115,24 @@
 },
 "sic_codes": [
 "68320"
+]
+},
+"coh:11761403": {
+"company_name": "NAVIGATR LIMITED",
+"company_number": "11761403",
+"company_status": "active",
+"date_of_creation": "2019-01-11",
+"looked_up": "2026-12-22",
+"registered_office": {
+"address_line_1": "Castleton Mill",
+"address_line_2": "Castleton Close",
+"country": "England",
+"locality": "Leeds",
+"postal_code": "LS12 2DS"
+},
+"sic_codes": [
+"62012",
+"62020"
 ]
 },
 "coh:11762567": {
@@ -276282,6 +276332,22 @@
 "region": "London"
 },
 "sic_codes": []
+},
+"name:taycare medical": {
+"company_name": "TAYCARE MEDICAL LIMITED",
+"company_number": "00204227",
+"company_status": "active",
+"date_of_creation": "1925-03-03",
+"looked_up": "2026-12-22",
+"registered_office": {
+"address_line_1": "Unit 2 Royds Close",
+"address_line_2": "Leeds",
+"postal_code": "LS12 6LL"
+},
+"sic_codes": [
+"32990",
+"47749"
+]
 },
 "name:tayfirth panelco scotland": {
 "looked_up": "2026-11-23",
