@@ -135554,6 +135554,22 @@
 "71129"
 ]
 },
+"coh:11323997": {
+"company_name": "ICEYE INFORMATION SOLUTIONS UK LTD",
+"company_number": "11323997",
+"company_status": "active",
+"date_of_creation": "2018-04-23",
+"looked_up": "2026-12-22",
+"registered_office": {
+"address_line_1": "12 New Fetter Lane",
+"country": "United Kingdom",
+"locality": "London",
+"postal_code": "EC4A 1JP"
+},
+"sic_codes": [
+"62090"
+]
+},
 "coh:11324057": {
 "company_name": "CKH IOD UK LIMITED",
 "company_number": "11324057",
@@ -159174,6 +159190,23 @@
 "70229",
 "71121",
 "71122"
+]
+},
+"coh:14470410": {
+"company_name": "IGUANA LTD",
+"company_number": "14470410",
+"company_status": "active",
+"date_of_creation": "2022-11-08",
+"looked_up": "2026-12-22",
+"registered_office": {
+"address_line_1": "Office Gold, Building 7 Floor 5 566 Chiswick High Road",
+"address_line_2": "Chiswick Business Park",
+"country": "England",
+"locality": "London",
+"postal_code": "W4 5YG"
+},
+"sic_codes": [
+"62012"
 ]
 },
 "coh:14473140": {
@@ -233682,6 +233715,22 @@
 "82990"
 ]
 },
+"name:iceye information solutions": {
+"company_name": "ICEYE INFORMATION SOLUTIONS UK LTD",
+"company_number": "11323997",
+"company_status": "active",
+"date_of_creation": "2018-04-23",
+"looked_up": "2026-12-22",
+"registered_office": {
+"address_line_1": "12 New Fetter Lane",
+"country": "United Kingdom",
+"locality": "London",
+"postal_code": "EC4A 1JP"
+},
+"sic_codes": [
+"62090"
+]
+},
 "name:icf consulting services": {
 "company_name": "ICF CONSULTING SERVICES LIMITED",
 "company_number": "04161656",
@@ -234069,6 +234118,23 @@
 },
 "sic_codes": [
 "74909"
+]
+},
+"name:iguana": {
+"company_name": "IGUANA LTD",
+"company_number": "14470410",
+"company_status": "active",
+"date_of_creation": "2022-11-08",
+"looked_up": "2026-12-22",
+"registered_office": {
+"address_line_1": "Office Gold, Building 7 Floor 5 566 Chiswick High Road",
+"address_line_2": "Chiswick Business Park",
+"country": "England",
+"locality": "London",
+"postal_code": "W4 5YG"
+},
+"sic_codes": [
+"62012"
 ]
 },
 "name:igus": {
