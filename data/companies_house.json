@@ -26423,6 +26423,23 @@
 "64205"
 ]
 },
+"coh:02398246": {
+"company_name": "AON UK GROUP LIMITED",
+"company_number": "02398246",
+"company_status": "active",
+"date_of_creation": "1989-06-26",
+"looked_up": "2026-12-22",
+"registered_office": {
+"address_line_1": "The Aon Centre The Leadenhall Building",
+"address_line_2": "122 Leadenhall Street",
+"country": "United Kingdom",
+"locality": "London",
+"postal_code": "EC3V 4AN"
+},
+"sic_codes": [
+"64205"
+]
+},
 "coh:02400439": {
 "company_name": "QUATTRO PLANT LIMITED",
 "company_number": "02400439",
@@ -33107,7 +33124,7 @@
 "company_number": "02804354",
 "company_status": "active",
 "date_of_creation": "1993-03-29",
-"looked_up": "2026-11-23",
+"looked_up": "2026-12-22",
 "registered_office": {
 "address_line_1": "34-37 Liverpool Street",
 "country": "England",
@@ -35500,6 +35517,21 @@
 },
 "sic_codes": [
 "82190"
+]
+},
+"coh:02931073": {
+"company_name": "JULIUS RUTHERFOORD & CO. LTD.",
+"company_number": "02931073",
+"company_status": "active",
+"date_of_creation": "1994-05-20",
+"looked_up": "2026-12-22",
+"registered_office": {
+"address_line_1": "12 Ingate Place",
+"locality": "London",
+"postal_code": "SW8 3NS"
+},
+"sic_codes": [
+"81299"
 ]
 },
 "coh:02931367": {
@@ -45830,6 +45862,24 @@
 "42990"
 ]
 },
+"coh:03566800": {
+"company_name": "IQVIA TECHNOLOGY SERVICES LTD.",
+"company_number": "03566800",
+"company_status": "active",
+"date_of_creation": "1998-05-19",
+"looked_up": "2026-12-22",
+"registered_office": {
+"address_line_1": "3 Forbury Place",
+"address_line_2": "23 Forbury Road",
+"country": "United Kingdom",
+"locality": "Reading",
+"postal_code": "RG1 3JH"
+},
+"sic_codes": [
+"62090",
+"63110"
+]
+},
 "coh:03571286": {
 "company_name": "CARE LINE HOMECARE LIMITED",
 "company_number": "03571286",
@@ -50595,7 +50645,7 @@
 "company_number": "03880506",
 "company_status": "active",
 "date_of_creation": "1999-11-19",
-"looked_up": "2026-11-23",
+"looked_up": "2026-12-22",
 "registered_office": {
 "address_line_1": "Third Floor Summit House",
 "address_line_2": "12 Red Lion Square",
@@ -68658,6 +68708,24 @@
 "86900"
 ]
 },
+"coh:05008876": {
+"company_name": "LOGIC FIRE AND SECURITY LTD",
+"company_number": "05008876",
+"company_status": "active",
+"date_of_creation": "2004-01-07",
+"looked_up": "2026-12-22",
+"registered_office": {
+"address_line_1": "Complii House Avonbury Business Park",
+"address_line_2": "Howes Lane",
+"country": "United Kingdom",
+"locality": "Bicester",
+"postal_code": "OX26 2UA",
+"region": "Oxfordshire"
+},
+"sic_codes": [
+"80200"
+]
+},
 "coh:05010090": {
 "company_name": "MULTIVERSE LIMITED",
 "company_number": "05010090",
@@ -82495,6 +82563,24 @@
 "63990"
 ]
 },
+"coh:06309686": {
+"company_name": "CENTRIFUGE CONSULTING LTD",
+"company_number": "06309686",
+"company_status": "active",
+"date_of_creation": "2007-07-11",
+"looked_up": "2026-12-22",
+"registered_office": {
+"address_line_1": "Halidon House 17d Windmill Way West",
+"address_line_2": "Ramparts Business Park",
+"country": "England",
+"locality": "Berwick Upon Tweed",
+"postal_code": "TD15 1TB",
+"region": "Northumberland"
+},
+"sic_codes": [
+"70229"
+]
+},
 "coh:06310077": {
 "company_name": "BLOOMFIELD COMPOSTING LIMITED",
 "company_number": "06310077",
@@ -86640,6 +86726,23 @@
 "region": "Hampshire"
 },
 "sic_codes": []
+},
+"coh:06661488": {
+"company_name": "ESSENTIAL COMPUTING LIMITED",
+"company_number": "06661488",
+"company_status": "active",
+"date_of_creation": "2008-07-31",
+"looked_up": "2026-12-22",
+"registered_office": {
+"address_line_1": "Unit 2 Marine View Office Park",
+"address_line_2": "42 Martingale Way",
+"locality": "Portishead",
+"postal_code": "BS20 7AW",
+"region": "Bristol"
+},
+"sic_codes": [
+"62020"
+]
 },
 "coh:06662138": {
 "company_name": "INTEN LIMITED",
@@ -137180,6 +137283,24 @@
 "96040"
 ]
 },
+"coh:11495848": {
+"company_name": "MEANTIME AMAT LIMITED",
+"company_number": "11495848",
+"company_status": "active",
+"date_of_creation": "2018-08-02",
+"looked_up": "2026-12-22",
+"registered_office": {
+"address_line_1": "The Old Police Station",
+"address_line_2": "62 Chapel Street",
+"country": "United Kingdom",
+"locality": "Salford",
+"postal_code": "M3 7AA",
+"region": "Greater Manchester"
+},
+"sic_codes": [
+"62012"
+]
+},
 "coh:11497145": {
 "company_name": "ABSOLUTE PLUMBING AND MAINTENANCE LIMITED",
 "company_number": "11497145",
@@ -175966,6 +176087,10 @@
 "looked_up": "2026-12-07",
 "not_found": true
 },
+"coh:4142508": {
+"looked_up": "2026-12-22",
+"not_found": true
+},
 "coh:4169879": {
 "looked_up": "2026-11-23",
 "not_found": true
@@ -211259,6 +211384,25 @@
 "looked_up": "2026-12-11",
 "not_found": true
 },
+"name:charterhouse voice data": {
+"company_name": "CHARTERHOUSE VOICE & DATA LIMITED",
+"company_number": "02804354",
+"company_status": "active",
+"date_of_creation": "1993-03-29",
+"looked_up": "2026-12-22",
+"registered_office": {
+"address_line_1": "34-37 Liverpool Street",
+"country": "England",
+"locality": "London",
+"postal_code": "EC2M 7PP"
+},
+"sic_codes": [
+"46660",
+"61900",
+"62020",
+"62090"
+]
+},
 "name:chas stewart plumbing heating engineers": {
 "company_name": "CHAS. STEWART PLUMBING & HEATING ENGINEERS LTD.",
 "company_number": "SC149957",
@@ -222053,6 +222197,23 @@
 },
 "sic_codes": [
 "62012",
+"62020"
+]
+},
+"name:essential computing": {
+"company_name": "ESSENTIAL COMPUTING LIMITED",
+"company_number": "06661488",
+"company_status": "active",
+"date_of_creation": "2008-07-31",
+"looked_up": "2026-12-22",
+"registered_office": {
+"address_line_1": "Unit 2 Marine View Office Park",
+"address_line_2": "42 Martingale Way",
+"locality": "Portishead",
+"postal_code": "BS20 7AW",
+"region": "Bristol"
+},
+"sic_codes": [
 "62020"
 ]
 },
@@ -235838,6 +235999,24 @@
 "73200"
 ]
 },
+"name:iqvia technology services": {
+"company_name": "IQVIA TECHNOLOGY SERVICES LTD.",
+"company_number": "03566800",
+"company_status": "active",
+"date_of_creation": "1998-05-19",
+"looked_up": "2026-12-22",
+"registered_office": {
+"address_line_1": "3 Forbury Place",
+"address_line_2": "23 Forbury Road",
+"country": "United Kingdom",
+"locality": "Reading",
+"postal_code": "RG1 3JH"
+},
+"sic_codes": [
+"62090",
+"63110"
+]
+},
 "name:ir energy": {
 "company_name": "IR ENERGY LTD",
 "company_number": "15218003",
@@ -238025,6 +238204,21 @@
 },
 "sic_codes": [
 "43390"
+]
+},
+"name:julius rutherfoord": {
+"company_name": "JULIUS RUTHERFOORD & CO. LTD.",
+"company_number": "02931073",
+"company_status": "active",
+"date_of_creation": "1994-05-20",
+"looked_up": "2026-12-22",
+"registered_office": {
+"address_line_1": "12 Ingate Place",
+"locality": "London",
+"postal_code": "SW8 3NS"
+},
+"sic_codes": [
+"81299"
 ]
 },
 "name:juniper education": {
@@ -241997,6 +242191,24 @@
 "name:loggerhead instruments": {
 "looked_up": "2026-11-23",
 "not_found": true
+},
+"name:logic fire and security": {
+"company_name": "LOGIC FIRE AND SECURITY LTD",
+"company_number": "05008876",
+"company_status": "active",
+"date_of_creation": "2004-01-07",
+"looked_up": "2026-12-22",
+"registered_office": {
+"address_line_1": "Complii House Avonbury Business Park",
+"address_line_2": "Howes Lane",
+"country": "United Kingdom",
+"locality": "Bicester",
+"postal_code": "OX26 2UA",
+"region": "Oxfordshire"
+},
+"sic_codes": [
+"80200"
+]
 },
 "name:logistics": {
 "company_name": "LOGISTICS UK LIMITED",
@@ -265645,6 +265857,23 @@
 "registered_office": {},
 "sic_codes": []
 },
+"name:slr consulting": {
+"company_name": "SLR CONSULTING LIMITED",
+"company_number": "03880506",
+"company_status": "active",
+"date_of_creation": "1999-11-19",
+"looked_up": "2026-12-22",
+"registered_office": {
+"address_line_1": "Third Floor Summit House",
+"address_line_2": "12 Red Lion Square",
+"country": "England",
+"locality": "London",
+"postal_code": "WC1R 4QH"
+},
+"sic_codes": [
+"74901"
+]
+},
 "name:sm cars": {
 "company_name": "SM CARS LIMITED",
 "company_number": "NI618060",
@@ -275655,6 +275884,10 @@
 "sic_codes": [
 "65120"
 ]
+},
+"name:vetspeed t a novus environmental": {
+"looked_up": "2026-12-22",
+"not_found": true
 },
 "name:vev services": {
 "company_name": "VEV SERVICES LIMITED",
