@@ -40262,6 +40262,23 @@
 "43210"
 ]
 },
+"coh:03197219": {
+"company_name": "HEALTH FOR ALL (LEEDS) LTD",
+"company_number": "03197219",
+"company_status": "active",
+"date_of_creation": "1996-05-13",
+"looked_up": "2026-12-22",
+"registered_office": {
+"address_line_1": "Tenants Hall Enterprise Centre Acre Close",
+"address_line_2": "Middleton",
+"locality": "Leeds",
+"postal_code": "LS10 4HX",
+"region": "West Yorkshire"
+},
+"sic_codes": [
+"86900"
+]
+},
 "coh:03198823": {
 "company_name": "M GROUP TELECOM (TECHNOLOGY SERVICES) LIMITED",
 "company_number": "03198823",
@@ -122484,6 +122501,24 @@
 },
 "sic_codes": [
 "82990"
+]
+},
+"coh:09890548": {
+"company_name": "KIN&CO ENTERPRISES LIMITED",
+"company_number": "09890548",
+"company_status": "active",
+"date_of_creation": "2015-11-26",
+"looked_up": "2026-12-22",
+"registered_office": {
+"address_line_1": "St James' Hall",
+"address_line_2": "Mill Road",
+"country": "England",
+"locality": "Lancing",
+"postal_code": "BN15 0PT",
+"region": "West Sussex"
+},
+"sic_codes": [
+"70229"
 ]
 },
 "coh:09893407": {
@@ -245890,6 +245925,10 @@
 "sic_codes": [
 "43999"
 ]
+},
+"name:mgm timber": {
+"looked_up": "2026-12-22",
+"not_found": true
 },
 "name:mhb consultants": {
 "company_name": "MHB CONSULTANTS LTD",
