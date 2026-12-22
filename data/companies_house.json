@@ -990,6 +990,23 @@
 "47990"
 ]
 },
+"coh:00172105": {
+"company_name": "MILLIKEN INDUSTRIALS LIMITED",
+"company_number": "00172105",
+"company_status": "active",
+"date_of_creation": "1920-12-17",
+"looked_up": "2026-12-22",
+"registered_office": {
+"address_line_1": "Beech Hill Plant",
+"address_line_2": "Gidlow Lane",
+"locality": "Wigan",
+"postal_code": "WN6 8RN",
+"region": "Lancashire"
+},
+"sic_codes": [
+"13931"
+]
+},
 "coh:00176558": {
 "company_name": "MICRONCLEAN LIMITED",
 "company_number": "00176558",
@@ -41335,6 +41352,23 @@
 },
 "sic_codes": [
 "82990"
+]
+},
+"coh:03211815": {
+"company_name": "THE NELSON TRUST",
+"company_number": "03211815",
+"company_status": "active",
+"date_of_creation": "1996-06-13",
+"looked_up": "2026-12-22",
+"registered_office": {
+"address_line_1": "Nelson House Brimscombe Hill",
+"address_line_2": "Brimscombe",
+"locality": "Stroud",
+"postal_code": "GL5 2QP",
+"region": "Gloucestershire"
+},
+"sic_codes": [
+"86900"
 ]
 },
 "coh:03211899": {
@@ -254385,6 +254419,23 @@
 "name:nelson b v": {
 "looked_up": "2026-12-02",
 "not_found": true
+},
+"name:nelson trust": {
+"company_name": "THE NELSON TRUST",
+"company_number": "03211815",
+"company_status": "active",
+"date_of_creation": "1996-06-13",
+"looked_up": "2026-12-22",
+"registered_office": {
+"address_line_1": "Nelson House Brimscombe Hill",
+"address_line_2": "Brimscombe",
+"locality": "Stroud",
+"postal_code": "GL5 2QP",
+"region": "Gloucestershire"
+},
+"sic_codes": [
+"86900"
+]
 },
 "name:nene rivers trust cio": {
 "company_name": "NENE RIVERS TRUST CIO",
