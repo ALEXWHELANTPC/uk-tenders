@@ -3494,6 +3494,24 @@
 "43999"
 ]
 },
+"coh:00487967": {
+"company_name": "DUNCAN CAMERON & HUTCHINSON LIMITED",
+"company_number": "00487967",
+"company_status": "active",
+"date_of_creation": "1950-11-04",
+"looked_up": "2026-12-23",
+"registered_office": {
+"address_line_1": "Eastern House",
+"address_line_2": "Priors Way",
+"locality": "Coggeshall",
+"postal_code": "CO6 1TW",
+"region": "Essex"
+},
+"sic_codes": [
+"41201",
+"41202"
+]
+},
 "coh:00488182": {
 "company_name": "CORPORATE TRAVEL MANAGEMENT (NORTH) LIMITED",
 "company_number": "00488182",
@@ -11838,6 +11856,24 @@
 "sic_codes": [
 "41201",
 "41202"
+]
+},
+"coh:01236355": {
+"company_name": "LOGMOOR LIMITED",
+"company_number": "01236355",
+"company_status": "active",
+"date_of_creation": "1975-12-04",
+"looked_up": "2026-12-23",
+"registered_office": {
+"address_line_1": "Lifford Hall Lifford Lane",
+"address_line_2": "Kings Norton",
+"locality": "Birmingham",
+"postal_code": "B30 3JN",
+"region": "West Midlands"
+},
+"sic_codes": [
+"43290",
+"46130"
 ]
 },
 "coh:01236981": {
@@ -31431,6 +31467,22 @@
 },
 "sic_codes": [
 "82990"
+]
+},
+"coh:02676859": {
+"company_name": "OPERATIONAL RESEARCH IN HEALTH LIMITED",
+"company_number": "02676859",
+"company_status": "active",
+"date_of_creation": "1992-01-13",
+"looked_up": "2026-12-23",
+"registered_office": {
+"address_line_1": "3 Queens Road",
+"country": "England",
+"locality": "Reading",
+"postal_code": "RG1 4AR"
+},
+"sic_codes": [
+"70229"
 ]
 },
 "coh:02677625": {
@@ -57247,6 +57299,22 @@
 "43220"
 ]
 },
+"coh:04159006": {
+"company_name": "WSP LIMITED",
+"company_number": "04159006",
+"company_status": "active",
+"date_of_creation": "2001-02-13",
+"looked_up": "2026-12-23",
+"registered_office": {
+"address_line_1": "39b Portsmouth Road",
+"locality": "Cobham",
+"postal_code": "KT11 1JQ",
+"region": "Surrey"
+},
+"sic_codes": [
+"93199"
+]
+},
 "coh:04159605": {
 "company_name": "R AND S MEDICAL AND ALLIED SERVICES LIMITED",
 "company_number": "04159605",
@@ -63048,6 +63116,25 @@
 },
 "sic_codes": [
 "47990"
+]
+},
+"coh:04509224": {
+"company_name": "MIDDLESBROUGH VOLUNTARY DEVELOPMENT AGENCY",
+"company_number": "04509224",
+"company_status": "active",
+"date_of_creation": "2002-08-12",
+"looked_up": "2026-12-23",
+"registered_office": {
+"address_line_1": "Broadcasting House 2nd Floor Vanguard Suite",
+"address_line_2": "Gilkes Street",
+"country": "England",
+"locality": "Middlesbrough",
+"postal_code": "TS1 5JA"
+},
+"sic_codes": [
+"63990",
+"82990",
+"94990"
 ]
 },
 "coh:04511434": {
@@ -93985,6 +94072,23 @@
 "82990"
 ]
 },
+"coh:07057253": {
+"company_name": "TAYLOR LEWIS LIMITED",
+"company_number": "07057253",
+"company_status": "active",
+"date_of_creation": "2009-10-26",
+"looked_up": "2026-12-23",
+"registered_office": {
+"address_line_1": "Unit 1c The Venture Centre Yeoford Way",
+"address_line_2": "Matford",
+"locality": "Exeter",
+"postal_code": "EX2 8LB",
+"region": "Devon"
+},
+"sic_codes": [
+"74902"
+]
+},
 "coh:07057259": {
 "company_name": "HYPER TALENT SOLUTIONS LTD",
 "company_number": "07057259",
@@ -98670,7 +98774,7 @@
 "company_number": "07427653",
 "company_status": "active",
 "date_of_creation": "2010-11-02",
-"looked_up": "2026-12-04",
+"looked_up": "2026-12-23",
 "registered_office": {
 "address_line_1": "23a Picton House Hussar Court",
 "country": "United Kingdom",
@@ -104495,6 +104599,24 @@
 "41100",
 "42220",
 "43390"
+]
+},
+"coh:07907722": {
+"company_name": "MLCS3 LTD",
+"company_number": "07907722",
+"company_status": "active",
+"date_of_creation": "2012-01-12",
+"looked_up": "2026-12-23",
+"registered_office": {
+"address_line_1": "Office 2 Ellenbrook Village Centre",
+"address_line_2": "Morston Close",
+"country": "England",
+"locality": "Worsley",
+"postal_code": "M28 1PB",
+"region": "Greater Manchester"
+},
+"sic_codes": [
+"62012"
 ]
 },
 "coh:07909149": {
@@ -116005,6 +116127,22 @@
 },
 "sic_codes": [
 "70229"
+]
+},
+"coh:08942031": {
+"company_name": "INTELLIGENT SAFETY LIMITED",
+"company_number": "08942031",
+"company_status": "active",
+"date_of_creation": "2014-03-17",
+"looked_up": "2026-12-23",
+"registered_office": {
+"address_line_1": "6 Stonehaven 37 Wickham Road",
+"country": "England",
+"locality": "Beckenham",
+"postal_code": "BR3 6LZ"
+},
+"sic_codes": [
+"62090"
 ]
 },
 "coh:08942997": {
@@ -134569,7 +134707,7 @@
 "company_number": "10958787",
 "company_status": "active",
 "date_of_creation": "2017-09-12",
-"looked_up": "2026-11-27",
+"looked_up": "2026-12-23",
 "registered_office": {
 "address_line_1": "Consort House",
 "address_line_2": "12 South Parade",
@@ -141226,6 +141364,24 @@
 "sic_codes": [
 "78109",
 "78200"
+]
+},
+"coh:11651149": {
+"company_name": "JBM ELECTRICAL SERVICES LTD",
+"company_number": "11651149",
+"company_status": "active",
+"date_of_creation": "2018-10-30",
+"looked_up": "2026-12-23",
+"registered_office": {
+"address_line_1": "Anglia House 6 Central Avenue, St Andrews Business Park",
+"address_line_2": "Thorpe St Andrew",
+"country": "England",
+"locality": "Norwich",
+"postal_code": "NR7 0HR",
+"region": "Norfolk"
+},
+"sic_codes": [
+"43210"
 ]
 },
 "coh:11651521": {
@@ -159361,6 +159517,24 @@
 "74909"
 ]
 },
+"coh:14028001": {
+"company_name": "CARROLL GROUP LIMITED",
+"company_number": "14028001",
+"company_status": "active",
+"date_of_creation": "2022-04-05",
+"looked_up": "2026-12-23",
+"registered_office": {
+"address_line_1": "Carroll House Unit 8 Tiger Court",
+"address_line_2": "Kings Business Park",
+"country": "England",
+"locality": "Knowsley",
+"postal_code": "L34 1PJ",
+"region": "Liverpool"
+},
+"sic_codes": [
+"41100"
+]
+},
 "coh:14030335": {
 "company_name": "GRATTON CONSTRUCTION LIMITED",
 "company_number": "14030335",
@@ -160442,6 +160616,23 @@
 "43210",
 "43220",
 "43390"
+]
+},
+"coh:14184349": {
+"company_name": "4UM THEATRE LTD",
+"company_number": "14184349",
+"company_status": "active",
+"date_of_creation": "2022-06-20",
+"looked_up": "2026-12-23",
+"registered_office": {
+"address_line_1": "1192 Rochdale Road",
+"country": "England",
+"locality": "Manchester",
+"postal_code": "M9 6FR"
+},
+"sic_codes": [
+"85590",
+"85600"
 ]
 },
 "coh:14184907": {
@@ -174507,6 +174698,25 @@
 "86220"
 ]
 },
+"coh:16450616": {
+"company_name": "ENVIRO BUILT LTD",
+"company_number": "16450616",
+"company_status": "active",
+"date_of_creation": "2025-05-14",
+"looked_up": "2026-12-23",
+"registered_office": {
+"address_line_1": "128 City Road",
+"country": "United Kingdom",
+"locality": "London",
+"postal_code": "EC1V 2NX"
+},
+"sic_codes": [
+"39000",
+"41201",
+"41202",
+"74901"
+]
+},
 "coh:16455895": {
 "company_name": "AURELIUS TECHNOLOGIES LTD",
 "company_number": "16455895",
@@ -175388,6 +175598,22 @@
 },
 "sic_codes": [
 "47530"
+]
+},
+"coh:16653975": {
+"company_name": "BURKINSHAW SURVEYING LIMITED",
+"company_number": "16653975",
+"company_status": "active",
+"date_of_creation": "2025-08-15",
+"looked_up": "2026-12-23",
+"registered_office": {
+"address_line_1": "32 Acland Crescent",
+"country": "England",
+"locality": "London",
+"postal_code": "SE5 8EQ"
+},
+"sic_codes": [
+"43999"
 ]
 },
 "coh:16655041": {
@@ -200007,6 +200233,23 @@
 "61900"
 ]
 },
+"name:4um theatre": {
+"company_name": "4UM THEATRE LTD",
+"company_number": "14184349",
+"company_status": "active",
+"date_of_creation": "2022-06-20",
+"looked_up": "2026-12-23",
+"registered_office": {
+"address_line_1": "1192 Rochdale Road",
+"country": "England",
+"locality": "Manchester",
+"postal_code": "M9 6FR"
+},
+"sic_codes": [
+"85590",
+"85600"
+]
+},
 "name:4wards multi activity": {
 "looked_up": "2026-12-09",
 "not_found": true
@@ -212165,6 +212408,22 @@
 },
 "sic_codes": []
 },
+"name:burkinshaw surveying": {
+"company_name": "BURKINSHAW SURVEYING LIMITED",
+"company_number": "16653975",
+"company_status": "active",
+"date_of_creation": "2025-08-15",
+"looked_up": "2026-12-23",
+"registered_office": {
+"address_line_1": "32 Acland Crescent",
+"country": "England",
+"locality": "London",
+"postal_code": "SE5 8EQ"
+},
+"sic_codes": [
+"43999"
+]
+},
 "name:burlington waugh": {
 "company_name": "BURLINGTON WAUGH LTD",
 "company_number": "SC412905",
@@ -221024,6 +221283,24 @@
 "49320"
 ]
 },
+"name:data city innovations": {
+"company_name": "DATA CITY INNOVATIONS LTD",
+"company_number": "10958787",
+"company_status": "active",
+"date_of_creation": "2017-09-12",
+"looked_up": "2026-12-23",
+"registered_office": {
+"address_line_1": "Consort House",
+"address_line_2": "12 South Parade",
+"country": "United Kingdom",
+"locality": "Leeds",
+"postal_code": "LS1 5QS"
+},
+"sic_codes": [
+"62020",
+"62090"
+]
+},
 "name:data path office network services": {
 "company_name": "DATA-PATH OFFICE NETWORK SERVICES LIMITED",
 "company_number": "02117166",
@@ -226280,6 +226557,25 @@
 },
 "sic_codes": [
 "38220"
+]
+},
+"name:enviro built": {
+"company_name": "ENVIRO BUILT LTD",
+"company_number": "16450616",
+"company_status": "active",
+"date_of_creation": "2025-05-14",
+"looked_up": "2026-12-23",
+"registered_office": {
+"address_line_1": "128 City Road",
+"country": "United Kingdom",
+"locality": "London",
+"postal_code": "EC1V 2NX"
+},
+"sic_codes": [
+"39000",
+"41201",
+"41202",
+"74901"
 ]
 },
 "name:environmental combustion technologies": {
@@ -245570,6 +245866,10 @@
 "47300"
 ]
 },
+"name:lakeside travel services t a transcare": {
+"looked_up": "2026-12-23",
+"not_found": true
+},
 "name:lambert labs": {
 "company_name": "LAMBERT LABS LTD",
 "company_number": "10709468",
@@ -263069,6 +263369,10 @@
 "74909"
 ]
 },
+"name:procom im t a procom group": {
+"looked_up": "2026-12-23",
+"not_found": true
+},
 "name:procon management services t a procon modular": {
 "looked_up": "2026-12-11",
 "not_found": true
@@ -263989,6 +264293,23 @@
 "looked_up": "2026-12-03",
 "registered_office": {},
 "sic_codes": []
+},
+"name:pvr contracting": {
+"company_name": "PVR CONTRACTING LIMITED",
+"company_number": "07427653",
+"company_status": "active",
+"date_of_creation": "2010-11-02",
+"looked_up": "2026-12-23",
+"registered_office": {
+"address_line_1": "23a Picton House Hussar Court",
+"country": "United Kingdom",
+"locality": "Waterlooville",
+"postal_code": "PO7 7SQ",
+"region": "Hampshire"
+},
+"sic_codes": [
+"43999"
+]
 },
 "name:pwc": {
 "looked_up": "2026-12-16",
@@ -265196,6 +265517,10 @@
 "sic_codes": [
 "53202"
 ]
+},
+"name:rapleys": {
+"looked_up": "2026-12-23",
+"not_found": true
 },
 "name:rapleys liability partnership": {
 "company_name": "RAPLEYS LIMITED LIABILITY PARTNERSHIP",
@@ -268173,6 +268498,10 @@
 "72200",
 "96090"
 ]
+},
+"name:rs aqua": {
+"looked_up": "2026-12-23",
+"not_found": true
 },
 "name:rs coaches": {
 "looked_up": "2026-11-26",
@@ -272093,6 +272422,10 @@
 "86900",
 "88990"
 ]
+},
+"name:social telecoms": {
+"looked_up": "2026-12-23",
+"not_found": true
 },
 "name:socialsign t a orlo": {
 "looked_up": "2026-11-23",
@@ -276684,6 +277017,23 @@
 "name:tayfirth panelco scotland": {
 "looked_up": "2026-11-23",
 "not_found": true
+},
+"name:taylor lewis": {
+"company_name": "TAYLOR LEWIS LIMITED",
+"company_number": "07057253",
+"company_status": "active",
+"date_of_creation": "2009-10-26",
+"looked_up": "2026-12-23",
+"registered_office": {
+"address_line_1": "Unit 1c The Venture Centre Yeoford Way",
+"address_line_2": "Matford",
+"locality": "Exeter",
+"postal_code": "EX2 8LB",
+"region": "Devon"
+},
+"sic_codes": [
+"74902"
+]
 },
 "name:taylor mckenzie research marketing": {
 "company_name": "TAYLOR MCKENZIE RESEARCH & MARKETING LTD.",
@@ -285712,6 +286062,10 @@
 "sic_codes": [
 "33190"
 ]
+},
+"name:yayasan sastra lestari": {
+"looked_up": "2026-12-23",
+"not_found": true
 },
 "name:ybc cleaning services": {
 "company_name": "YBC CLEANING SERVICES LIMITED",
