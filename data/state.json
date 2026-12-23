@@ -10,7 +10,7 @@
       "covered_to": "2026-12-23T13:15:24"
     },
     "sell2wales": {
-      "last_failure": "2026-12-23T14:15:24"
+      "last_failure": "2026-12-23T14:24:57"
     },
     "find_a_tender": {
       "last_success": "2026-12-23T14:15:24",
@@ -18,17 +18,8 @@
       "last_failure": "2026-12-04T16:15:15"
     }
   },
-  "last_run": "2026-12-23T14:15:24",
+  "last_run": "2026-12-23T14:24:57",
   "last_totals": {
-    "Contracts Finder": {
-      "pages": 1,
-      "errors": 0,
-      "releases": 9,
-      "new": 3,
-      "updated": 0,
-      "partial": false,
-      "covered_to": "2026-12-23T14:15:24"
-    },
     "Sell2Wales": {
       "pages": 0,
       "errors": 3,
@@ -36,21 +27,12 @@
       "new": 0,
       "updated": 0,
       "partial": false
-    },
-    "Find a Tender": {
-      "pages": 2,
-      "errors": 0,
-      "releases": 129,
-      "new": 50,
-      "updated": 0,
-      "partial": false,
-      "covered_to": "2026-12-23T14:15:24"
     }
   },
   "last_portal": {
     "enabled": true,
-    "notices": 53,
-    "profiles": 33,
+    "notices": 0,
+    "profiles": 0,
     "matches": 0
   }
 }
