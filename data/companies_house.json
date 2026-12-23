@@ -13299,6 +13299,23 @@
 "49390"
 ]
 },
+"coh:01341453": {
+"company_name": "CLARKE ENERGY LIMITED",
+"company_number": "01341453",
+"company_status": "active",
+"date_of_creation": "1977-11-30",
+"looked_up": "2026-12-23",
+"registered_office": {
+"address_line_1": "Power House, Senator Point",
+"address_line_2": "South Boundary Road, Knowsley",
+"locality": "Indust, Liverpool",
+"postal_code": "L33 7RR",
+"region": "Merseyside"
+},
+"sic_codes": [
+"35110"
+]
+},
 "coh:01341494": {
 "company_name": "NAZEING HEATING LIMITED",
 "company_number": "01341494",
@@ -69340,6 +69357,23 @@
 "55900",
 "86900",
 "88990"
+]
+},
+"coh:04936525": {
+"company_name": "BALLYMORE LIMITED",
+"company_number": "04936525",
+"company_status": "active",
+"date_of_creation": "2003-10-17",
+"looked_up": "2026-12-23",
+"registered_office": {
+"address_line_1": "4th Floor 161 Marsh Wall",
+"country": "United Kingdom",
+"locality": "London",
+"postal_code": "E14 9SJ",
+"region": "England And Wales"
+},
+"sic_codes": [
+"70100"
 ]
 },
 "coh:04937556": {
@@ -148354,6 +148388,22 @@
 "41100"
 ]
 },
+"coh:12460420": {
+"company_name": "LATERAL PARTNERS LIMITED",
+"company_number": "12460420",
+"company_status": "active",
+"date_of_creation": "2020-02-13",
+"looked_up": "2026-12-23",
+"registered_office": {
+"address_line_1": "28 Fitzroy Square",
+"country": "England",
+"locality": "London",
+"postal_code": "W1T 6DD"
+},
+"sic_codes": [
+"82990"
+]
+},
 "coh:12464515": {
 "company_name": "LOGIC RENT LTD",
 "company_number": "12464515",
@@ -154126,6 +154176,23 @@
 },
 "sic_codes": [
 "74901"
+]
+},
+"coh:13245721": {
+"company_name": "URBÀ CONSULTING LTD",
+"company_number": "13245721",
+"company_status": "active",
+"date_of_creation": "2021-03-04",
+"looked_up": "2026-12-23",
+"registered_office": {
+"address_line_1": "124 City Road",
+"country": "England",
+"locality": "London",
+"postal_code": "EC1V 2NX"
+},
+"sic_codes": [
+"41100",
+"71112"
 ]
 },
 "coh:13249313": {
@@ -207722,6 +207789,23 @@
 "62090"
 ]
 },
+"name:ballymore": {
+"company_name": "BALLYMORE LIMITED",
+"company_number": "04936525",
+"company_status": "active",
+"date_of_creation": "2003-10-17",
+"looked_up": "2026-12-23",
+"registered_office": {
+"address_line_1": "4th Floor 161 Marsh Wall",
+"country": "United Kingdom",
+"locality": "London",
+"postal_code": "E14 9SJ",
+"region": "England And Wales"
+},
+"sic_codes": [
+"70100"
+]
+},
 "name:balm davies": {
 "company_name": "BALM & DAVIES LIMITED",
 "company_number": "04042081",
@@ -245688,6 +245772,22 @@
 "name:latcham insight trading as consumer intelligence": {
 "looked_up": "2026-11-23",
 "not_found": true
+},
+"name:lateral partners": {
+"company_name": "LATERAL PARTNERS LIMITED",
+"company_number": "12460420",
+"company_status": "active",
+"date_of_creation": "2020-02-13",
+"looked_up": "2026-12-23",
+"registered_office": {
+"address_line_1": "28 Fitzroy Square",
+"country": "England",
+"locality": "London",
+"postal_code": "W1T 6DD"
+},
+"sic_codes": [
+"82990"
+]
 },
 "name:latus group": {
 "company_name": "LATUS GROUP (UK) LTD",
