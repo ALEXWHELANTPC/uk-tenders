@@ -16090,6 +16090,23 @@
 "56290"
 ]
 },
+"coh:01569200": {
+"company_name": "GAS ARC GROUP LIMITED",
+"company_number": "01569200",
+"company_status": "active",
+"date_of_creation": "1981-06-22",
+"looked_up": "2026-12-23",
+"registered_office": {
+"address_line_1": "Theobalds Business Park Innovation Place, Platinum Way",
+"address_line_2": "Cheshunt",
+"country": "United Kingdom",
+"locality": "Waltham Cross",
+"postal_code": "EN8 8YD"
+},
+"sic_codes": [
+"28490"
+]
+},
 "coh:01569304": {
 "company_name": "PARK LANE LIMITED",
 "company_number": "01569304",
@@ -103786,6 +103803,22 @@
 "86101"
 ]
 },
+"coh:07698405": {
+"company_name": "YOUNG WOMEN'S HOUSING PROJECT",
+"company_number": "07698405",
+"company_status": "active",
+"date_of_creation": "2011-07-08",
+"looked_up": "2026-12-23",
+"registered_office": {
+"address_line_1": "35 Wilkinson Street",
+"care_of": "HOLLIS AND CO",
+"locality": "Sheffield",
+"postal_code": "S10 2GB"
+},
+"sic_codes": [
+"87900"
+]
+},
 "coh:07700391": {
 "company_name": "FIRA SOFTWARE LTD",
 "company_number": "07700391",
@@ -106994,6 +107027,23 @@
 "sic_codes": [
 "61100",
 "61200"
+]
+},
+"coh:07958821": {
+"company_name": "CSL ASSOCIATES LIMITED",
+"company_number": "07958821",
+"company_status": "active",
+"date_of_creation": "2012-02-21",
+"looked_up": "2026-12-23",
+"registered_office": {
+"address_line_1": "Holbeche House 437 Shirley Road",
+"address_line_2": "Acocks Green",
+"country": "England",
+"locality": "Birmingham",
+"postal_code": "B27 7NX"
+},
+"sic_codes": [
+"62030"
 ]
 },
 "coh:07958927": {
@@ -224857,6 +224907,23 @@
 "name:csg cleaning pty": {
 "looked_up": "2026-11-23",
 "not_found": true
+},
+"name:csl associates": {
+"company_name": "CSL ASSOCIATES LIMITED",
+"company_number": "07958821",
+"company_status": "active",
+"date_of_creation": "2012-02-21",
+"looked_up": "2026-12-23",
+"registered_office": {
+"address_line_1": "Holbeche House 437 Shirley Road",
+"address_line_2": "Acocks Green",
+"country": "England",
+"locality": "Birmingham",
+"postal_code": "B27 7NX"
+},
+"sic_codes": [
+"62030"
+]
 },
 "name:css europe": {
 "company_name": "CSS EUROPE LIMITED",
