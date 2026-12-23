@@ -3530,6 +3530,23 @@
 "79110"
 ]
 },
+"coh:00488961": {
+"company_name": "VACULUG LIMITED",
+"company_number": "00488961",
+"company_status": "active",
+"date_of_creation": "1950-12-01",
+"looked_up": "2026-12-23",
+"registered_office": {
+"address_line_1": "Gonerby Road",
+"address_line_2": "Gonerby Hill Foot",
+"locality": "Grantham",
+"postal_code": "NG31 8HE",
+"region": "Lincolnshire"
+},
+"sic_codes": [
+"22110"
+]
+},
 "coh:00490674": {
 "company_name": "TOTAL INTEGRATED SOLUTIONS LIMITED",
 "company_number": "00490674",
@@ -10066,6 +10083,26 @@
 "41201",
 "41202",
 "43290"
+]
+},
+"coh:01095726": {
+"company_name": "URBIS SCHREDER LTD",
+"company_number": "01095726",
+"company_status": "active",
+"date_of_creation": "1973-02-12",
+"looked_up": "2026-12-23",
+"registered_office": {
+"address_line_1": "Sapphire House Lime Tree Way, Hampshire Int Business Park",
+"address_line_2": "Chineham",
+"locality": "Basingstoke",
+"postal_code": "RG24 8GG",
+"region": "Hampshire"
+},
+"sic_codes": [
+"33130",
+"43210",
+"46470",
+"71122"
 ]
 },
 "coh:01098794": {
@@ -17610,7 +17647,7 @@
 "company_number": "01715616",
 "company_status": "active",
 "date_of_creation": "1983-04-15",
-"looked_up": "2026-11-25",
+"looked_up": "2026-12-23",
 "registered_office": {
 "address_line_1": "Clue House",
 "address_line_2": "Petherton Road",
@@ -18739,6 +18776,23 @@
 },
 "sic_codes": [
 "85520"
+]
+},
+"coh:01817398": {
+"company_name": "MICHELDEVER TYRE SERVICES LIMITED",
+"company_number": "01817398",
+"company_status": "active",
+"date_of_creation": "1984-05-18",
+"looked_up": "2026-12-23",
+"registered_office": {
+"address_line_1": "Micheldever Station",
+"address_line_2": "Winchester",
+"locality": "Hants",
+"postal_code": "SO21 3AP"
+},
+"sic_codes": [
+"45310",
+"45320"
 ]
 },
 "coh:01818688": {
@@ -41269,6 +41323,23 @@
 "96090"
 ]
 },
+"coh:03196054": {
+"company_name": "IRIS SOFTWARE LIMITED",
+"company_number": "03196054",
+"company_status": "active",
+"date_of_creation": "1996-05-08",
+"looked_up": "2026-12-23",
+"registered_office": {
+"address_line_1": "Heathrow Approach 4th Floor",
+"address_line_2": "470 London Road",
+"country": "United Kingdom",
+"locality": "Slough",
+"postal_code": "SL3 8QY"
+},
+"sic_codes": [
+"62020"
+]
+},
 "coh:03196486": {
 "company_name": "CSS EUROPE LIMITED",
 "company_number": "03196486",
@@ -50645,6 +50716,24 @@
 "63110"
 ]
 },
+"coh:03803278": {
+"company_name": "CAMMAX LIMITED",
+"company_number": "03803278",
+"company_status": "active",
+"date_of_creation": "1999-07-08",
+"looked_up": "2026-12-23",
+"registered_office": {
+"address_line_1": "Unit 2a Willowbridge Way",
+"address_line_2": "Whitwood",
+"locality": "Castleford",
+"postal_code": "WF10 5NP",
+"region": "West Yorkshire"
+},
+"sic_codes": [
+"27900",
+"62090"
+]
+},
 "coh:03804753": {
 "company_name": "ADAMS HENDRY CONSULTING LIMITED",
 "company_number": "03804753",
@@ -53696,7 +53785,7 @@
 "company_number": "03963421",
 "company_status": "active",
 "date_of_creation": "2000-04-03",
-"looked_up": "2026-12-08",
+"looked_up": "2026-12-23",
 "registered_office": {
 "address_line_1": "Rock House",
 "address_line_2": "49-51 Cambridge Road",
@@ -65046,6 +65135,23 @@
 "74901"
 ]
 },
+"coh:04622244": {
+"company_name": "HOMETRACK DATA SYSTEMS LIMITED",
+"company_number": "04622244",
+"company_status": "active",
+"date_of_creation": "2002-12-19",
+"looked_up": "2026-12-23",
+"registered_office": {
+"address_line_1": "Office Suite, Eagle Wharf",
+"address_line_2": "51 Lafone Street",
+"country": "England",
+"locality": "London",
+"postal_code": "SE1 2LX"
+},
+"sic_codes": [
+"63110"
+]
+},
 "coh:04622603": {
 "company_name": "DATA CAREERS LIMITED",
 "company_number": "04622603",
@@ -67627,6 +67733,22 @@
 "47990",
 "49410",
 "81299"
+]
+},
+"coh:04778608": {
+"company_name": "ASCOT SERVICES UK LIMITED",
+"company_number": "04778608",
+"company_status": "active",
+"date_of_creation": "2003-05-28",
+"looked_up": "2026-12-23",
+"registered_office": {
+"address_line_1": "Kestrel House Gibfield Park Avenue",
+"address_line_2": "Atherton",
+"locality": "Manchester",
+"postal_code": "M46 0SU"
+},
+"sic_codes": [
+"82990"
 ]
 },
 "coh:04779128": {
@@ -72252,6 +72374,23 @@
 },
 "sic_codes": [
 "41100"
+]
+},
+"coh:05133177": {
+"company_name": "DIRECT TYRE MANAGEMENT LIMITED",
+"company_number": "05133177",
+"company_status": "active",
+"date_of_creation": "2004-05-19",
+"looked_up": "2026-12-23",
+"registered_office": {
+"address_line_1": "Unit 16 Whitehills Business Park",
+"address_line_2": "Thompson Road",
+"country": "England",
+"locality": "Blackpool",
+"postal_code": "FY4 5PN"
+},
+"sic_codes": [
+"52219"
 ]
 },
 "coh:05134135": {
@@ -87443,6 +87582,22 @@
 "85590"
 ]
 },
+"coh:06502119": {
+"company_name": "AVANTI ARCHITECTS LIMITED",
+"company_number": "06502119",
+"company_status": "active",
+"date_of_creation": "2008-02-12",
+"looked_up": "2026-12-23",
+"registered_office": {
+"address_line_1": "25 Chart Street",
+"country": "England",
+"locality": "London",
+"postal_code": "N1 6FA"
+},
+"sic_codes": [
+"71111"
+]
+},
 "coh:06503969": {
 "company_name": "DRUGGITT & HARDING LIMITED",
 "company_number": "06503969",
@@ -98303,6 +98458,23 @@
 "49320"
 ]
 },
+"coh:07360683": {
+"company_name": "CLEANTECH GROUP EUROPE LIMITED",
+"company_number": "07360683",
+"company_status": "active",
+"date_of_creation": "2010-08-31",
+"looked_up": "2026-12-23",
+"registered_office": {
+"address_line_1": "5 New Street Square",
+"locality": "London",
+"postal_code": "EC4A 3TW"
+},
+"sic_codes": [
+"63110",
+"70229",
+"73200"
+]
+},
 "coh:07361325": {
 "company_name": "T 2 DIGITAL LIMITED",
 "company_number": "07361325",
@@ -107363,6 +107535,23 @@
 "95110"
 ]
 },
+"coh:08107679": {
+"company_name": "KEP LIFTS LTD",
+"company_number": "08107679",
+"company_status": "active",
+"date_of_creation": "2012-06-15",
+"looked_up": "2026-12-23",
+"registered_office": {
+"address_line_1": "The Magpies 58 High Street",
+"address_line_2": "Greenfield",
+"country": "England",
+"locality": "Bedford",
+"postal_code": "MK45 5DB"
+},
+"sic_codes": [
+"82990"
+]
+},
 "coh:08109512": {
 "company_name": "ENERGIE SOLUTIONS LTD",
 "company_number": "08109512",
@@ -116247,6 +116436,24 @@
 "39000"
 ]
 },
+"coh:08897553": {
+"company_name": "ELITE GSS LTD",
+"company_number": "08897553",
+"company_status": "active",
+"date_of_creation": "2014-02-17",
+"looked_up": "2026-12-23",
+"registered_office": {
+"address_line_1": "White House Farm",
+"address_line_2": "Begwary Lane",
+"country": "England",
+"locality": "Begwary",
+"postal_code": "MK44 2NX",
+"region": "Bedfordshire"
+},
+"sic_codes": [
+"43120"
+]
+},
 "coh:08899707": {
 "company_name": "FORTIS TRUST",
 "company_number": "08899707",
@@ -118462,6 +118669,24 @@
 "85590"
 ]
 },
+"coh:09132950": {
+"company_name": "FUSION CLC LIMITED",
+"company_number": "09132950",
+"company_status": "active",
+"date_of_creation": "2014-07-16",
+"looked_up": "2026-12-23",
+"registered_office": {
+"address_line_1": "Fusion Clc Limited",
+"address_line_2": "Enterprise Road",
+"country": "England",
+"locality": "Caistor",
+"postal_code": "LN7 6PX",
+"region": "Lincolnshire"
+},
+"sic_codes": [
+"47190"
+]
+},
 "coh:09135829": {
 "company_name": "REGIONAL TRANSPORT LTD",
 "company_number": "09135829",
@@ -119498,6 +119723,24 @@
 },
 "sic_codes": [
 "82990"
+]
+},
+"coh:09265142": {
+"company_name": "BEATFREEKS CONSULTING LTD.",
+"company_number": "09265142",
+"company_status": "active",
+"date_of_creation": "2014-10-15",
+"looked_up": "2026-12-23",
+"registered_office": {
+"address_line_1": "C/O Fruition Accountancy",
+"address_line_2": "Unit 4, Three Spires House",
+"country": "United Kingdom",
+"locality": "Station Road",
+"postal_code": "WS13 6HX",
+"region": "Lichfield"
+},
+"sic_codes": [
+"70229"
 ]
 },
 "coh:09267753": {
@@ -123961,6 +124204,22 @@
 "sic_codes": [
 "42110",
 "82990"
+]
+},
+"coh:09703298": {
+"company_name": "PAUSE CREATING SPACE FOR CHANGE",
+"company_number": "09703298",
+"company_status": "active",
+"date_of_creation": "2015-07-27",
+"looked_up": "2026-12-23",
+"registered_office": {
+"address_line_1": "Third Floor, 87 Blackfriars Road",
+"country": "United Kingdom",
+"locality": "London",
+"postal_code": "SE1 8HA"
+},
+"sic_codes": [
+"88990"
 ]
 },
 "coh:09704443": {
@@ -167107,6 +167366,24 @@
 "88990"
 ]
 },
+"coh:14938116": {
+"company_name": "SAILOTECH UK LIMITED",
+"company_number": "14938116",
+"company_status": "active",
+"date_of_creation": "2023-06-15",
+"looked_up": "2026-12-23",
+"registered_office": {
+"address_line_1": "2 Cowper Close",
+"country": "England",
+"locality": "Barrow-In-Furness",
+"postal_code": "LA14 5SQ"
+},
+"sic_codes": [
+"62012",
+"62020",
+"62090"
+]
+},
 "coh:14942889": {
 "company_name": "SURREY & KENT HOME CARE LTD",
 "company_number": "14942889",
@@ -173970,6 +174247,24 @@
 "74901"
 ]
 },
+"coh:16132339": {
+"company_name": "HEALTHBOXHR LTD",
+"company_number": "16132339",
+"company_status": "active",
+"date_of_creation": "2024-12-12",
+"looked_up": "2026-12-23",
+"registered_office": {
+"address_line_1": "Ascot Business Park Second Floor, 2 Queens Square",
+"address_line_2": "Lyndhurst Road",
+"country": "England",
+"locality": "Ascot",
+"postal_code": "SL5 9FE",
+"region": "Berkshire"
+},
+"sic_codes": [
+"62012"
+]
+},
 "coh:16134184": {
 "company_name": "DIPOLE SYSTEMS LTD",
 "company_number": "16134184",
@@ -177883,6 +178178,22 @@
 "49390"
 ]
 },
+"coh:16949643": {
+"company_name": "CONSULTING WITH THE ESK LIMITED",
+"company_number": "16949643",
+"company_status": "active",
+"date_of_creation": "2026-01-08",
+"looked_up": "2026-12-23",
+"registered_office": {
+"address_line_1": "17 Onslow Gardens",
+"country": "United Kingdom",
+"locality": "London",
+"postal_code": "SW7 3AW"
+},
+"sic_codes": [
+"70229"
+]
+},
 "coh:16951012": {
 "company_name": "EMERALD PRIVATE HIRE LTD",
 "company_number": "16951012",
@@ -181001,6 +181312,10 @@
 },
 "coh:7657380": {
 "looked_up": "2026-12-03",
+"not_found": true
+},
+"coh:7667393": {
+"looked_up": "2026-12-23",
 "not_found": true
 },
 "coh:7745178": {
@@ -190543,6 +190858,24 @@
 "43999"
 ]
 },
+"coh:SC068083": {
+"company_name": "REDPATH TYRES LIMITED",
+"company_number": "SC068083",
+"company_status": "active",
+"date_of_creation": "1979-05-18",
+"looked_up": "2026-12-23",
+"registered_office": {
+"address_line_1": "Academy House",
+"address_line_2": "Shedden Park Road",
+"country": "Scotland",
+"locality": "Kelso",
+"postal_code": "TD5 7AL",
+"region": "Roxburghshire"
+},
+"sic_codes": [
+"45310"
+]
+},
 "coh:SC068853": {
 "company_name": "KELBURNE CONSTRUCTION LIMITED",
 "company_number": "SC068853",
@@ -190850,6 +191183,24 @@
 "43390"
 ]
 },
+"coh:SC088584": {
+"company_name": "AUCHINLEA TYRES LIMITED",
+"company_number": "SC088584",
+"company_status": "active",
+"date_of_creation": "1984-06-25",
+"looked_up": "2026-12-23",
+"registered_office": {
+"address_line_1": "Units 140/ 142, Block 15",
+"address_line_2": "Mosshall Road, Newhouse Ind",
+"locality": "Estate, Newhouse, Motherwell",
+"postal_code": "ML1 5RX",
+"region": "North Lanarkshire,"
+},
+"sic_codes": [
+"45200",
+"45310"
+]
+},
 "coh:SC088770": {
 "company_name": "HIGHLAND INDUSTRIAL SUPPLIES LIMITED",
 "company_number": "SC088770",
@@ -190933,6 +191284,22 @@
 },
 "sic_codes": [
 "31010"
+]
+},
+"coh:SC098090": {
+"company_name": "KENWAY TYRES LIMITED",
+"company_number": "SC098090",
+"company_status": "active",
+"date_of_creation": "1986-03-27",
+"looked_up": "2026-12-23",
+"registered_office": {
+"address_line_1": "11 St. Machar Road",
+"locality": "Aberdeen",
+"postal_code": "AB24 2UU"
+},
+"sic_codes": [
+"45200",
+"45310"
 ]
 },
 "coh:SC099154": {
@@ -192180,6 +192547,23 @@
 },
 "sic_codes": [
 "73200"
+]
+},
+"coh:SC156534": {
+"company_name": "R & J STRANG TYRE SERVICES LIMITED",
+"company_number": "SC156534",
+"company_status": "active",
+"date_of_creation": "1995-03-10",
+"looked_up": "2026-12-23",
+"registered_office": {
+"address_line_1": "Radleigh House",
+"address_line_2": "1 Golf Road",
+"locality": "Clarkston",
+"postal_code": "G76 7HU",
+"region": "Glasgow"
+},
+"sic_codes": [
+"45200"
 ]
 },
 "coh:SC156958": {
@@ -193545,6 +193929,23 @@
 "71200"
 ]
 },
+"coh:SC219160": {
+"company_name": "PARKDALE GARAGE LIMITED",
+"company_number": "SC219160",
+"company_status": "active",
+"date_of_creation": "2001-05-15",
+"looked_up": "2026-12-23",
+"registered_office": {
+"address_line_1": "Parkdale Garage Dalbeattie Road",
+"address_line_2": "Cargenbridge",
+"country": "Scotland",
+"locality": "Dumfries",
+"postal_code": "DG2 8LW"
+},
+"sic_codes": [
+"45200"
+]
+},
 "coh:SC219693": {
 "company_name": "MONEY MATTERS MONEY ADVICE CENTRE",
 "company_number": "SC219693",
@@ -194787,6 +195188,22 @@
 "sic_codes": [
 "41100",
 "71129"
+]
+},
+"coh:SC272387": {
+"company_name": "ALBA TYRE MANAGEMENT LIMITED",
+"company_number": "SC272387",
+"company_status": "active",
+"date_of_creation": "2004-08-24",
+"looked_up": "2026-12-23",
+"registered_office": {
+"address_line_1": "Titanium 1 Kings Inch Place",
+"country": "Scotland",
+"locality": "Renfrew",
+"postal_code": "PA4 8WF"
+},
+"sic_codes": [
+"22110"
 ]
 },
 "coh:SC272400": {
@@ -196407,6 +196824,25 @@
 "82990"
 ]
 },
+"coh:SC360586": {
+"company_name": "SOLTYRE LIMITED",
+"company_number": "SC360586",
+"company_status": "active",
+"date_of_creation": "2009-06-03",
+"looked_up": "2026-12-23",
+"registered_office": {
+"address_line_1": "Standhill",
+"address_line_2": "Whitburn Road",
+"country": "Scotland",
+"locality": "Bathgate",
+"postal_code": "EH48 2HR",
+"region": "West Lothian"
+},
+"sic_codes": [
+"45320",
+"45400"
+]
+},
 "coh:SC360782": {
 "company_name": "OPTIMAL ECONOMICS LIMITED",
 "company_number": "SC360782",
@@ -196506,6 +196942,22 @@
 "73200"
 ]
 },
+"coh:SC364816": {
+"company_name": "ANGUS TYRES LIMITED",
+"company_number": "SC364816",
+"company_status": "active",
+"date_of_creation": "2009-09-01",
+"looked_up": "2026-12-23",
+"registered_office": {
+"address_line_1": "6 Hill Place",
+"locality": "Arbroath",
+"postal_code": "DD11 1AF",
+"region": "Angus"
+},
+"sic_codes": [
+"45200"
+]
+},
 "coh:SC365622": {
 "company_name": "MCS SAFETY SYSTEMS LIMITED",
 "company_number": "SC365622",
@@ -196573,6 +197025,24 @@
 },
 "sic_codes": [
 "33110"
+]
+},
+"coh:SC368841": {
+"company_name": "JB TYRE SERVICES SCOTLAND LTD",
+"company_number": "SC368841",
+"company_status": "active",
+"date_of_creation": "2009-11-19",
+"looked_up": "2026-12-23",
+"registered_office": {
+"address_line_1": "Oakfield House",
+"address_line_2": "378 Brandon Street",
+"care_of": "WATSON & COMPANY",
+"locality": "Motherwell",
+"postal_code": "ML1 1XA",
+"region": "Lanarkshire"
+},
+"sic_codes": [
+"33120"
 ]
 },
 "coh:SC368992": {
@@ -199297,6 +199767,24 @@
 "sic_codes": [
 "61200",
 "61900"
+]
+},
+"coh:SC644028": {
+"company_name": "RECIRC ENERGY LIMITED",
+"company_number": "SC644028",
+"company_status": "active",
+"date_of_creation": "2019-10-09",
+"looked_up": "2026-12-23",
+"registered_office": {
+"address_line_1": "C/O Turcan Connell Princes Exchange",
+"address_line_2": "1 Earl Grey Street",
+"country": "Scotland",
+"locality": "Edinburgh",
+"postal_code": "EH3 9EE",
+"region": "Midlothian"
+},
+"sic_codes": [
+"43220"
 ]
 },
 "coh:SC645385": {
@@ -203729,6 +204217,24 @@
 "looked_up": "2026-11-23",
 "not_found": true
 },
+"name:advocacy people": {
+"company_name": "THE ADVOCACY PEOPLE",
+"company_number": "03963421",
+"company_status": "active",
+"date_of_creation": "2000-04-03",
+"looked_up": "2026-12-23",
+"registered_office": {
+"address_line_1": "Rock House",
+"address_line_2": "49-51 Cambridge Road",
+"country": "England",
+"locality": "Hastings",
+"postal_code": "TN34 1DT",
+"region": "East Sussex"
+},
+"sic_codes": [
+"96090"
+]
+},
 "name:aebi schmidt": {
 "company_name": "AEBI SCHMIDT UK LIMITED",
 "company_number": "00557725",
@@ -204631,6 +205137,22 @@
 "name:alastair gunn consulting": {
 "looked_up": "2026-11-23",
 "not_found": true
+},
+"name:alba tyre management": {
+"company_name": "ALBA TYRE MANAGEMENT LIMITED",
+"company_number": "SC272387",
+"company_status": "active",
+"date_of_creation": "2004-08-24",
+"looked_up": "2026-12-23",
+"registered_office": {
+"address_line_1": "Titanium 1 Kings Inch Place",
+"country": "Scotland",
+"locality": "Renfrew",
+"postal_code": "PA4 8WF"
+},
+"sic_codes": [
+"22110"
+]
 },
 "name:albies": {
 "company_name": "ALBIES LTD",
@@ -206292,6 +206814,22 @@
 },
 "sic_codes": [
 "29100"
+]
+},
+"name:angus tyres": {
+"company_name": "ANGUS TYRES LIMITED",
+"company_number": "SC364816",
+"company_status": "active",
+"date_of_creation": "2009-09-01",
+"looked_up": "2026-12-23",
+"registered_office": {
+"address_line_1": "6 Hill Place",
+"locality": "Arbroath",
+"postal_code": "DD11 1AF",
+"region": "Angus"
+},
+"sic_codes": [
+"45200"
 ]
 },
 "name:ann sterling": {
@@ -208345,6 +208883,24 @@
 },
 "sic_codes": [
 "78200"
+]
+},
+"name:auchinlea tyres": {
+"company_name": "AUCHINLEA TYRES LIMITED",
+"company_number": "SC088584",
+"company_status": "active",
+"date_of_creation": "1984-06-25",
+"looked_up": "2026-12-23",
+"registered_office": {
+"address_line_1": "Units 140/ 142, Block 15",
+"address_line_2": "Mosshall Road, Newhouse Ind",
+"locality": "Estate, Newhouse, Motherwell",
+"postal_code": "ML1 5RX",
+"region": "North Lanarkshire,"
+},
+"sic_codes": [
+"45200",
+"45310"
 ]
 },
 "name:audiebant": {
@@ -214741,6 +215297,24 @@
 "47990"
 ]
 },
+"name:cammax": {
+"company_name": "CAMMAX LIMITED",
+"company_number": "03803278",
+"company_status": "active",
+"date_of_creation": "1999-07-08",
+"looked_up": "2026-12-23",
+"registered_office": {
+"address_line_1": "Unit 2a Willowbridge Way",
+"address_line_2": "Whitwood",
+"locality": "Castleford",
+"postal_code": "WF10 5NP",
+"region": "West Yorkshire"
+},
+"sic_codes": [
+"27900",
+"62090"
+]
+},
 "name:campbell contracts": {
 "company_name": "CAMPBELL CONTRACTS LTD",
 "company_number": "NI043908",
@@ -218291,6 +218865,23 @@
 "looked_up": "2026-12-17",
 "not_found": true
 },
+"name:cleantech group europe": {
+"company_name": "CLEANTECH GROUP EUROPE LIMITED",
+"company_number": "07360683",
+"company_status": "active",
+"date_of_creation": "2010-08-31",
+"looked_up": "2026-12-23",
+"registered_office": {
+"address_line_1": "5 New Street Square",
+"locality": "London",
+"postal_code": "EC4A 3TW"
+},
+"sic_codes": [
+"63110",
+"70229",
+"73200"
+]
+},
 "name:clear safety services": {
 "company_name": "CLEAR SAFETY SERVICES LTD",
 "company_number": "09946894",
@@ -218707,6 +219298,26 @@
 "name:clubzone cz": {
 "looked_up": "2026-12-09",
 "not_found": true
+},
+"name:clue computing": {
+"company_name": "CLUE COMPUTING COMPANY LIMITED",
+"company_number": "01715616",
+"company_status": "active",
+"date_of_creation": "1983-04-15",
+"looked_up": "2026-12-23",
+"registered_office": {
+"address_line_1": "Clue House",
+"address_line_2": "Petherton Road",
+"locality": "Hengrove",
+"postal_code": "BS14 9BZ",
+"region": "Bristol,"
+},
+"sic_codes": [
+"62012",
+"62020",
+"62090",
+"63110"
+]
 },
 "name:cluttons": {
 "company_name": "CLUTTONS LLP",
@@ -224192,6 +224803,23 @@
 },
 "sic_codes": [
 "47910"
+]
+},
+"name:direct tyre management": {
+"company_name": "DIRECT TYRE MANAGEMENT LIMITED",
+"company_number": "05133177",
+"company_status": "active",
+"date_of_creation": "2004-05-19",
+"looked_up": "2026-12-23",
+"registered_office": {
+"address_line_1": "Unit 16 Whitehills Business Park",
+"address_line_2": "Thompson Road",
+"country": "England",
+"locality": "Blackpool",
+"postal_code": "FY4 5PN"
+},
+"sic_codes": [
+"52219"
 ]
 },
 "name:direct utility solutions": {
@@ -232751,6 +233379,24 @@
 "70229"
 ]
 },
+"name:fusion clc": {
+"company_name": "FUSION CLC LIMITED",
+"company_number": "09132950",
+"company_status": "active",
+"date_of_creation": "2014-07-16",
+"looked_up": "2026-12-23",
+"registered_office": {
+"address_line_1": "Fusion Clc Limited",
+"address_line_2": "Enterprise Road",
+"country": "England",
+"locality": "Caistor",
+"postal_code": "LN7 6PX",
+"region": "Lincolnshire"
+},
+"sic_codes": [
+"47190"
+]
+},
 "name:fusion furniture solutions": {
 "company_name": "FUSION FURNITURE SOLUTIONS LTD",
 "company_number": "05455720",
@@ -237791,6 +238437,24 @@
 },
 "sic_codes": [
 "88990"
+]
+},
+"name:healthboxhr": {
+"company_name": "HEALTHBOXHR LTD",
+"company_number": "16132339",
+"company_status": "active",
+"date_of_creation": "2024-12-12",
+"looked_up": "2026-12-23",
+"registered_office": {
+"address_line_1": "Ascot Business Park Second Floor, 2 Queens Square",
+"address_line_2": "Lyndhurst Road",
+"country": "England",
+"locality": "Ascot",
+"postal_code": "SL5 9FE",
+"region": "Berkshire"
+},
+"sic_codes": [
+"62012"
 ]
 },
 "name:healthcare 1st choice": {
@@ -242856,6 +243520,23 @@
 "looked_up": "2026-12-02",
 "not_found": true
 },
+"name:iris software": {
+"company_name": "IRIS SOFTWARE LIMITED",
+"company_number": "03196054",
+"company_status": "active",
+"date_of_creation": "1996-05-08",
+"looked_up": "2026-12-23",
+"registered_office": {
+"address_line_1": "Heathrow Approach 4th Floor",
+"address_line_2": "470 London Road",
+"country": "United Kingdom",
+"locality": "Slough",
+"postal_code": "SL3 8QY"
+},
+"sic_codes": [
+"62020"
+]
+},
 "name:irisi": {
 "company_name": "IRISI",
 "company_number": "10636197",
@@ -243891,6 +244572,24 @@
 },
 "sic_codes": [
 "49320"
+]
+},
+"name:jb tyre services scotland": {
+"company_name": "JB TYRE SERVICES SCOTLAND LTD",
+"company_number": "SC368841",
+"company_status": "active",
+"date_of_creation": "2009-11-19",
+"looked_up": "2026-12-23",
+"registered_office": {
+"address_line_1": "Oakfield House",
+"address_line_2": "378 Brandon Street",
+"care_of": "WATSON & COMPANY",
+"locality": "Motherwell",
+"postal_code": "ML1 1XA",
+"region": "Lanarkshire"
+},
+"sic_codes": [
+"33120"
 ]
 },
 "name:jba bentley": {
@@ -245263,6 +245962,10 @@
 "looked_up": "2026-12-22",
 "not_found": true
 },
+"name:k m group 1 t a go mobile": {
+"looked_up": "2026-12-23",
+"not_found": true
+},
 "name:k s davison t a village taxis": {
 "looked_up": "2026-12-16",
 "not_found": true
@@ -245796,6 +246499,22 @@
 "46140"
 ]
 },
+"name:kenway tyres": {
+"company_name": "KENWAY TYRES LIMITED",
+"company_number": "SC098090",
+"company_status": "active",
+"date_of_creation": "1986-03-27",
+"looked_up": "2026-12-23",
+"registered_office": {
+"address_line_1": "11 St. Machar Road",
+"locality": "Aberdeen",
+"postal_code": "AB24 2UU"
+},
+"sic_codes": [
+"45200",
+"45310"
+]
+},
 "name:keo europe": {
 "company_name": "KEO EUROPE LIMITED",
 "company_number": "15658331",
@@ -245813,6 +246532,23 @@
 "71122",
 "74902",
 "81100"
+]
+},
+"name:kep lifts": {
+"company_name": "KEP LIFTS LTD",
+"company_number": "08107679",
+"company_status": "active",
+"date_of_creation": "2012-06-15",
+"looked_up": "2026-12-23",
+"registered_office": {
+"address_line_1": "The Magpies 58 High Street",
+"address_line_2": "Greenfield",
+"country": "England",
+"locality": "Bedford",
+"postal_code": "MK45 5DB"
+},
+"sic_codes": [
+"82990"
 ]
 },
 "name:kerrera marina yacht services": {
@@ -253526,6 +254262,27 @@
 "02400"
 ]
 },
+"name:micheldever tyre services": {
+"company_name": "MICHELDEVER TYRE SERVICES LIMITED",
+"company_number": "01817398",
+"company_status": "active",
+"date_of_creation": "1984-05-18",
+"looked_up": "2026-12-23",
+"registered_office": {
+"address_line_1": "Micheldever Station",
+"address_line_2": "Winchester",
+"locality": "Hants",
+"postal_code": "SO21 3AP"
+},
+"sic_codes": [
+"45310",
+"45320"
+]
+},
+"name:michelin tyre": {
+"looked_up": "2026-12-23",
+"not_found": true
+},
 "name:michelin tyre public": {
 "company_name": "MICHELIN TYRE PUBLIC LIMITED COMPANY",
 "company_number": "00084559",
@@ -261224,6 +261981,23 @@
 "43999"
 ]
 },
+"name:parkdale garage": {
+"company_name": "PARKDALE GARAGE LIMITED",
+"company_number": "SC219160",
+"company_status": "active",
+"date_of_creation": "2001-05-15",
+"looked_up": "2026-12-23",
+"registered_office": {
+"address_line_1": "Parkdale Garage Dalbeattie Road",
+"address_line_2": "Cargenbridge",
+"country": "Scotland",
+"locality": "Dumfries",
+"postal_code": "DG2 8LW"
+},
+"sic_codes": [
+"45200"
+]
+},
 "name:parker enterprise": {
 "company_name": "PARKER ENTERPRISE COMPANY LTD",
 "company_number": "SC678309",
@@ -266572,6 +267346,23 @@
 "looked_up": "2026-12-11",
 "not_found": true
 },
+"name:r j strang tyre services": {
+"company_name": "R & J STRANG TYRE SERVICES LIMITED",
+"company_number": "SC156534",
+"company_status": "active",
+"date_of_creation": "1995-03-10",
+"looked_up": "2026-12-23",
+"registered_office": {
+"address_line_1": "Radleigh House",
+"address_line_2": "1 Golf Road",
+"locality": "Clarkston",
+"postal_code": "G76 7HU",
+"region": "Glasgow"
+},
+"sic_codes": [
+"45200"
+]
+},
 "name:r kinge property maintenance": {
 "company_name": "R KINGE PROPERTY MAINTENANCE LIMITED",
 "company_number": "04907636",
@@ -267558,6 +268349,24 @@
 },
 "sic_codes": [
 "80100"
+]
+},
+"name:redpath tyres": {
+"company_name": "REDPATH TYRES LIMITED",
+"company_number": "SC068083",
+"company_status": "active",
+"date_of_creation": "1979-05-18",
+"looked_up": "2026-12-23",
+"registered_office": {
+"address_line_1": "Academy House",
+"address_line_2": "Shedden Park Road",
+"country": "Scotland",
+"locality": "Kelso",
+"postal_code": "TD5 7AL",
+"region": "Roxburghshire"
+},
+"sic_codes": [
+"45310"
 ]
 },
 "name:reds10": {
@@ -274231,6 +275040,25 @@
 "43290"
 ]
 },
+"name:soltyre": {
+"company_name": "SOLTYRE LIMITED",
+"company_number": "SC360586",
+"company_status": "active",
+"date_of_creation": "2009-06-03",
+"looked_up": "2026-12-23",
+"registered_office": {
+"address_line_1": "Standhill",
+"address_line_2": "Whitburn Road",
+"country": "Scotland",
+"locality": "Bathgate",
+"postal_code": "EH48 2HR",
+"region": "West Lothian"
+},
+"sic_codes": [
+"45320",
+"45400"
+]
+},
 "name:solution conviviale communication": {
 "looked_up": "2026-12-02",
 "not_found": true
@@ -274930,6 +275758,10 @@
 "sic_codes": [
 "85100"
 ]
+},
+"name:specialised group": {
+"looked_up": "2026-12-23",
+"not_found": true
 },
 "name:specialist compliant coatings": {
 "company_name": "SPECIALIST COMPLIANT COATINGS LTD",
@@ -283360,6 +284192,23 @@
 },
 "sic_codes": [
 "62012"
+]
+},
+"name:vaculug": {
+"company_name": "VACULUG LIMITED",
+"company_number": "00488961",
+"company_status": "active",
+"date_of_creation": "1950-12-01",
+"looked_up": "2026-12-23",
+"registered_office": {
+"address_line_1": "Gonerby Road",
+"address_line_2": "Gonerby Hill Foot",
+"locality": "Grantham",
+"postal_code": "NG31 8HE",
+"region": "Lincolnshire"
+},
+"sic_codes": [
+"22110"
 ]
 },
 "name:valcon group": {
