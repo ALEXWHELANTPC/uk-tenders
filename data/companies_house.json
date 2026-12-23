@@ -3409,6 +3409,24 @@
 "46690"
 ]
 },
+"coh:00480992": {
+"company_name": "SMITHS DETECTION-WATFORD LIMITED",
+"company_number": "00480992",
+"company_status": "active",
+"date_of_creation": "1950-04-14",
+"looked_up": "2026-12-23",
+"registered_office": {
+"address_line_1": "Century House",
+"address_line_2": "Maylands Avenue",
+"country": "United Kingdom",
+"locality": "Hemel Hempstead",
+"postal_code": "HP2 7DE",
+"region": "Hertfordshire"
+},
+"sic_codes": [
+"26511"
+]
+},
 "coh:00481833": {
 "company_name": "VP PLC",
 "company_number": "00481833",
@@ -30276,7 +30294,7 @@
 "company_number": "02617638",
 "company_status": "active",
 "date_of_creation": "1991-06-05",
-"looked_up": "2026-12-01",
+"looked_up": "2026-12-23",
 "registered_office": {
 "address_line_1": "2 Great North Road",
 "address_line_2": "Welwyn",
@@ -74983,6 +75001,22 @@
 "71200"
 ]
 },
+"coh:05395218": {
+"company_name": "STEWART BULLARD & SON LIMITED",
+"company_number": "05395218",
+"company_status": "active",
+"date_of_creation": "2005-03-16",
+"looked_up": "2026-12-23",
+"registered_office": {
+"address_line_1": "Lake House",
+"address_line_2": "Market Hill",
+"locality": "Royston",
+"postal_code": "SG8 9JN"
+},
+"sic_codes": [
+"81300"
+]
+},
 "coh:05395228": {
 "company_name": "DARWIN GROUP LIMITED",
 "company_number": "05395228",
@@ -110857,6 +110891,23 @@
 "74902"
 ]
 },
+"coh:08495126": {
+"company_name": "MJ EVENTS (UK) LIMITED",
+"company_number": "08495126",
+"company_status": "active",
+"date_of_creation": "2013-04-18",
+"looked_up": "2026-12-23",
+"registered_office": {
+"address_line_1": "Unit 9 Forbes Building",
+"address_line_2": "Linthorpe Road",
+"locality": "Middlesbrough",
+"postal_code": "TS1 4AW",
+"region": "Cleveland"
+},
+"sic_codes": [
+"96090"
+]
+},
 "coh:08495463": {
 "company_name": "SOUTH WEST PENINSULA AHSN LIMITED",
 "company_number": "08495463",
@@ -117111,6 +117162,23 @@
 "87900"
 ]
 },
+"coh:09056928": {
+"company_name": "JL FINANCE LIMITED",
+"company_number": "09056928",
+"company_status": "active",
+"date_of_creation": "2014-05-27",
+"looked_up": "2026-12-23",
+"registered_office": {
+"address_line_1": "Unit 4, Unicorn Business Park Whitby Road",
+"address_line_2": "Brislington",
+"country": "England",
+"locality": "Bristol",
+"postal_code": "BS4 4EX"
+},
+"sic_codes": [
+"27900"
+]
+},
 "coh:09060634": {
 "company_name": "ALP SYNERGY LIMITED",
 "company_number": "09060634",
@@ -121588,6 +121656,23 @@
 },
 "sic_codes": [
 "70210"
+]
+},
+"coh:09534978": {
+"company_name": "ERMINE CONSTRUCTION SERVICES LIMITED",
+"company_number": "09534978",
+"company_status": "active",
+"date_of_creation": "2015-04-10",
+"looked_up": "2026-12-23",
+"registered_office": {
+"address_line_1": "4 St Georges Tower",
+"country": "England",
+"locality": "Hatley St. George",
+"postal_code": "SG19 3SH",
+"region": "Cambridgeshire"
+},
+"sic_codes": [
+"41100"
 ]
 },
 "coh:09540672": {
@@ -143773,6 +143858,26 @@
 },
 "sic_codes": [
 "82920"
+]
+},
+"coh:11965408": {
+"company_name": "GLC PROJECTS LTD",
+"company_number": "11965408",
+"company_status": "active",
+"date_of_creation": "2019-04-26",
+"looked_up": "2026-12-23",
+"registered_office": {
+"address_line_1": "The Manor House",
+"address_line_2": "West End",
+"country": "England",
+"locality": "Sedgefield",
+"postal_code": "TS21 2BW",
+"region": "Co. Durham"
+},
+"sic_codes": [
+"42990",
+"43110",
+"43999"
 ]
 },
 "coh:11966045": {
@@ -219087,6 +219192,10 @@
 "45190"
 ]
 },
+"name:cowshed communications": {
+"looked_up": "2026-12-23",
+"not_found": true
+},
 "name:coxons taxis t a links taxis": {
 "looked_up": "2026-11-23",
 "not_found": true
@@ -242824,6 +242933,24 @@
 "43320"
 ]
 },
+"name:john o conner grounds maintenance": {
+"company_name": "JOHN O'CONNER (GROUNDS MAINTENANCE) LIMITED",
+"company_number": "02617638",
+"company_status": "active",
+"date_of_creation": "1991-06-05",
+"looked_up": "2026-12-23",
+"registered_office": {
+"address_line_1": "2 Great North Road",
+"address_line_2": "Welwyn",
+"locality": "Herts",
+"postal_code": "AL6 0PL"
+},
+"sic_codes": [
+"74901",
+"81291",
+"81300"
+]
+},
 "name:john perkins construction": {
 "company_name": "JOHN PERKINS CONSTRUCTION LTD",
 "company_number": "02758627",
@@ -252302,6 +252429,23 @@
 "looked_up": "2026-12-22",
 "not_found": true
 },
+"name:mj events": {
+"company_name": "MJ EVENTS (UK) LIMITED",
+"company_number": "08495126",
+"company_status": "active",
+"date_of_creation": "2013-04-18",
+"looked_up": "2026-12-23",
+"registered_office": {
+"address_line_1": "Unit 9 Forbes Building",
+"address_line_2": "Linthorpe Road",
+"locality": "Middlesbrough",
+"postal_code": "TS1 4AW",
+"region": "Cleveland"
+},
+"sic_codes": [
+"96090"
+]
+},
 "name:mj quinn integrated services": {
 "looked_up": "2026-11-24",
 "not_found": true
@@ -260748,6 +260892,10 @@
 },
 "name:phoenix house t a phoenix futures": {
 "looked_up": "2026-11-23",
+"not_found": true
+},
+"name:phoenix house t aphoenix futures": {
+"looked_up": "2026-12-23",
 "not_found": true
 },
 "name:phoenix independence": {
@@ -274409,6 +274557,22 @@
 "name:steve s taxi": {
 "looked_up": "2026-12-16",
 "not_found": true
+},
+"name:stewart bullard son": {
+"company_name": "STEWART BULLARD & SON LIMITED",
+"company_number": "05395218",
+"company_status": "active",
+"date_of_creation": "2005-03-16",
+"looked_up": "2026-12-23",
+"registered_office": {
+"address_line_1": "Lake House",
+"address_line_2": "Market Hill",
+"locality": "Royston",
+"postal_code": "SG8 9JN"
+},
+"sic_codes": [
+"81300"
+]
 },
 "name:stewart heslop frames": {
 "looked_up": "2026-12-01",
