@@ -3446,6 +3446,22 @@
 "26511"
 ]
 },
+"coh:00481054": {
+"company_name": "IDEAL CLEANING SERVICES LIMITED",
+"company_number": "00481054",
+"company_status": "active",
+"date_of_creation": "1950-04-15",
+"looked_up": "2026-12-23",
+"registered_office": {
+"address_line_1": "351 Nuthall Road",
+"address_line_2": "Nottingham",
+"postal_code": "NG8 5BX"
+},
+"sic_codes": [
+"81210",
+"97000"
+]
+},
 "coh:00481833": {
 "company_name": "VP PLC",
 "company_number": "00481833",
@@ -27377,6 +27393,23 @@
 "32500"
 ]
 },
+"coh:02408326": {
+"company_name": "INTERACTION RECRUITMENT PLC",
+"company_number": "02408326",
+"company_status": "active",
+"date_of_creation": "1989-07-26",
+"looked_up": "2026-12-23",
+"registered_office": {
+"address_line_1": "Interaction House",
+"address_line_2": "43 High Street",
+"locality": "Huntingdon",
+"postal_code": "PE29 3AQ",
+"region": "Cambridgeshire"
+},
+"sic_codes": [
+"78200"
+]
+},
 "coh:02412689": {
 "company_name": "FUCHS LUBRICANTS (UK) PLC",
 "company_number": "02412689",
@@ -36516,6 +36549,23 @@
 },
 "sic_codes": [
 "46520"
+]
+},
+"coh:02919156": {
+"company_name": "SANDERSON RECRUITMENT PLC",
+"company_number": "02919156",
+"company_status": "active",
+"date_of_creation": "1994-04-14",
+"looked_up": "2026-12-23",
+"registered_office": {
+"address_line_1": "First Floor, Clifton Down House, 54a",
+"address_line_2": "Whiteladies Road",
+"country": "England",
+"locality": "Bristol",
+"postal_code": "BS8 2NH"
+},
+"sic_codes": [
+"78109"
 ]
 },
 "coh:02921009": {
@@ -52917,6 +52967,22 @@
 "63110"
 ]
 },
+"coh:03898768": {
+"company_name": "SANZA TEACHING AGENCY LIMITED",
+"company_number": "03898768",
+"company_status": "active",
+"date_of_creation": "1999-12-22",
+"looked_up": "2026-12-23",
+"registered_office": {
+"address_line_1": "3rd Floor 110 High Holborn",
+"country": "England",
+"locality": "London",
+"postal_code": "WC1V 6JS"
+},
+"sic_codes": [
+"78200"
+]
+},
 "coh:03900592": {
 "company_name": "CONNECT LETTINGS AND MANAGEMENT LIMITED",
 "company_number": "03900592",
@@ -54728,6 +54794,24 @@
 },
 "sic_codes": [
 "58142"
+]
+},
+"coh:04003423": {
+"company_name": "JORECRUITMENT LIMITED",
+"company_number": "04003423",
+"company_status": "active",
+"date_of_creation": "2000-05-26",
+"looked_up": "2026-12-23",
+"registered_office": {
+"address_line_1": "International House",
+"address_line_2": "36-38 Cornhill",
+"country": "United Kingdom",
+"locality": "London",
+"postal_code": "EC3V 3NG"
+},
+"sic_codes": [
+"78109",
+"78200"
 ]
 },
 "coh:04004654": {
@@ -59691,6 +59775,23 @@
 "62012"
 ]
 },
+"coh:04262609": {
+"company_name": "HUMLY LONDON LIMITED",
+"company_number": "04262609",
+"company_status": "active",
+"date_of_creation": "2001-08-01",
+"looked_up": "2026-12-23",
+"registered_office": {
+"address_line_1": "Suite 54-56 Amp House Serviced Offices",
+"address_line_2": "Dingwall Road",
+"country": "United Kingdom",
+"locality": "Croydon",
+"postal_code": "CR0 2LX"
+},
+"sic_codes": [
+"78109"
+]
+},
 "coh:04264117": {
 "company_name": "KEISER UK LIMITED",
 "company_number": "04264117",
@@ -61637,6 +61738,22 @@
 "88990"
 ]
 },
+"coh:04381807": {
+"company_name": "MORGAN JONES LIMITED",
+"company_number": "04381807",
+"company_status": "active",
+"date_of_creation": "2002-02-26",
+"looked_up": "2026-12-23",
+"registered_office": {
+"address_line_1": "41 High Street",
+"locality": "Broadstairs",
+"postal_code": "CT10 1JR",
+"region": "Kent"
+},
+"sic_codes": [
+"78200"
+]
+},
 "coh:04382252": {
 "company_name": "CAMBRIDGE BIOSCIENCE LIMITED",
 "company_number": "04382252",
@@ -62064,6 +62181,23 @@
 },
 "sic_codes": [
 "71111"
+]
+},
+"coh:04401459": {
+"company_name": "PHOENIX RESOURCING SERVICES (HOLDINGS) LIMITED",
+"company_number": "04401459",
+"company_status": "active",
+"date_of_creation": "2002-03-22",
+"looked_up": "2026-12-23",
+"registered_office": {
+"address_line_1": "5th Floor 16 Great Queen Street",
+"address_line_2": "Covent Garden",
+"country": "United Kingdom",
+"locality": "London",
+"postal_code": "WC2B 5DG"
+},
+"sic_codes": [
+"82990"
 ]
 },
 "coh:04402220": {
@@ -65535,6 +65669,23 @@
 "62090"
 ]
 },
+"coh:04619009": {
+"company_name": "PORTFOLIO PAYROLL LIMITED",
+"company_number": "04619009",
+"company_status": "active",
+"date_of_creation": "2002-12-17",
+"looked_up": "2026-12-23",
+"registered_office": {
+"address_line_1": "Third Floor, 1",
+"address_line_2": "Finsbury Square",
+"country": "England",
+"locality": "London",
+"postal_code": "EC2A 1AE"
+},
+"sic_codes": [
+"78109"
+]
+},
 "coh:04620034": {
 "company_name": "RIVERSIDE ENVIRONMENTAL SERVICES LIMITED",
 "company_number": "04620034",
@@ -66029,6 +66180,24 @@
 },
 "sic_codes": [
 "59111"
+]
+},
+"coh:04651426": {
+"company_name": "REMEDY RECRUITMENT GROUP LIMITED",
+"company_number": "04651426",
+"company_status": "active",
+"date_of_creation": "2003-01-29",
+"looked_up": "2026-12-23",
+"registered_office": {
+"address_line_1": "Suite F101 First Floor Sterling House",
+"address_line_2": "Langston Road",
+"country": "United Kingdom",
+"locality": "Loughton",
+"postal_code": "IG10 3TS",
+"region": "Essex"
+},
+"sic_codes": [
+"78109"
 ]
 },
 "coh:04652312": {
@@ -74489,6 +74658,23 @@
 "73110"
 ]
 },
+"coh:05276396": {
+"company_name": "ASPIRE PEOPLE LIMITED",
+"company_number": "05276396",
+"company_status": "active",
+"date_of_creation": "2004-11-03",
+"looked_up": "2026-12-23",
+"registered_office": {
+"address_line_1": "2-3 Emmanuel Court Reddicroft",
+"country": "England",
+"locality": "Sutton Coldfield",
+"postal_code": "B73 6BN"
+},
+"sic_codes": [
+"78109",
+"78200"
+]
+},
 "coh:05279323": {
 "company_name": "SWIETELSKY CONSTRUCTION COMPANY LTD",
 "company_number": "05279323",
@@ -76514,6 +76700,24 @@
 },
 "sic_codes": [
 "82990"
+]
+},
+"coh:05419264": {
+"company_name": "ANZUK EDUCATION LTD",
+"company_number": "05419264",
+"company_status": "active",
+"date_of_creation": "2005-04-08",
+"looked_up": "2026-12-23",
+"registered_office": {
+"address_line_1": "70 Axe And Bottle Court Ground Floor",
+"address_line_2": "70 Newcomen Street",
+"country": "England",
+"locality": "London",
+"postal_code": "SE1 1YT",
+"region": "United Kingdom"
+},
+"sic_codes": [
+"78200"
 ]
 },
 "coh:05419271": {
@@ -78886,6 +79090,23 @@
 "74909"
 ]
 },
+"coh:05624051": {
+"company_name": "IMPACT TEACHERS LIMITED",
+"company_number": "05624051",
+"company_status": "active",
+"date_of_creation": "2005-11-15",
+"looked_up": "2026-12-23",
+"registered_office": {
+"address_line_1": "10 St. Ann Street",
+"country": "England",
+"locality": "Salisbury",
+"postal_code": "SP1 2DN"
+},
+"sic_codes": [
+"78109",
+"78200"
+]
+},
 "coh:05625037": {
 "company_name": "DOOR 6 LIMITED",
 "company_number": "05625037",
@@ -79932,6 +80153,27 @@
 "sic_codes": [
 "71122",
 "71129"
+]
+},
+"coh:05723823": {
+"company_name": "LONDON TEACHING POOL LIMITED",
+"company_number": "05723823",
+"company_status": "active",
+"date_of_creation": "2006-02-27",
+"looked_up": "2026-12-23",
+"registered_office": {
+"address_line_1": "3rd Floor, North Wing, St James House",
+"address_line_2": "27-43 Eastern Road",
+"country": "England",
+"locality": "Romford",
+"postal_code": "RM1 3NH",
+"region": "Essex"
+},
+"sic_codes": [
+"78200",
+"85200",
+"85310",
+"86220"
 ]
 },
 "coh:05723928": {
@@ -88713,6 +88955,24 @@
 "7222"
 ]
 },
+"coh:06533558": {
+"company_name": "KPI RECRUITING LIMITED",
+"company_number": "06533558",
+"company_status": "active",
+"date_of_creation": "2008-03-13",
+"looked_up": "2026-12-23",
+"registered_office": {
+"address_line_1": "Fourth Avenue",
+"country": "England",
+"locality": "Crewe",
+"postal_code": "CW1 6XL",
+"region": "Cheshire"
+},
+"sic_codes": [
+"78109",
+"78200"
+]
+},
 "coh:06536550": {
 "company_name": "ANDWIS ENTRANCES LIMITED",
 "company_number": "06536550",
@@ -90146,6 +90406,24 @@
 "78109"
 ]
 },
+"coh:06669226": {
+"company_name": "HORIZON TEACHERS LTD",
+"company_number": "06669226",
+"company_status": "active",
+"date_of_creation": "2008-08-11",
+"looked_up": "2026-12-23",
+"registered_office": {
+"address_line_1": "3 Morston Claycliffe Office Park",
+"address_line_2": "Whaley Road",
+"country": "England",
+"locality": "Barnsley",
+"postal_code": "S75 1HQ"
+},
+"sic_codes": [
+"78109",
+"78200"
+]
+},
 "coh:06671770": {
 "company_name": "CONCEPT ENERGY SOLUTIONS LTD",
 "company_number": "06671770",
@@ -91098,6 +91376,22 @@
 },
 "sic_codes": [
 "70229"
+]
+},
+"coh:06737449": {
+"company_name": "ENGAGE PARTNERS LIMITED",
+"company_number": "06737449",
+"company_status": "active",
+"date_of_creation": "2008-10-30",
+"looked_up": "2026-12-23",
+"registered_office": {
+"address_line_1": "45 Clarendon Road 45 Clarendon Road",
+"country": "England",
+"locality": "Watford",
+"postal_code": "WD17 1SZ"
+},
+"sic_codes": [
+"82990"
 ]
 },
 "coh:06738954": {
@@ -92698,6 +92992,24 @@
 },
 "sic_codes": [
 "78200"
+]
+},
+"coh:06850231": {
+"company_name": "CY EXECUTIVE RESOURCING LIMITED",
+"company_number": "06850231",
+"company_status": "active",
+"date_of_creation": "2009-03-18",
+"looked_up": "2026-12-23",
+"registered_office": {
+"address_line_1": "Suite 3, 3rd Floor Marmion House",
+"address_line_2": "Copenhagen Street",
+"country": "United Kingdom",
+"locality": "Worcester",
+"postal_code": "WR1 2HB"
+},
+"sic_codes": [
+"70229",
+"78109"
 ]
 },
 "coh:06850735": {
@@ -95571,6 +95883,24 @@
 },
 "sic_codes": [
 "70229"
+]
+},
+"coh:07069896": {
+"company_name": "ZUNA BD LTD",
+"company_number": "07069896",
+"company_status": "active",
+"date_of_creation": "2009-11-08",
+"looked_up": "2026-12-23",
+"registered_office": {
+"address_line_1": "Office 7, 4th Floor Congress House",
+"address_line_2": "14 Lyon Road",
+"country": "England",
+"locality": "Harrow",
+"postal_code": "HA1 2EN",
+"region": "Middx"
+},
+"sic_codes": [
+"73110"
 ]
 },
 "coh:07071400": {
@@ -105965,6 +106295,24 @@
 "52290"
 ]
 },
+"coh:07905187": {
+"company_name": "US TECH SOLUTIONS LIMITED",
+"company_number": "07905187",
+"company_status": "active",
+"date_of_creation": "2012-01-11",
+"looked_up": "2026-12-23",
+"registered_office": {
+"address_line_1": "24 Temple Mead Close",
+"country": "England",
+"locality": "Stanmore",
+"postal_code": "HA7 3RG",
+"region": "Harrow"
+},
+"sic_codes": [
+"62020",
+"78200"
+]
+},
 "coh:07907012": {
 "company_name": "EALOOR CONSULTANCY (UK) LTD",
 "company_number": "07907012",
@@ -107672,6 +108020,23 @@
 "33150"
 ]
 },
+"coh:08053283": {
+"company_name": "CHOICE TEACHERS (SOUTH) LTD",
+"company_number": "08053283",
+"company_status": "active",
+"date_of_creation": "2012-05-01",
+"looked_up": "2026-12-23",
+"registered_office": {
+"address_line_1": "3 Morston Claycliffe Office Park",
+"address_line_2": "Whaley Road",
+"country": "England",
+"locality": "Barnsley",
+"postal_code": "S75 1HQ"
+},
+"sic_codes": [
+"78200"
+]
+},
 "coh:08053370": {
 "company_name": "ACCELOGRESS LIMITED",
 "company_number": "08053370",
@@ -107743,6 +108108,22 @@
 "45112",
 "45190",
 "45200"
+]
+},
+"coh:08056505": {
+"company_name": "SMCSM LIMITED",
+"company_number": "08056505",
+"company_status": "active",
+"date_of_creation": "2012-05-03",
+"looked_up": "2026-12-23",
+"registered_office": {
+"address_line_1": "Glebelands Ct 10 Glebelands Road",
+"address_line_2": "Sale",
+"locality": "Cheshire",
+"postal_code": "M33 6LB"
+},
+"sic_codes": [
+"81210"
 ]
 },
 "coh:08058712": {
@@ -122794,6 +123175,22 @@
 "88100"
 ]
 },
+"coh:09448568": {
+"company_name": "UNIFORM EDUCATION LIMITED",
+"company_number": "09448568",
+"company_status": "active",
+"date_of_creation": "2015-02-19",
+"looked_up": "2026-12-23",
+"registered_office": {
+"address_line_1": "100 Clifton Street",
+"country": "England",
+"locality": "London",
+"postal_code": "EC2A 4TP"
+},
+"sic_codes": [
+"85600"
+]
+},
 "coh:09452067": {
 "company_name": "DM MOTOR SERVICES LIMITED",
 "company_number": "09452067",
@@ -123517,6 +123914,23 @@
 },
 "sic_codes": [
 "41100"
+]
+},
+"coh:09520206": {
+"company_name": "CLARUS EDUCATION LIMITED",
+"company_number": "09520206",
+"company_status": "active",
+"date_of_creation": "2015-03-31",
+"looked_up": "2026-12-23",
+"registered_office": {
+"address_line_1": "60 Grosvenor Street",
+"country": "United Kingdom",
+"locality": "London",
+"postal_code": "W1K 3HZ"
+},
+"sic_codes": [
+"78109",
+"78200"
 ]
 },
 "coh:09520421": {
@@ -128134,6 +128548,23 @@
 "85590"
 ]
 },
+"coh:09999993": {
+"company_name": "ACTIVE RECRUITMENT SEN LTD",
+"company_number": "09999993",
+"company_status": "active",
+"date_of_creation": "2016-02-11",
+"looked_up": "2026-12-23",
+"registered_office": {
+"address_line_1": "Global House",
+"address_line_2": "303 Ballards Lane",
+"country": "United Kingdom",
+"locality": "London",
+"postal_code": "N12 8NP"
+},
+"sic_codes": [
+"82990"
+]
+},
 "coh:10000764": {
 "company_name": "METRO HOMECARE LTD",
 "company_number": "10000764",
@@ -132532,6 +132963,24 @@
 "84250"
 ]
 },
+"coh:10475003": {
+"company_name": "PERTEMPS PROFESSIONAL RECRUITMENT LIMITED",
+"company_number": "10475003",
+"company_status": "active",
+"date_of_creation": "2016-11-11",
+"looked_up": "2026-12-23",
+"registered_office": {
+"address_line_1": "Meriden Hall",
+"address_line_2": "Main Road Meriden",
+"country": "England",
+"locality": "Coventry",
+"postal_code": "CV7 7PT",
+"region": "West Midlands"
+},
+"sic_codes": [
+"78200"
+]
+},
 "coh:10475439": {
 "company_name": "WELCOME SUPPORT SERVICES LIMITED",
 "company_number": "10475439",
@@ -133472,6 +133921,24 @@
 "62012"
 ]
 },
+"coh:10591977": {
+"company_name": "UK PERSONNEL GROUP LIMITED",
+"company_number": "10591977",
+"company_status": "active",
+"date_of_creation": "2017-01-31",
+"looked_up": "2026-12-23",
+"registered_office": {
+"address_line_1": "Chatterton Works",
+"address_line_2": "Chantry Lane",
+"country": "England",
+"locality": "Bromley",
+"postal_code": "BR2 9QL",
+"region": "Kent"
+},
+"sic_codes": [
+"78109"
+]
+},
 "coh:10592029": {
 "company_name": "COUNTY CARE SUPPORT LIMITED",
 "company_number": "10592029",
@@ -133731,6 +134198,23 @@
 "82990"
 ]
 },
+"coh:10609508": {
+"company_name": "TSR EDUCATION LTD",
+"company_number": "10609508",
+"company_status": "active",
+"date_of_creation": "2017-02-08",
+"looked_up": "2026-12-23",
+"registered_office": {
+"address_line_1": "15 - 17 St. Stephen's Road",
+"address_line_2": "Unit 9, Office 204",
+"country": "England",
+"locality": "Bournemouth",
+"postal_code": "BH2 6LA"
+},
+"sic_codes": [
+"78200"
+]
+},
 "coh:10611715": {
 "company_name": "SNOWFLAKE COMPUTING U.K. LIMITED",
 "company_number": "10611715",
@@ -133919,6 +134403,24 @@
 },
 "sic_codes": [
 "88990"
+]
+},
+"coh:10636498": {
+"company_name": "ATHONA EDUCATION LIMITED",
+"company_number": "10636498",
+"company_status": "active",
+"date_of_creation": "2017-02-23",
+"looked_up": "2026-12-23",
+"registered_office": {
+"address_line_1": "Orbital House",
+"address_line_2": "20 Eastern Road",
+"country": "United Kingdom",
+"locality": "Romford",
+"postal_code": "RM1 3PJ",
+"region": "Essex"
+},
+"sic_codes": [
+"85410"
 ]
 },
 "coh:10637337": {
@@ -140100,6 +140602,25 @@
 "62012"
 ]
 },
+"coh:11268647": {
+"company_name": "RECRUIT 365 LTD",
+"company_number": "11268647",
+"company_status": "active",
+"date_of_creation": "2018-03-21",
+"looked_up": "2026-12-23",
+"registered_office": {
+"address_line_1": "Recruit 365 Ltd, Marvan Court",
+"address_line_2": "1 Waldegrave Road",
+"country": "United Kingdom",
+"locality": "Teddington",
+"postal_code": "TW11 8LZ"
+},
+"sic_codes": [
+"78200",
+"85600",
+"96090"
+]
+},
 "coh:11269435": {
 "company_name": "CKK CIVIL ENGINEERING LIMITED",
 "company_number": "11269435",
@@ -140768,6 +141289,23 @@
 "88990"
 ]
 },
+"coh:11341275": {
+"company_name": "ARCHER RESOURCING LTD",
+"company_number": "11341275",
+"company_status": "active",
+"date_of_creation": "2018-05-02",
+"looked_up": "2026-12-23",
+"registered_office": {
+"address_line_1": "Floor 2 Robert Ransome House",
+"address_line_2": "Carr Street",
+"country": "England",
+"locality": "Ipswich",
+"postal_code": "IP4 1ER"
+},
+"sic_codes": [
+"78200"
+]
+},
 "coh:11346225": {
 "company_name": "966 CARS LIMITED",
 "company_number": "11346225",
@@ -140869,6 +141407,23 @@
 },
 "sic_codes": [
 "70229"
+]
+},
+"coh:11351060": {
+"company_name": "DOVETAIL AND SLATE LIMITED",
+"company_number": "11351060",
+"company_status": "active",
+"date_of_creation": "2018-05-09",
+"looked_up": "2026-12-23",
+"registered_office": {
+"address_line_1": "740 Waterside Drive Aztec West",
+"address_line_2": "Almondsbury",
+"country": "United Kingdom",
+"locality": "Bristol",
+"postal_code": "BS32 4UF"
+},
+"sic_codes": [
+"78109"
 ]
 },
 "coh:11352487": {
@@ -143932,6 +144487,23 @@
 "68209",
 "82990",
 "84130"
+]
+},
+"coh:11692241": {
+"company_name": "PHILOSOPHY EDUCATION LTD",
+"company_number": "11692241",
+"company_status": "active",
+"date_of_creation": "2018-11-22",
+"looked_up": "2026-12-23",
+"registered_office": {
+"address_line_1": "13 Dirty Lane",
+"address_line_2": "Borough Yards",
+"country": "England",
+"locality": "London",
+"postal_code": "SE1 9PA"
+},
+"sic_codes": [
+"78200"
 ]
 },
 "coh:11692710": {
@@ -148793,6 +149365,22 @@
 "78200"
 ]
 },
+"coh:12248967": {
+"company_name": "RIBBONS AND REEVES LIMITED",
+"company_number": "12248967",
+"company_status": "active",
+"date_of_creation": "2019-10-08",
+"looked_up": "2026-12-23",
+"registered_office": {
+"address_line_1": "8 Devonshire Square",
+"country": "United Kingdom",
+"locality": "London",
+"postal_code": "EC2M 4YJ"
+},
+"sic_codes": [
+"78109"
+]
+},
 "coh:12250763": {
 "company_name": "NATIONAL OCEANOGRAPHY CENTRE INNOVATIONS LIMITED",
 "company_number": "12250763",
@@ -151402,6 +151990,22 @@
 "85200"
 ]
 },
+"coh:12505042": {
+"company_name": "ETHOS EDUCATION LTD",
+"company_number": "12505042",
+"company_status": "active",
+"date_of_creation": "2020-03-09",
+"looked_up": "2026-12-23",
+"registered_office": {
+"address_line_1": "124 City Road",
+"country": "England",
+"locality": "London",
+"postal_code": "EC1V 2NX"
+},
+"sic_codes": [
+"85600"
+]
+},
 "coh:12506717": {
 "company_name": "BREAKTHROUGH SOCIAL ENTERPRISE LIMITED",
 "company_number": "12506717",
@@ -152551,6 +153155,23 @@
 "74300"
 ]
 },
+"coh:12650600": {
+"company_name": "EIGHT CORP LTD",
+"company_number": "12650600",
+"company_status": "active",
+"date_of_creation": "2020-06-08",
+"looked_up": "2026-12-23",
+"registered_office": {
+"address_line_1": "167-169 Fifth Floor Great Portland Street",
+"country": "England",
+"locality": "London",
+"postal_code": "W1W 5PF",
+"region": "Greater London"
+},
+"sic_codes": [
+"78109"
+]
+},
 "coh:12650877": {
 "company_name": "MEDICOM HEALTHPRO LIMITED",
 "company_number": "12650877",
@@ -153376,6 +153997,24 @@
 },
 "sic_codes": [
 "63110"
+]
+},
+"coh:12780930": {
+"company_name": "LAUNCH GROUP LTD",
+"company_number": "12780930",
+"company_status": "active",
+"date_of_creation": "2020-07-30",
+"looked_up": "2026-12-23",
+"registered_office": {
+"address_line_1": "Unit 3q Beehive Mill",
+"address_line_2": "Jersey St, Ancoats",
+"country": "England",
+"locality": "Manchester",
+"postal_code": "M4 6JG"
+},
+"sic_codes": [
+"78109",
+"78200"
 ]
 },
 "coh:12782519": {
@@ -156732,6 +157371,23 @@
 "85600"
 ]
 },
+"coh:13235984": {
+"company_name": "MACKIE MYERS LIMITED",
+"company_number": "13235984",
+"company_status": "active",
+"date_of_creation": "2021-03-01",
+"looked_up": "2026-12-23",
+"registered_office": {
+"address_line_1": "The Frames",
+"address_line_2": "1 Phipp Street",
+"country": "United Kingdom",
+"locality": "London",
+"postal_code": "EC2A 4PS"
+},
+"sic_codes": [
+"78109"
+]
+},
 "coh:13236850": {
 "company_name": "THE SOCIAL CO ACADEMY LIMITED",
 "company_number": "13236850",
@@ -158236,6 +158892,22 @@
 },
 "sic_codes": [
 "42990"
+]
+},
+"coh:13463607": {
+"company_name": "VERITAS EDUCATION (PRESTON) LTD",
+"company_number": "13463607",
+"company_status": "active",
+"date_of_creation": "2021-06-18",
+"looked_up": "2026-12-23",
+"registered_office": {
+"address_line_1": "7th Floor 70 Gracechurch Street",
+"country": "England",
+"locality": "London",
+"postal_code": "EC3V 0HR"
+},
+"sic_codes": [
+"78109"
 ]
 },
 "coh:13473087": {
@@ -159895,6 +160567,22 @@
 "47789"
 ]
 },
+"coh:13727368": {
+"company_name": "HAIRCUTZ MOBILE LIMITED",
+"company_number": "13727368",
+"company_status": "dissolved",
+"date_of_creation": "2021-11-06",
+"looked_up": "2026-12-23",
+"registered_office": {
+"address_line_1": "7 Peterson Road",
+"country": "England",
+"locality": "Wakefield",
+"postal_code": "WF1 4DP"
+},
+"sic_codes": [
+"96020"
+]
+},
 "coh:13730994": {
 "company_name": "ST IVES BARRISTERS LIMITED",
 "company_number": "13730994",
@@ -160477,6 +161165,24 @@
 },
 "sic_codes": [
 "85590"
+]
+},
+"coh:13790707": {
+"company_name": "EDEX EDUCATION RECRUITMENT LTD",
+"company_number": "13790707",
+"company_status": "active",
+"date_of_creation": "2021-12-09",
+"looked_up": "2026-12-23",
+"registered_office": {
+"address_line_1": "Maidstone House",
+"address_line_2": "King Street",
+"country": "United Kingdom",
+"locality": "Maidstone",
+"postal_code": "ME15 6JQ",
+"region": "Kent"
+},
+"sic_codes": [
+"85600"
 ]
 },
 "coh:13792640": {
@@ -162231,6 +162937,27 @@
 },
 "sic_codes": [
 "94990"
+]
+},
+"coh:14061865": {
+"company_name": "PRINCIPAL RECRUITMENT TECHNOLOGY LTD",
+"company_number": "14061865",
+"company_status": "active",
+"date_of_creation": "2022-04-22",
+"looked_up": "2026-12-23",
+"registered_office": {
+"address_line_1": "Carnac Place Cams Hall Estate",
+"address_line_2": "Fareham",
+"country": "United Kingdom",
+"locality": "Portsmouth",
+"postal_code": "PO16 8UY",
+"region": "Hampshire"
+},
+"sic_codes": [
+"62012",
+"62090",
+"78109",
+"78200"
 ]
 },
 "coh:14071096": {
@@ -165115,6 +165842,23 @@
 },
 "sic_codes": [
 "43210"
+]
+},
+"coh:14460363": {
+"company_name": "COMPLETE CLASSROOM SERVICES LTD",
+"company_number": "14460363",
+"company_status": "active",
+"date_of_creation": "2022-11-03",
+"looked_up": "2026-12-23",
+"registered_office": {
+"address_line_1": "Room 501 Dmc 01",
+"address_line_2": "County Way",
+"country": "England",
+"locality": "Barnsley",
+"postal_code": "S70 2JW"
+},
+"sic_codes": [
+"78109"
 ]
 },
 "coh:14460477": {
@@ -169924,6 +170668,23 @@
 "87900"
 ]
 },
+"coh:15092829": {
+"company_name": "BSN&CO LIMITED",
+"company_number": "15092829",
+"company_status": "active",
+"date_of_creation": "2023-08-23",
+"looked_up": "2026-12-23",
+"registered_office": {
+"address_line_1": "Suite E5 Castle House",
+"address_line_2": "Park Road",
+"country": "United Kingdom",
+"locality": "Banstead",
+"postal_code": "SM7 3BT"
+},
+"sic_codes": [
+"78200"
+]
+},
 "coh:15094935": {
 "company_name": "ORACLE HEALTH LTD",
 "company_number": "15094935",
@@ -170439,6 +171200,23 @@
 },
 "sic_codes": [
 "70229"
+]
+},
+"coh:15188566": {
+"company_name": "QUALITEACH EDUCATION GROUP LTD",
+"company_number": "15188566",
+"company_status": "active",
+"date_of_creation": "2023-10-04",
+"looked_up": "2026-12-23",
+"registered_office": {
+"address_line_1": "Sterling House",
+"address_line_2": "Langston Road",
+"country": "England",
+"locality": "Loughton",
+"postal_code": "IG10 3TS"
+},
+"sic_codes": [
+"78109"
 ]
 },
 "coh:15190557": {
@@ -173669,6 +174447,23 @@
 "85590"
 ]
 },
+"coh:15732800": {
+"company_name": "LOCAL EDUCATION LTD",
+"company_number": "15732800",
+"company_status": "active",
+"date_of_creation": "2024-05-21",
+"looked_up": "2026-12-23",
+"registered_office": {
+"address_line_1": "324 Southend Road",
+"country": "England",
+"locality": "Wickford",
+"postal_code": "SS11 8QS"
+},
+"sic_codes": [
+"78109",
+"78200"
+]
+},
 "coh:15734121": {
 "company_name": "CX PORTSMOUTH LTD",
 "company_number": "15734121",
@@ -174907,6 +175702,26 @@
 "82990"
 ]
 },
+"coh:15957738": {
+"company_name": "UNITY EDUCATION LIMITED",
+"company_number": "15957738",
+"company_status": "active",
+"date_of_creation": "2024-09-16",
+"looked_up": "2026-12-23",
+"registered_office": {
+"address_line_1": "71-75 Shelton Street",
+"address_line_2": "Covent Garden",
+"country": "United Kingdom",
+"locality": "London",
+"postal_code": "WC2H 9JQ"
+},
+"sic_codes": [
+"78200",
+"85200",
+"85310",
+"85600"
+]
+},
 "coh:15957910": {
 "company_name": "INDEPENDENT HORIZONS LIMITED",
 "company_number": "15957910",
@@ -175368,6 +176183,27 @@
 "sic_codes": [
 "87900",
 "88990"
+]
+},
+"coh:16032690": {
+"company_name": "EDUCATIONRNR LTD",
+"company_number": "16032690",
+"company_status": "active",
+"date_of_creation": "2024-10-21",
+"looked_up": "2026-12-23",
+"registered_office": {
+"address_line_1": "Suite 109 Waterhouse Business Centre",
+"address_line_2": "2 Cromar Way",
+"country": "England",
+"locality": "Chelmsford",
+"postal_code": "CM1 2QE",
+"region": "Essex"
+},
+"sic_codes": [
+"70229",
+"78109",
+"78200",
+"85600"
 ]
 },
 "coh:16038466": {
@@ -177642,6 +178478,22 @@
 },
 "sic_codes": [
 "43210"
+]
+},
+"coh:16469573": {
+"company_name": "LOTUS RECRUITMENT LIMITED",
+"company_number": "16469573",
+"company_status": "active",
+"date_of_creation": "2025-05-22",
+"looked_up": "2026-12-23",
+"registered_office": {
+"address_line_1": "65 Broadway",
+"country": "England",
+"locality": "London",
+"postal_code": "E15 4BQ"
+},
+"sic_codes": [
+"78109"
 ]
 },
 "coh:16476843": {
@@ -181484,6 +182336,23 @@
 },
 "sic_codes": [
 "42110"
+]
+},
+"coh:17339478": {
+"company_name": "TRANSPARENCY EDUCATION LIMITED",
+"company_number": "17339478",
+"company_status": "active",
+"date_of_creation": "2026-07-14",
+"looked_up": "2026-12-23",
+"registered_office": {
+"address_line_1": "Unit 156 Catalyst House",
+"address_line_2": "720 Centennial Avenue",
+"country": "United Kingdom",
+"locality": "Elstree",
+"postal_code": "WD6 3SY"
+},
+"sic_codes": [
+"78200"
 ]
 },
 "coh:17340203": {
@@ -268433,6 +269302,10 @@
 "70229"
 ]
 },
+"name:public servants consultants trading as psc": {
+"looked_up": "2026-12-23",
+"not_found": true
+},
 "name:public voice": {
 "company_name": "PUBLIC VOICE CIC",
 "company_number": "09019501",
@@ -271489,6 +272362,22 @@
 "46310"
 ]
 },
+"name:ribbons and reeves": {
+"company_name": "RIBBONS AND REEVES LIMITED",
+"company_number": "12248967",
+"company_status": "active",
+"date_of_creation": "2019-10-08",
+"looked_up": "2026-12-23",
+"registered_office": {
+"address_line_1": "8 Devonshire Square",
+"country": "United Kingdom",
+"locality": "London",
+"postal_code": "EC2M 4YJ"
+},
+"sic_codes": [
+"78109"
+]
+},
 "name:richard campey 03461622 t a campey turf care systems": {
 "looked_up": "2026-12-14",
 "not_found": true
@@ -273925,6 +274814,22 @@
 },
 "sic_codes": [
 "86220"
+]
+},
+"name:sanza teaching agency": {
+"company_name": "SANZA TEACHING AGENCY LIMITED",
+"company_number": "03898768",
+"company_status": "active",
+"date_of_creation": "1999-12-22",
+"looked_up": "2026-12-23",
+"registered_office": {
+"address_line_1": "3rd Floor 110 High Holborn",
+"country": "England",
+"locality": "London",
+"postal_code": "WC1V 6JS"
+},
+"sic_codes": [
+"78200"
 ]
 },
 "name:sap": {
@@ -286293,6 +287198,24 @@
 },
 "sic_codes": [
 "74100"
+]
+},
+"name:us tech solutions": {
+"company_name": "US TECH SOLUTIONS LIMITED",
+"company_number": "07905187",
+"company_status": "active",
+"date_of_creation": "2012-01-11",
+"looked_up": "2026-12-23",
+"registered_office": {
+"address_line_1": "24 Temple Mead Close",
+"country": "England",
+"locality": "Stanmore",
+"postal_code": "HA7 3RG",
+"region": "Harrow"
+},
+"sic_codes": [
+"62020",
+"78200"
 ]
 },
 "name:usw commercial services": {
