@@ -26454,6 +26454,24 @@
 "87900"
 ]
 },
+"coh:02341404": {
+"company_name": "ADVANCED EXPERT SYSTEMS LIMITED",
+"company_number": "02341404",
+"company_status": "active",
+"date_of_creation": "1989-01-31",
+"looked_up": "2026-12-24",
+"registered_office": {
+"address_line_1": "Woburn House",
+"address_line_2": "Vernon Gate",
+"locality": "Derby",
+"postal_code": "DE1 1UL"
+},
+"sic_codes": [
+"62090",
+"63110",
+"72190"
+]
+},
 "coh:02342138": {
 "company_name": "BABCOCK INTERNATIONAL GROUP PLC",
 "company_number": "02342138",
@@ -29466,6 +29484,27 @@
 "sic_codes": [
 "39000",
 "43110"
+]
+},
+"coh:02535318": {
+"company_name": "CUSTOMERS INTERNATIONAL LIMITED",
+"company_number": "02535318",
+"company_status": "active",
+"date_of_creation": "1990-08-29",
+"looked_up": "2026-12-24",
+"registered_office": {
+"address_line_1": "Globe House Eclipse Park",
+"address_line_2": "Sittingbourne Road",
+"country": "United Kingdom",
+"locality": "Maidstone",
+"postal_code": "ME14 3EN",
+"region": "Kent"
+},
+"sic_codes": [
+"70229",
+"71200",
+"85590",
+"94120"
 ]
 },
 "coh:02535338": {
@@ -38349,6 +38388,22 @@
 },
 "sic_codes": [
 "46690"
+]
+},
+"coh:03001674": {
+"company_name": "AYLESBURY FIRE SYSTEMS LTD.",
+"company_number": "03001674",
+"company_status": "active",
+"date_of_creation": "1994-12-14",
+"looked_up": "2026-12-24",
+"registered_office": {
+"address_line_1": "Queens Park",
+"address_line_2": "Aylesbury",
+"locality": "Bucks",
+"postal_code": "HP21 7SG"
+},
+"sic_codes": [
+"43210"
 ]
 },
 "coh:03002869": {
@@ -56633,6 +56688,23 @@
 },
 "sic_codes": [
 "32990"
+]
+},
+"coh:04086828": {
+"company_name": "FULLCROFT LIMITED",
+"company_number": "04086828",
+"company_status": "active",
+"date_of_creation": "2000-10-10",
+"looked_up": "2026-12-24",
+"registered_office": {
+"address_line_1": "20 Harrow Place",
+"country": "England",
+"locality": "Leicester",
+"postal_code": "LE2 3AP",
+"region": "Leicestershire"
+},
+"sic_codes": [
+"49320"
 ]
 },
 "coh:04087007": {
@@ -92743,7 +92815,7 @@
 "company_number": "06803654",
 "company_status": "active",
 "date_of_creation": "2009-01-28",
-"looked_up": "2026-11-23",
+"looked_up": "2026-12-24",
 "registered_office": {
 "address_line_1": "2 Warwick Lodge",
 "address_line_2": "42 Linkfield Lane",
@@ -108529,6 +108601,22 @@
 "88990"
 ]
 },
+"coh:08044625": {
+"company_name": "FRAXINUS INFORMATION TECHNOLOGY LIMITED",
+"company_number": "08044625",
+"company_status": "active",
+"date_of_creation": "2012-04-25",
+"looked_up": "2026-12-24",
+"registered_office": {
+"address_line_1": "1 Wilcott Drive",
+"locality": "Wilmslow",
+"postal_code": "SK9 6EX",
+"region": "Cheshire"
+},
+"sic_codes": [
+"82990"
+]
+},
 "coh:08045123": {
 "company_name": "BLOOM PROCUREMENT SERVICES LTD",
 "company_number": "08045123",
@@ -114368,6 +114456,24 @@
 },
 "sic_codes": [
 "62012"
+]
+},
+"coh:08578121": {
+"company_name": "AVA RECREATION LIMITED",
+"company_number": "08578121",
+"company_status": "active",
+"date_of_creation": "2013-06-20",
+"looked_up": "2026-12-24",
+"registered_office": {
+"address_line_1": "12 West Links Tollgate",
+"address_line_2": "Chandlers Ford",
+"country": "England",
+"locality": "Eastleigh",
+"postal_code": "SO53 3TG",
+"region": "Hampshire"
+},
+"sic_codes": [
+"93290"
 ]
 },
 "coh:08579427": {
@@ -125927,6 +126033,22 @@
 "49320"
 ]
 },
+"coh:09667636": {
+"company_name": "POINT SOUTH LIMITED",
+"company_number": "09667636",
+"company_status": "active",
+"date_of_creation": "2015-07-02",
+"looked_up": "2026-12-24",
+"registered_office": {
+"address_line_1": "7 Cooks Lane",
+"country": "England",
+"locality": "Emsworth",
+"postal_code": "PO10 8LG"
+},
+"sic_codes": [
+"70229"
+]
+},
 "coh:09667784": {
 "company_name": "OVIVA UK LIMITED",
 "company_number": "09667784",
@@ -133320,6 +133442,23 @@
 "62012"
 ]
 },
+"coh:10440716": {
+"company_name": "RELIABLE CARS LTD",
+"company_number": "10440716",
+"company_status": "active",
+"date_of_creation": "2016-10-21",
+"looked_up": "2026-12-24",
+"registered_office": {
+"address_line_1": "49a Main Street",
+"address_line_2": "Kimberly",
+"country": "United Kingdom",
+"locality": "Nottingham",
+"postal_code": "NG16 2NG"
+},
+"sic_codes": [
+"49320"
+]
+},
 "coh:10441882": {
 "company_name": "COMMUNITY LINKS TRAINING & ENTERPRISE LTD",
 "company_number": "10441882",
@@ -133864,6 +134003,23 @@
 },
 "sic_codes": [
 "82990"
+]
+},
+"coh:10502077": {
+"company_name": "M & M CABS LTD",
+"company_number": "10502077",
+"company_status": "active",
+"date_of_creation": "2016-11-29",
+"looked_up": "2026-12-24",
+"registered_office": {
+"address_line_1": "Rutland House",
+"address_line_2": "23-25 Friar Lane",
+"country": "England",
+"locality": "Leicester",
+"postal_code": "LE1 5QQ"
+},
+"sic_codes": [
+"49320"
 ]
 },
 "coh:10502250": {
@@ -146929,6 +147085,24 @@
 "86900"
 ]
 },
+"coh:11877784": {
+"company_name": "YAKUB TAXIS LTD",
+"company_number": "11877784",
+"company_status": "active",
+"date_of_creation": "2019-03-12",
+"looked_up": "2026-12-24",
+"registered_office": {
+"address_line_1": "122 Mere Road",
+"country": "United Kingdom",
+"locality": "Leicester",
+"postal_code": "LE5 3HR",
+"region": "Leicestershire"
+},
+"sic_codes": [
+"49320",
+"49390"
+]
+},
 "coh:11878651": {
 "company_name": "TIERNEY CONSULTING LIMITED",
 "company_number": "11878651",
@@ -155779,6 +155953,22 @@
 "43210"
 ]
 },
+"coh:12931248": {
+"company_name": "HMB (LEIC) LTD",
+"company_number": "12931248",
+"company_status": "active",
+"date_of_creation": "2020-10-06",
+"looked_up": "2026-12-24",
+"registered_office": {
+"address_line_1": "25 Shipley Road",
+"country": "England",
+"locality": "Leicester",
+"postal_code": "LE5 5BX"
+},
+"sic_codes": [
+"49320"
+]
+},
 "coh:12932346": {
 "company_name": "4 WISE MONKEYS LIMITED",
 "company_number": "12932346",
@@ -158485,6 +158675,22 @@
 "71122",
 "71129",
 "71200"
+]
+},
+"coh:13284770": {
+"company_name": "ASK FOR CAR LTD",
+"company_number": "13284770",
+"company_status": "active",
+"date_of_creation": "2021-03-22",
+"looked_up": "2026-12-24",
+"registered_office": {
+"address_line_1": "25 Julius Way",
+"country": "England",
+"locality": "Nuneaton",
+"postal_code": "CV11 6ZR"
+},
+"sic_codes": [
+"49320"
 ]
 },
 "coh:13289812": {
@@ -173250,6 +173456,22 @@
 "62090"
 ]
 },
+"coh:15354123": {
+"company_name": "AMBUTRUST LIMITED",
+"company_number": "15354123",
+"company_status": "active",
+"date_of_creation": "2023-12-15",
+"looked_up": "2026-12-24",
+"registered_office": {
+"address_line_1": "511 Uppingham Road",
+"country": "England",
+"locality": "Leicester",
+"postal_code": "LE5 6QB"
+},
+"sic_codes": [
+"86210"
+]
+},
 "coh:15355381": {
 "company_name": "PROVIDENCE CENTERED CARE LTD",
 "company_number": "15355381",
@@ -175003,6 +175225,22 @@
 "85600",
 "87900",
 "88990"
+]
+},
+"coh:15686891": {
+"company_name": "VMNS CABS LTD",
+"company_number": "15686891",
+"company_status": "active",
+"date_of_creation": "2024-04-28",
+"looked_up": "2026-12-24",
+"registered_office": {
+"address_line_1": "8 Beechcroft Avenue",
+"country": "England",
+"locality": "Leicester",
+"postal_code": "LE3 2GB"
+},
+"sic_codes": [
+"49320"
 ]
 },
 "coh:15692917": {
@@ -179754,7 +179992,7 @@
 "company_number": "16530484",
 "company_status": "active",
 "date_of_creation": "2025-06-19",
-"looked_up": "2026-12-16",
+"looked_up": "2026-12-24",
 "registered_office": {
 "address_line_1": "Suite C Loughborough Technology Centre",
 "address_line_2": "Epinal Way",
@@ -180591,6 +180829,22 @@
 },
 "sic_codes": [
 "68209"
+]
+},
+"coh:16704329": {
+"company_name": "MOONRISE TRANSPORT LTD",
+"company_number": "16704329",
+"company_status": "active",
+"date_of_creation": "2025-09-09",
+"looked_up": "2026-12-24",
+"registered_office": {
+"address_line_1": "2 Hillcroft Road",
+"country": "England",
+"locality": "Leicester",
+"postal_code": "LE5 5DX"
+},
+"sic_codes": [
+"49390"
 ]
 },
 "coh:16705593": {
@@ -183998,6 +184252,23 @@
 "71111"
 ]
 },
+"coh:17588760": {
+"company_name": "ROWANBRIDGE HEALTH LTD",
+"company_number": "17588760",
+"company_status": "active",
+"date_of_creation": "2026-11-18",
+"looked_up": "2026-12-24",
+"registered_office": {
+"address_line_1": "1 Craftsman Square",
+"address_line_2": "Temple Farm Industrial Estate",
+"country": "England",
+"locality": "Southend-On-Sea",
+"postal_code": "SS2 5RH"
+},
+"sic_codes": [
+"86900"
+]
+},
 "coh:17589177": {
 "company_name": "CATCH 22 LTD",
 "company_number": "17589177",
@@ -184595,6 +184866,10 @@
 },
 "coh:5655979": {
 "looked_up": "2026-11-23",
+"not_found": true
+},
+"coh:5732599": {
+"looked_up": "2026-12-24",
 "not_found": true
 },
 "coh:5733540": {
@@ -193181,6 +193456,15 @@
 "registered_office": {},
 "sic_codes": []
 },
+"coh:RC000840": {
+"company_name": "CHARTERED INSTITUTE OF INTERNAL AUDITORS",
+"company_number": "RC000840",
+"company_status": "active",
+"date_of_creation": null,
+"looked_up": "2026-12-24",
+"registered_office": {},
+"sic_codes": []
+},
 "coh:RC000854": {
 "company_name": "THE ROYAL COLLEGE OF RADIOLOGISTS",
 "company_number": "RC000854",
@@ -193637,6 +193921,24 @@
 },
 "sic_codes": [
 "26511"
+]
+},
+"coh:SC036386": {
+"company_name": "ARNOLD CLARK AUTOMOBILES LIMITED",
+"company_number": "SC036386",
+"company_status": "active",
+"date_of_creation": "1961-04-28",
+"looked_up": "2026-12-24",
+"registered_office": {
+"address_line_1": "454 Hillington Road",
+"country": "Scotland",
+"locality": "Glasgow",
+"postal_code": "G52 4FH"
+},
+"sic_codes": [
+"45111",
+"45112",
+"45200"
 ]
 },
 "coh:SC037270": {
@@ -226597,6 +226899,10 @@
 "74300"
 ]
 },
+"name:d and g private hire": {
+"looked_up": "2026-12-24",
+"not_found": true
+},
 "name:d b mclarnon fire protection agency": {
 "company_name": "D B MCLARNON FIRE PROTECTION AGENCY LTD",
 "company_number": "NI630113",
@@ -237216,6 +237522,23 @@
 "86900"
 ]
 },
+"name:fullcroft": {
+"company_name": "FULLCROFT LIMITED",
+"company_number": "04086828",
+"company_status": "active",
+"date_of_creation": "2000-10-10",
+"looked_up": "2026-12-24",
+"registered_office": {
+"address_line_1": "20 Harrow Place",
+"country": "England",
+"locality": "Leicester",
+"postal_code": "LE2 3AP",
+"region": "Leicestershire"
+},
+"sic_codes": [
+"49320"
+]
+},
 "name:furnishing service": {
 "company_name": "THE FURNISHING SERVICE LIMITED",
 "company_number": "SC157534",
@@ -243615,6 +243938,22 @@
 "name:hm revenue customs": {
 "looked_up": "2026-12-18",
 "not_found": true
+},
+"name:hmb leic": {
+"company_name": "HMB (LEIC) LTD",
+"company_number": "12931248",
+"company_status": "active",
+"date_of_creation": "2020-10-06",
+"looked_up": "2026-12-24",
+"registered_office": {
+"address_line_1": "25 Shipley Road",
+"country": "England",
+"locality": "Leicester",
+"postal_code": "LE5 5BX"
+},
+"sic_codes": [
+"49320"
+]
 },
 "name:hmb leicester": {
 "looked_up": "2026-11-23",
@@ -255050,6 +255389,23 @@
 "looked_up": "2026-11-25",
 "not_found": true
 },
+"name:m m cabs": {
+"company_name": "M & M CABS LTD",
+"company_number": "10502077",
+"company_status": "active",
+"date_of_creation": "2016-11-29",
+"looked_up": "2026-12-24",
+"registered_office": {
+"address_line_1": "Rutland House",
+"address_line_2": "23-25 Friar Lane",
+"country": "England",
+"locality": "Leicester",
+"postal_code": "LE1 5QQ"
+},
+"sic_codes": [
+"49320"
+]
+},
 "name:m m consultancy and training services": {
 "looked_up": "2026-11-23",
 "not_found": true
@@ -259382,6 +259738,22 @@
 "71129"
 ]
 },
+"name:moonrise transport": {
+"company_name": "MOONRISE TRANSPORT LTD",
+"company_number": "16704329",
+"company_status": "active",
+"date_of_creation": "2025-09-09",
+"looked_up": "2026-12-24",
+"registered_office": {
+"address_line_1": "2 Hillcroft Road",
+"country": "England",
+"locality": "Leicester",
+"postal_code": "LE5 5DX"
+},
+"sic_codes": [
+"49390"
+]
+},
 "name:moonshot cve": {
 "company_name": "MOONSHOT CVE LTD",
 "company_number": "09603360",
@@ -262288,6 +262660,10 @@
 "02400",
 "81300"
 ]
+},
+"name:nicks taxi services": {
+"looked_up": "2026-12-24",
+"not_found": true
 },
 "name:nicks taxis of boston": {
 "company_name": "NICKS TAXIS OF BOSTON LTD",
@@ -283705,6 +284081,23 @@
 "looked_up": "2026-11-23",
 "not_found": true
 },
+"name:take me group": {
+"company_name": "TAKE ME GROUP LTD",
+"company_number": "16530484",
+"company_status": "active",
+"date_of_creation": "2025-06-19",
+"looked_up": "2026-12-24",
+"registered_office": {
+"address_line_1": "Suite C Loughborough Technology Centre",
+"address_line_2": "Epinal Way",
+"country": "United Kingdom",
+"locality": "Loughborough",
+"postal_code": "LE11 3GE"
+},
+"sic_codes": [
+"49320"
+]
+},
 "name:taking care personal alarm": {
 "looked_up": "2026-11-23",
 "not_found": true
@@ -285422,6 +285815,10 @@
 "46342",
 "46390"
 ]
+},
+"name:thomas sherriff": {
+"looked_up": "2026-12-24",
+"not_found": true
 },
 "name:thomas telford": {
 "company_name": "THOMAS TELFORD LIMITED",
@@ -290041,6 +290438,22 @@
 "70100"
 ]
 },
+"name:vmns cabs": {
+"company_name": "VMNS CABS LTD",
+"company_number": "15686891",
+"company_status": "active",
+"date_of_creation": "2024-04-28",
+"looked_up": "2026-12-24",
+"registered_office": {
+"address_line_1": "8 Beechcroft Avenue",
+"country": "England",
+"locality": "Leicester",
+"postal_code": "LE3 2GB"
+},
+"sic_codes": [
+"49320"
+]
+},
 "name:voco orchard singapore": {
 "looked_up": "2026-12-22",
 "not_found": true
@@ -290792,6 +291205,23 @@
 },
 "sic_codes": [
 "90020"
+]
+},
+"name:warwick landscaping": {
+"company_name": "WARWICK LANDSCAPING LIMITED",
+"company_number": "06803654",
+"company_status": "active",
+"date_of_creation": "2009-01-28",
+"looked_up": "2026-12-24",
+"registered_office": {
+"address_line_1": "2 Warwick Lodge",
+"address_line_2": "42 Linkfield Lane",
+"country": "England",
+"locality": "Redhill",
+"postal_code": "RH1 1DP"
+},
+"sic_codes": [
+"43999"
 ]
 },
 "name:was vehicles": {
@@ -293132,6 +293562,24 @@
 },
 "sic_codes": [
 "35140"
+]
+},
+"name:yakub taxis": {
+"company_name": "YAKUB TAXIS LTD",
+"company_number": "11877784",
+"company_status": "active",
+"date_of_creation": "2019-03-12",
+"looked_up": "2026-12-24",
+"registered_office": {
+"address_line_1": "122 Mere Road",
+"country": "United Kingdom",
+"locality": "Leicester",
+"postal_code": "LE5 3HR",
+"region": "Leicestershire"
+},
+"sic_codes": [
+"49320",
+"49390"
 ]
 },
 "name:yarl hydracentre": {
