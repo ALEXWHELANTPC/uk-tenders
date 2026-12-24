@@ -21307,6 +21307,23 @@
 "25990"
 ]
 },
+"coh:01994233": {
+"company_name": "MH ARCHITECTS LIMITED",
+"company_number": "01994233",
+"company_status": "active",
+"date_of_creation": "1986-03-03",
+"looked_up": "2026-12-24",
+"registered_office": {
+"address_line_1": "Bicentennial Building Southern Gate",
+"address_line_2": "Terminus Road",
+"country": "United Kingdom",
+"locality": "Chichester",
+"postal_code": "PO19 8EZ"
+},
+"sic_codes": [
+"71111"
+]
+},
 "coh:01995610": {
 "company_name": "METEOR COMMUNICATIONS (EUROPE) LIMITED",
 "company_number": "01995610",
@@ -39874,6 +39891,22 @@
 },
 "sic_codes": [
 "63990"
+]
+},
+"coh:03086264": {
+"company_name": "KEY CONSTRUCTION (MIDLANDS) LIMITED",
+"company_number": "03086264",
+"company_status": "active",
+"date_of_creation": "1995-08-01",
+"looked_up": "2026-12-24",
+"registered_office": {
+"address_line_1": "8 Church Green East",
+"locality": "Redditch",
+"postal_code": "B98 8BP",
+"region": "Worcestershire"
+},
+"sic_codes": [
+"41100"
 ]
 },
 "coh:03088452": {
