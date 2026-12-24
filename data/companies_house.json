@@ -1902,6 +1902,23 @@
 "58142"
 ]
 },
+"coh:00268552": {
+"company_name": "STRETTONS LIMITED",
+"company_number": "00268552",
+"company_status": "active",
+"date_of_creation": "1932-09-17",
+"looked_up": "2026-12-24",
+"registered_office": {
+"address_line_1": "Telephone House",
+"address_line_2": "69 - 77 Paul Street",
+"country": "United Kingdom",
+"locality": "London",
+"postal_code": "EC2A 4NW"
+},
+"sic_codes": [
+"68310"
+]
+},
 "coh:00270273": {
 "company_name": "R.G. CARTER LIMITED",
 "company_number": "00270273",
@@ -6991,6 +7008,23 @@
 "sic_codes": [
 "43210",
 "43220"
+]
+},
+"coh:00818913": {
+"company_name": "THOMAS ARMSTRONG (CONSTRUCTION) LIMITED",
+"company_number": "00818913",
+"company_status": "active",
+"date_of_creation": "1964-09-09",
+"looked_up": "2026-12-24",
+"registered_office": {
+"address_line_1": "Workington Road",
+"address_line_2": "Flimby",
+"locality": "Maryport",
+"postal_code": "CA15 8RY",
+"region": "Cumbria"
+},
+"sic_codes": [
+"41201"
 ]
 },
 "coh:00821400": {
@@ -28949,7 +28983,7 @@
 "company_number": "02506633",
 "company_status": "active",
 "date_of_creation": "1990-05-30",
-"looked_up": "2026-11-23",
+"looked_up": "2026-12-24",
 "registered_office": {
 "address_line_1": "Head Office",
 "address_line_2": "Industrial Estate",
@@ -50200,6 +50234,24 @@
 "73200"
 ]
 },
+"coh:03735251": {
+"company_name": "HARGREAVES (UK) SERVICES LIMITED",
+"company_number": "03735251",
+"company_status": "active",
+"date_of_creation": "1999-03-17",
+"looked_up": "2026-12-24",
+"registered_office": {
+"address_line_1": "Wellbar Central 7th Floor",
+"address_line_2": "36 Gallowgate",
+"country": "England",
+"locality": "Newcastle Upon Tyne",
+"postal_code": "NE1 4TD"
+},
+"sic_codes": [
+"46720",
+"49410"
+]
+},
 "coh:03737869": {
 "company_name": "OPTIMA MEDICAL LIMITED",
 "company_number": "03737869",
@@ -50888,6 +50940,23 @@
 },
 "sic_codes": [
 "36000"
+]
+},
+"coh:03772322": {
+"company_name": "RHAMES LTD",
+"company_number": "03772322",
+"company_status": "active",
+"date_of_creation": "1999-05-18",
+"looked_up": "2026-12-24",
+"registered_office": {
+"address_line_1": "9b Osier Drive",
+"address_line_2": "Sherwood Business Park , Annesley",
+"country": "England",
+"locality": "Nottingham",
+"postal_code": "NG15 0DX"
+},
+"sic_codes": [
+"28990"
 ]
 },
 "coh:03773029": {
@@ -67670,6 +67739,23 @@
 "63990"
 ]
 },
+"coh:04716632": {
+"company_name": "R & M WILLIAMS (HOLDINGS) LIMITED",
+"company_number": "04716632",
+"company_status": "active",
+"date_of_creation": "2003-03-31",
+"looked_up": "2026-12-24",
+"registered_office": {
+"address_line_1": "Williams House",
+"address_line_2": "Station Square",
+"country": "Wales",
+"locality": "Neath",
+"postal_code": "SA11 1BY"
+},
+"sic_codes": [
+"64203"
+]
+},
 "coh:04720986": {
 "company_name": "ANGLIA DOOR SYSTEMS LIMITED",
 "company_number": "04720986",
@@ -71041,6 +71127,23 @@
 },
 "sic_codes": [
 "62020"
+]
+},
+"coh:04952865": {
+"company_name": "HARGREAVES SERVICES PLC",
+"company_number": "04952865",
+"company_status": "active",
+"date_of_creation": "2003-11-04",
+"looked_up": "2026-12-24",
+"registered_office": {
+"address_line_1": "Wellbar Central",
+"address_line_2": "36 Gallowgate",
+"country": "England",
+"locality": "Newcastle Upon Tyne",
+"postal_code": "NE1 4TD"
+},
+"sic_codes": [
+"70100"
 ]
 },
 "coh:04953033": {
@@ -76243,6 +76346,22 @@
 "sic_codes": [
 "74100",
 "82990"
+]
+},
+"coh:05375099": {
+"company_name": "HOME CONNECTIONS LETTINGS LIMITED",
+"company_number": "05375099",
+"company_status": "active",
+"date_of_creation": "2005-02-24",
+"looked_up": "2026-12-24",
+"registered_office": {
+"address_line_1": "United House",
+"address_line_2": "North Road",
+"locality": "London",
+"postal_code": "N7 9DP"
+},
+"sic_codes": [
+"62012"
 ]
 },
 "coh:05376925": {
@@ -88106,6 +88225,21 @@
 },
 "sic_codes": [
 "02400"
+]
+},
+"coh:06460114": {
+"company_name": "DEXTRA LIGHTING LIMITED",
+"company_number": "06460114",
+"company_status": "active",
+"date_of_creation": "2007-12-27",
+"looked_up": "2026-12-24",
+"registered_office": {
+"address_line_1": "Brickfields Business Park",
+"address_line_2": "Gillingham",
+"postal_code": "SP8 4PX"
+},
+"sic_codes": [
+"27400"
 ]
 },
 "coh:06460807": {
@@ -100488,7 +100622,7 @@
 "company_number": "07390059",
 "company_status": "active",
 "date_of_creation": "2010-09-28",
-"looked_up": "2026-11-23",
+"looked_up": "2026-12-24",
 "registered_office": {
 "address_line_1": "14 Sopwith Way",
 "address_line_2": "Drayton Fields Industrial Estate",
@@ -114355,6 +114489,24 @@
 "43310",
 "43320",
 "81210"
+]
+},
+"coh:08589806": {
+"company_name": "G T SERVICES (DONCASTER) LTD",
+"company_number": "08589806",
+"company_status": "active",
+"date_of_creation": "2013-06-28",
+"looked_up": "2026-12-24",
+"registered_office": {
+"address_line_1": "W H Prior",
+"address_line_2": "Railway Court",
+"locality": "Doncaster",
+"postal_code": "DN4 5FB",
+"region": "South Yorkshire"
+},
+"sic_codes": [
+"37000",
+"49410"
 ]
 },
 "coh:08591843": {
@@ -129873,6 +130025,24 @@
 },
 "sic_codes": [
 "49320"
+]
+},
+"coh:10086339": {
+"company_name": "APPLETHORPE DEVELOPMENTS LIMITED",
+"company_number": "10086339",
+"company_status": "active",
+"date_of_creation": "2016-03-29",
+"looked_up": "2026-12-24",
+"registered_office": {
+"address_line_1": "Garden House Westbrook Street",
+"address_line_2": "Blewbury",
+"country": "England",
+"locality": "Didcot",
+"postal_code": "OX11 9QB",
+"region": "Oxfordshire"
+},
+"sic_codes": [
+"41100"
 ]
 },
 "coh:10086785": {
@@ -175608,6 +175778,26 @@
 "45112"
 ]
 },
+"coh:15802959": {
+"company_name": "GB CONSTRUCTION LTD",
+"company_number": "15802959",
+"company_status": "active",
+"date_of_creation": "2024-06-25",
+"looked_up": "2026-12-24",
+"registered_office": {
+"address_line_1": "5 The Mead",
+"address_line_2": "Paulton",
+"country": "England",
+"locality": "Bristol",
+"postal_code": "BS39 7XU"
+},
+"sic_codes": [
+"41201",
+"41202",
+"42990",
+"43290"
+]
+},
 "coh:15807029": {
 "company_name": "UPLAND ENVIRONMENTAL LTD",
 "company_number": "15807029",
@@ -205114,6 +205304,10 @@
 "62012"
 ]
 },
+"name:3v finance": {
+"looked_up": "2026-12-24",
+"not_found": true
+},
 "name:3x1": {
 "company_name": "3X1 LIMITED",
 "company_number": "SC211905",
@@ -212970,6 +213164,26 @@
 "25990",
 "28290",
 "28930"
+]
+},
+"name:axon public safety": {
+"company_name": "AXON PUBLIC SAFETY UK LIMITED",
+"company_number": "07390059",
+"company_status": "active",
+"date_of_creation": "2010-09-28",
+"looked_up": "2026-12-24",
+"registered_office": {
+"address_line_1": "14 Sopwith Way",
+"address_line_2": "Drayton Fields Industrial Estate",
+"country": "England",
+"locality": "Daventry",
+"postal_code": "NN11 8PB",
+"region": "Northamptonshire"
+},
+"sic_codes": [
+"46190",
+"63110",
+"84240"
 ]
 },
 "name:ayer associates": {
@@ -230447,6 +230661,10 @@
 "35220"
 ]
 },
+"name:edge hill university": {
+"looked_up": "2026-12-24",
+"not_found": true
+},
 "name:edinburgh boiler": {
 "company_name": "THE EDINBURGH BOILER COMPANY LTD",
 "company_number": "SC516132",
@@ -237832,6 +238050,26 @@
 "looked_up": "2026-11-25",
 "not_found": true
 },
+"name:gb construction": {
+"company_name": "GB CONSTRUCTION LTD",
+"company_number": "15802959",
+"company_status": "active",
+"date_of_creation": "2024-06-25",
+"looked_up": "2026-12-24",
+"registered_office": {
+"address_line_1": "5 The Mead",
+"address_line_2": "Paulton",
+"country": "England",
+"locality": "Bristol",
+"postal_code": "BS39 7XU"
+},
+"sic_codes": [
+"41201",
+"41202",
+"42990",
+"43290"
+]
+},
 "name:gb partnerships investments 8": {
 "looked_up": "2026-12-22",
 "not_found": true
@@ -241803,6 +242041,10 @@
 "58142"
 ]
 },
+"name:haymarket media group haymarket consumer media": {
+"looked_up": "2026-12-24",
+"not_found": true
+},
 "name:hays specialist recruitment": {
 "company_name": "HAYS SPECIALIST RECRUITMENT LIMITED",
 "company_number": "00975677",
@@ -243657,6 +243899,22 @@
 "82990"
 ]
 },
+"name:home connections lettings": {
+"company_name": "HOME CONNECTIONS LETTINGS LIMITED",
+"company_number": "05375099",
+"company_status": "active",
+"date_of_creation": "2005-02-24",
+"looked_up": "2026-12-24",
+"registered_office": {
+"address_line_1": "United House",
+"address_line_2": "North Road",
+"locality": "London",
+"postal_code": "N7 9DP"
+},
+"sic_codes": [
+"62012"
+]
+},
 "name:home from home with emma": {
 "looked_up": "2026-12-02",
 "not_found": true
@@ -244637,6 +244895,24 @@
 "name:huw saer": {
 "looked_up": "2026-11-23",
 "not_found": true
+},
+"name:huws gray": {
+"company_name": "HUWS GRAY LIMITED",
+"company_number": "02506633",
+"company_status": "active",
+"date_of_creation": "1990-05-30",
+"looked_up": "2026-12-24",
+"registered_office": {
+"address_line_1": "Head Office",
+"address_line_2": "Industrial Estate",
+"country": "Wales",
+"locality": "Llangefni",
+"postal_code": "LL77 7JA",
+"region": "Anglesey"
+},
+"sic_codes": [
+"46130"
+]
 },
 "name:huyton asphalt civils a4": {
 "looked_up": "2026-12-22",
@@ -249493,6 +249769,10 @@
 },
 "name:jpk trade supplies": {
 "looked_up": "2026-12-11",
+"not_found": true
+},
+"name:jpr fire security and data": {
+"looked_up": "2026-12-24",
 "not_found": true
 },
 "name:jr construction scotaland": {
@@ -271460,6 +271740,23 @@
 "49320"
 ]
 },
+"name:r m williams holdings": {
+"company_name": "R & M WILLIAMS (HOLDINGS) LIMITED",
+"company_number": "04716632",
+"company_status": "active",
+"date_of_creation": "2003-03-31",
+"looked_up": "2026-12-24",
+"registered_office": {
+"address_line_1": "Williams House",
+"address_line_2": "Station Square",
+"country": "Wales",
+"locality": "Neath",
+"postal_code": "SA11 1BY"
+},
+"sic_codes": [
+"64203"
+]
+},
 "name:r r studio": {
 "company_name": "R & R STUDIO LIMITED",
 "company_number": "04863997",
@@ -281858,6 +282155,23 @@
 "47640"
 ]
 },
+"name:strettons": {
+"company_name": "STRETTONS LIMITED",
+"company_number": "00268552",
+"company_status": "active",
+"date_of_creation": "1932-09-17",
+"looked_up": "2026-12-24",
+"registered_office": {
+"address_line_1": "Telephone House",
+"address_line_2": "69 - 77 Paul Street",
+"country": "United Kingdom",
+"locality": "London",
+"postal_code": "EC2A 4NW"
+},
+"sic_codes": [
+"68310"
+]
+},
 "name:stride treglown": {
 "company_name": "STRIDE TREGLOWN LIMITED",
 "company_number": "01748850",
@@ -286998,6 +287312,10 @@
 "70229"
 ]
 },
+"name:tsg building services": {
+"looked_up": "2026-12-24",
+"not_found": true
+},
 "name:tspro": {
 "company_name": "TSPRO LTD",
 "company_number": "07540473",
@@ -287985,6 +288303,10 @@
 },
 "name:university hospitals of leicester nhs trust leicester royal infirmary leicester le1 6ww": {
 "looked_up": "2026-11-26",
+"not_found": true
+},
+"name:university hospitals of morecambe bay nhs foundation trust": {
+"looked_up": "2026-12-24",
 "not_found": true
 },
 "name:university of arts london": {
