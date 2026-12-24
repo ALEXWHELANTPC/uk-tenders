@@ -1344,6 +1344,25 @@
 "43210"
 ]
 },
+"coh:00203583": {
+"company_name": "NACRO",
+"company_number": "00203583",
+"company_status": "active",
+"date_of_creation": "1925-02-04",
+"looked_up": "2026-12-24",
+"registered_office": {
+"address_line_1": "Walkden House",
+"address_line_2": "16-17 Devonshire Square",
+"country": "England",
+"locality": "London",
+"postal_code": "EC2M 4SQ"
+},
+"sic_codes": [
+"68201",
+"85600",
+"88990"
+]
+},
 "coh:00203852": {
 "company_name": "C.BREWER & SONS LIMITED",
 "company_number": "00203852",
@@ -18007,6 +18026,24 @@
 },
 "sic_codes": [
 "43999"
+]
+},
+"coh:01723252": {
+"company_name": "CENTREPOINT LIMITED",
+"company_number": "01723252",
+"company_status": "active",
+"date_of_creation": "1983-05-13",
+"looked_up": "2026-12-24",
+"registered_office": {
+"address_line_1": "Vitality House",
+"address_line_2": "2-3 Imberhorne Way",
+"care_of": "G&G FOOD SUPPLIES LTD",
+"locality": "East Grinstead",
+"postal_code": "RH19 1RL",
+"region": "West Sussex"
+},
+"sic_codes": [
+"68209"
 ]
 },
 "coh:01726773": {
@@ -221456,6 +221493,24 @@
 "43210"
 ]
 },
+"name:centrepoint": {
+"company_name": "CENTREPOINT LIMITED",
+"company_number": "01723252",
+"company_status": "active",
+"date_of_creation": "1983-05-13",
+"looked_up": "2026-12-24",
+"registered_office": {
+"address_line_1": "Vitality House",
+"address_line_2": "2-3 Imberhorne Way",
+"care_of": "G&G FOOD SUPPLIES LTD",
+"locality": "East Grinstead",
+"postal_code": "RH19 1RL",
+"region": "West Sussex"
+},
+"sic_codes": [
+"68209"
+]
+},
 "name:centrepoint soho": {
 "company_name": "CENTREPOINT SOHO",
 "company_number": "01929421",
@@ -261046,6 +261101,25 @@
 "name:n2m securite": {
 "looked_up": "2026-11-23",
 "not_found": true
+},
+"name:nacro": {
+"company_name": "NACRO",
+"company_number": "00203583",
+"company_status": "active",
+"date_of_creation": "1925-02-04",
+"looked_up": "2026-12-24",
+"registered_office": {
+"address_line_1": "Walkden House",
+"address_line_2": "16-17 Devonshire Square",
+"country": "England",
+"locality": "London",
+"postal_code": "EC2M 4SQ"
+},
+"sic_codes": [
+"68201",
+"85600",
+"88990"
+]
 },
 "name:nadeem hussain": {
 "company_name": "NADEEM HUSSAIN LIMITED",
