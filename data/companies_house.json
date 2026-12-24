@@ -36376,6 +36376,21 @@
 "85590"
 ]
 },
+"coh:02912655": {
+"company_name": "ANGEL TRAINS LIMITED",
+"company_number": "02912655",
+"company_status": "active",
+"date_of_creation": "1994-03-21",
+"looked_up": "2026-12-24",
+"registered_office": {
+"address_line_1": "123 Victoria Street",
+"locality": "London",
+"postal_code": "SW1E 6DE"
+},
+"sic_codes": [
+"77390"
+]
+},
 "coh:02912982": {
 "company_name": "MRAG LIMITED",
 "company_number": "02912982",
@@ -93354,6 +93369,23 @@
 "85590"
 ]
 },
+"coh:06863775": {
+"company_name": "M B PLANT LIMITED",
+"company_number": "06863775",
+"company_status": "active",
+"date_of_creation": "2009-03-31",
+"looked_up": "2026-12-24",
+"registered_office": {
+"address_line_1": "F16 Raise Business Centre",
+"address_line_2": "Tom Pudding Way",
+"country": "England",
+"locality": "Goole",
+"postal_code": "DN14 6BS"
+},
+"sic_codes": [
+"43999"
+]
+},
 "coh:06866343": {
 "company_name": "SA GROUP LTD",
 "company_number": "06866343",
@@ -137668,6 +137700,23 @@
 "84250"
 ]
 },
+"coh:10977964": {
+"company_name": "LEADERS IN CARE RECRUITMENT LIMITED",
+"company_number": "10977964",
+"company_status": "active",
+"date_of_creation": "2017-09-22",
+"looked_up": "2026-12-24",
+"registered_office": {
+"address_line_1": "Unit 300 & 302 Ducie House",
+"address_line_2": "37 Ducie Street",
+"country": "England",
+"locality": "Manchester",
+"postal_code": "M1 2JW"
+},
+"sic_codes": [
+"78109"
+]
+},
 "coh:10978225": {
 "company_name": "NICK HASTINGS CONSULTING LTD",
 "company_number": "10978225",
@@ -169011,6 +169060,22 @@
 },
 "sic_codes": [
 "25990"
+]
+},
+"coh:14821712": {
+"company_name": "PROCEA LIMITED",
+"company_number": "14821712",
+"company_status": "active",
+"date_of_creation": "2023-04-24",
+"looked_up": "2026-12-24",
+"registered_office": {
+"address_line_1": "1 London Road",
+"country": "England",
+"locality": "Southampton",
+"postal_code": "SO15 2AE"
+},
+"sic_codes": [
+"70229"
 ]
 },
 "coh:14822542": {
@@ -259780,6 +259845,10 @@
 "74909"
 ]
 },
+"name:nathaniel lichfield partners trading as lichfie": {
+"looked_up": "2026-12-24",
+"not_found": true
+},
 "name:nathaniel lichfield partners trading as lichfields": {
 "looked_up": "2026-12-23",
 "not_found": true
@@ -262010,6 +262079,10 @@
 },
 "name:north london nhs foundation trust": {
 "looked_up": "2026-11-25",
+"not_found": true
+},
+"name:north of england commissioning support unit": {
+"looked_up": "2026-12-24",
 "not_found": true
 },
 "name:north somerset council": {
@@ -269038,6 +269111,22 @@
 "sic_codes": [
 "41100",
 "42990"
+]
+},
+"name:procea": {
+"company_name": "PROCEA LIMITED",
+"company_number": "14821712",
+"company_status": "active",
+"date_of_creation": "2023-04-24",
+"looked_up": "2026-12-24",
+"registered_office": {
+"address_line_1": "1 London Road",
+"country": "England",
+"locality": "Southampton",
+"postal_code": "SO15 2AE"
+},
+"sic_codes": [
+"70229"
 ]
 },
 "name:procom im": {
