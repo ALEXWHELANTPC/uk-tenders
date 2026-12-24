@@ -57567,6 +57567,22 @@
 "62011"
 ]
 },
+"coh:04127833": {
+"company_name": "WORLD SNOOKER LIMITED",
+"company_number": "04127833",
+"company_status": "active",
+"date_of_creation": "2000-12-14",
+"looked_up": "2026-12-24",
+"registered_office": {
+"address_line_1": "75 Whiteladies Road",
+"address_line_2": "Clifton",
+"locality": "Bristol",
+"postal_code": "BS8 2NT"
+},
+"sic_codes": [
+"93199"
+]
+},
 "coh:04129270": {
 "company_name": "NATS (SERVICES) LIMITED",
 "company_number": "04129270",
@@ -66202,6 +66218,23 @@
 "43390"
 ]
 },
+"coh:04624804": {
+"company_name": "VICTORIA SOLUTIONS LIMITED",
+"company_number": "04624804",
+"company_status": "active",
+"date_of_creation": "2002-12-24",
+"looked_up": "2026-12-24",
+"registered_office": {
+"address_line_1": "Sentry House",
+"address_line_2": "110b Northgate Street",
+"locality": "Bury St. Edmunds",
+"postal_code": "IP33 1HP",
+"region": "Suffolk"
+},
+"sic_codes": [
+"62012"
+]
+},
 "coh:04625917": {
 "company_name": "CHRIS JACKSON LTD",
 "company_number": "04625917",
@@ -68830,6 +68863,24 @@
 },
 "sic_codes": [
 "42990"
+]
+},
+"coh:04785250": {
+"company_name": "4 WAYS HEALTHCARE LIMITED",
+"company_number": "04785250",
+"company_status": "active",
+"date_of_creation": "2003-06-03",
+"looked_up": "2026-12-24",
+"registered_office": {
+"address_line_1": "Nexus House Boundary Way",
+"address_line_2": "Hemel Hempstead Industrial Estate",
+"country": "United Kingdom",
+"locality": "Hemel Hempstead",
+"postal_code": "HP2 7SJ"
+},
+"sic_codes": [
+"86220",
+"86900"
 ]
 },
 "coh:04788088": {
@@ -108793,6 +108844,21 @@
 "81210"
 ]
 },
+"coh:08056847": {
+"company_name": "HOOTSUITE MEDIA UK LIMITED",
+"company_number": "08056847",
+"company_status": "active",
+"date_of_creation": "2012-05-03",
+"looked_up": "2026-12-24",
+"registered_office": {
+"address_line_1": "10 John Street",
+"locality": "London",
+"postal_code": "WC1N 2EB"
+},
+"sic_codes": [
+"63990"
+]
+},
 "coh:08058712": {
 "company_name": "INSPIRO LEARNING LIMITED",
 "company_number": "08058712",
@@ -137830,6 +137896,24 @@
 "86900"
 ]
 },
+"coh:10922152": {
+"company_name": "DATUMPIN LIMITED",
+"company_number": "10922152",
+"company_status": "active",
+"date_of_creation": "2017-08-18",
+"looked_up": "2026-12-24",
+"registered_office": {
+"address_line_1": "7 High Street",
+"address_line_2": "Chipping Sodbury",
+"country": "England",
+"locality": "Bristol",
+"postal_code": "BS37 6BA",
+"region": "Bristol"
+},
+"sic_codes": [
+"71122"
+]
+},
 "coh:10928742": {
 "company_name": "NITOR VENTILATION LIMITED",
 "company_number": "10928742",
@@ -154396,6 +154480,24 @@
 "62090",
 "72200",
 "84220"
+]
+},
+"coh:12702563": {
+"company_name": "PHLEBOTOMY SERVICES LTD",
+"company_number": "12702563",
+"company_status": "active",
+"date_of_creation": "2020-06-29",
+"looked_up": "2026-12-24",
+"registered_office": {
+"address_line_1": "Park House",
+"address_line_2": "46 Park Road",
+"country": "England",
+"locality": "Kenilworth",
+"postal_code": "CV8 2GF",
+"region": "Warwickshire"
+},
+"sic_codes": [
+"86220"
 ]
 },
 "coh:12703171": {
@@ -175482,6 +175584,23 @@
 "70210",
 "70229",
 "82990"
+]
+},
+"coh:15719556": {
+"company_name": "TUNSGATE CARS LTD",
+"company_number": "15719556",
+"company_status": "active",
+"date_of_creation": "2024-05-14",
+"looked_up": "2026-12-24",
+"registered_office": {
+"address_line_1": "34 Kent Road",
+"country": "England",
+"locality": "Woking",
+"postal_code": "GU22 8DB"
+},
+"sic_codes": [
+"49320",
+"85530"
 ]
 },
 "coh:15719738": {
@@ -205980,6 +206099,10 @@
 "45320"
 ]
 },
+"name:a m savage t a derbyshire lane pharmacy": {
+"looked_up": "2026-12-24",
+"not_found": true
+},
 "name:a n wallis": {
 "company_name": "A N WALLIS & COMPANY LIMITED",
 "company_number": "03972865",
@@ -223202,6 +223325,10 @@
 "sic_codes": [
 "96090"
 ]
+},
+"name:clocktower cars": {
+"looked_up": "2026-12-24",
+"not_found": true
 },
 "name:clockwork eye video training": {
 "company_name": "CLOCKWORK EYE VIDEO TRAINING LTD",
@@ -287782,6 +287909,23 @@
 },
 "sic_codes": [
 "90010"
+]
+},
+"name:tunsgate cars": {
+"company_name": "TUNSGATE CARS LTD",
+"company_number": "15719556",
+"company_status": "active",
+"date_of_creation": "2024-05-14",
+"looked_up": "2026-12-24",
+"registered_office": {
+"address_line_1": "34 Kent Road",
+"country": "England",
+"locality": "Woking",
+"postal_code": "GU22 8DB"
+},
+"sic_codes": [
+"49320",
+"85530"
 ]
 },
 "name:tunstall healthcare": {
