@@ -67629,7 +67629,7 @@
 "company_number": "04700876",
 "company_status": "active",
 "date_of_creation": "2003-03-18",
-"looked_up": "2026-11-23",
+"looked_up": "2026-12-24",
 "registered_office": {
 "address_line_1": "Price House",
 "address_line_2": "37 Stoney Street",
@@ -254354,6 +254354,23 @@
 },
 "sic_codes": [
 "87900"
+]
+},
+"name:little fish": {
+"company_name": "LITTLE FISH (UK) LIMITED",
+"company_number": "04700876",
+"company_status": "active",
+"date_of_creation": "2003-03-18",
+"looked_up": "2026-12-24",
+"registered_office": {
+"address_line_1": "Price House",
+"address_line_2": "37 Stoney Street",
+"country": "England",
+"locality": "Nottingham",
+"postal_code": "NG1 1LS"
+},
+"sic_codes": [
+"62090"
 ]
 },
 "name:little forest": {
