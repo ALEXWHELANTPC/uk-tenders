@@ -198697,6 +198697,23 @@
 "43320"
 ]
 },
+"coh:SC247526": {
+"company_name": "A M FIRE & SECURITY SYSTEMS LTD",
+"company_number": "SC247526",
+"company_status": "active",
+"date_of_creation": "2003-04-09",
+"looked_up": "2026-12-27",
+"registered_office": {
+"address_line_1": "9 Bertha Park View",
+"address_line_2": "Inveralmond Industrial Estate",
+"locality": "Perth",
+"postal_code": "PH1 3JE",
+"region": "Perthshire"
+},
+"sic_codes": [
+"33190"
+]
+},
 "coh:SC248473": {
 "company_name": "VOLUNTARY ACTION ANGUS",
 "company_number": "SC248473",
@@ -206149,6 +206166,23 @@
 },
 "sic_codes": [
 "70229"
+]
+},
+"name:a m fire security systems": {
+"company_name": "A M FIRE & SECURITY SYSTEMS LTD",
+"company_number": "SC247526",
+"company_status": "active",
+"date_of_creation": "2003-04-09",
+"looked_up": "2026-12-27",
+"registered_office": {
+"address_line_1": "9 Bertha Park View",
+"address_line_2": "Inveralmond Industrial Estate",
+"locality": "Perth",
+"postal_code": "PH1 3JE",
+"region": "Perthshire"
+},
+"sic_codes": [
+"33190"
 ]
 },
 "name:a m phillip trucktech": {
