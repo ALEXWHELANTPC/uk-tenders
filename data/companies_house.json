@@ -111113,6 +111113,23 @@
 "86900"
 ]
 },
+"coh:08279139": {
+"company_name": "XPS PENSIONS GROUP PLC",
+"company_number": "08279139",
+"company_status": "active",
+"date_of_creation": "2012-11-02",
+"looked_up": "2026-12-28",
+"registered_office": {
+"address_line_1": "Phoenix House",
+"address_line_2": "1 Station Hill",
+"locality": "Reading",
+"postal_code": "RG1 1NB"
+},
+"sic_codes": [
+"64209",
+"74990"
+]
+},
 "coh:08282087": {
 "company_name": "METDESK LIMITED",
 "company_number": "08282087",
@@ -150756,6 +150773,22 @@
 "87300"
 ]
 },
+"coh:12273083": {
+"company_name": "ISIO GROUP LIMITED",
+"company_number": "12273083",
+"company_status": "active",
+"date_of_creation": "2019-10-21",
+"looked_up": "2026-12-28",
+"registered_office": {
+"address_line_1": "10 Norwich Street",
+"country": "United Kingdom",
+"locality": "London",
+"postal_code": "EC4A 1BD"
+},
+"sic_codes": [
+"64205"
+]
+},
 "coh:12273866": {
 "company_name": "EZZIE-DAISY CARE SERVICES LIMITED",
 "company_number": "12273866",
@@ -185504,6 +185537,19 @@
 "locality": "London",
 "postal_code": "EC2A 2FA",
 "region": "Worship Street"
+},
+"sic_codes": []
+},
+"coh:BR021056": {
+"company_name": "WILLIS TOWERS WATSON",
+"company_number": "BR021056",
+"company_status": "open",
+"date_of_creation": "2019-02-15",
+"looked_up": "2026-12-28",
+"registered_office": {
+"address_line_1": "51 Lime Street",
+"locality": "London",
+"postal_code": "EC3M 7DQ"
 },
 "sic_codes": []
 },
