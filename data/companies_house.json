@@ -50787,6 +50787,22 @@
 "62090"
 ]
 },
+"coh:03762826": {
+"company_name": "DIMENSION DATA LIMITED",
+"company_number": "03762826",
+"company_status": "dissolved",
+"date_of_creation": "1999-04-29",
+"looked_up": "2026-12-28",
+"registered_office": {
+"address_line_1": "1 King William Street",
+"country": "United Kingdom",
+"locality": "London",
+"postal_code": "EC4N 7AR"
+},
+"sic_codes": [
+"62090"
+]
+},
 "coh:03762835": {
 "company_name": "M.A.C. SOLUTIONS (UK) LIMITED",
 "company_number": "03762835",
@@ -229142,6 +229158,22 @@
 },
 "sic_codes": [
 "49390"
+]
+},
+"name:dimension data": {
+"company_name": "DIMENSION DATA LIMITED",
+"company_number": "03762826",
+"company_status": "dissolved",
+"date_of_creation": "1999-04-29",
+"looked_up": "2026-12-28",
+"registered_office": {
+"address_line_1": "1 King William Street",
+"country": "United Kingdom",
+"locality": "London",
+"postal_code": "EC4N 7AR"
+},
+"sic_codes": [
+"62090"
 ]
 },
 "name:dingley s promise": {
