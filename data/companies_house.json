@@ -8906,6 +8906,22 @@
 "43999"
 ]
 },
+"coh:00986761": {
+"company_name": "LONDON SOUTH BANK UNIVERSITY",
+"company_number": "00986761",
+"company_status": "active",
+"date_of_creation": "1970-08-12",
+"looked_up": "2026-12-29",
+"registered_office": {
+"address_line_1": "103 Borough Road",
+"address_line_2": "London",
+"postal_code": "SE1 0AA"
+},
+"sic_codes": [
+"85421",
+"85422"
+]
+},
 "coh:00988844": {
 "company_name": "FCC WASTE SERVICES (UK) LIMITED",
 "company_number": "00988844",
@@ -62494,6 +62510,23 @@
 "78200"
 ]
 },
+"coh:04381996": {
+"company_name": "AUTOMOTIVE ACCESSORIES LIMITED",
+"company_number": "04381996",
+"company_status": "active",
+"date_of_creation": "2002-02-26",
+"looked_up": "2026-12-29",
+"registered_office": {
+"address_line_1": "Fleming Court",
+"address_line_2": "Leigh Road",
+"locality": "Eastleigh",
+"postal_code": "SO50 9PD",
+"region": "Hampshire"
+},
+"sic_codes": [
+"71129"
+]
+},
 "coh:04382252": {
 "company_name": "CAMBRIDGE BIOSCIENCE LIMITED",
 "company_number": "04382252",
@@ -71898,6 +71931,22 @@
 },
 "sic_codes": [
 "74901"
+]
+},
+"coh:04981011": {
+"company_name": "RX-INFO LIMITED",
+"company_number": "04981011",
+"company_status": "active",
+"date_of_creation": "2003-12-01",
+"looked_up": "2026-12-29",
+"registered_office": {
+"address_line_1": "1 Colleton Crescent",
+"locality": "Exeter",
+"postal_code": "EX2 4DG",
+"region": "Devon"
+},
+"sic_codes": [
+"62012"
 ]
 },
 "coh:04984293": {
@@ -90536,6 +90585,23 @@
 "70229"
 ]
 },
+"coh:06596913": {
+"company_name": "INTEGRITY PRINT LIMITED",
+"company_number": "06596913",
+"company_status": "active",
+"date_of_creation": "2008-05-19",
+"looked_up": "2026-12-29",
+"registered_office": {
+"address_line_1": "First Avenue",
+"address_line_2": "Westfield Trading Estate",
+"locality": "Midsomer Norton",
+"postal_code": "BA3 4BS",
+"region": "Bath"
+},
+"sic_codes": [
+"32990"
+]
+},
 "coh:06599078": {
 "company_name": "SCAN ASSURE MEDICAL ULTRASOUND LIMITED",
 "company_number": "06599078",
@@ -91871,6 +91937,23 @@
 },
 "sic_codes": [
 "84240"
+]
+},
+"coh:06708923": {
+"company_name": "COMMERCIAL SERVICES UK LTD",
+"company_number": "06708923",
+"company_status": "active",
+"date_of_creation": "2008-09-26",
+"looked_up": "2026-12-29",
+"registered_office": {
+"address_line_1": "65 Knowl Piece Wilbury Way",
+"country": "England",
+"locality": "Hitchin",
+"postal_code": "SG4 0TY",
+"region": "Hertfordshire"
+},
+"sic_codes": [
+"82990"
 ]
 },
 "coh:06709175": {
@@ -170872,6 +170955,24 @@
 "49500"
 ]
 },
+"coh:14868828": {
+"company_name": "PARAGON LTD",
+"company_number": "14868828",
+"company_status": "active",
+"date_of_creation": "2023-05-15",
+"looked_up": "2026-12-29",
+"registered_office": {
+"address_line_1": "C/O Snk Associates Broadway House 9-10",
+"address_line_2": "Upper Clifton Street",
+"country": "Wales",
+"locality": "Cardiff",
+"postal_code": "CF24 1PU"
+},
+"sic_codes": [
+"22290",
+"25120"
+]
+},
 "coh:14872159": {
 "company_name": "LOHA HEALTH LTD",
 "company_number": "14872159",
@@ -192417,6 +192518,19 @@
 "company_status": "active",
 "date_of_creation": "2007-01-15",
 "looked_up": "2026-11-24",
+"registered_office": {
+"address_line_1": "6th Floor 25 Farringdon Street",
+"locality": "London",
+"postal_code": "EC4A 4AB"
+},
+"sic_codes": []
+},
+"coh:OC325350": {
+"company_name": "RSM UK AUDIT LLP",
+"company_number": "OC325350",
+"company_status": "active",
+"date_of_creation": "2007-01-15",
+"looked_up": "2026-12-29",
 "registered_office": {
 "address_line_1": "6th Floor 25 Farringdon Street",
 "locality": "London",
@@ -255658,6 +255772,22 @@
 "registered_office": {},
 "sic_codes": []
 },
+"name:london south bank university": {
+"company_name": "LONDON SOUTH BANK UNIVERSITY",
+"company_number": "00986761",
+"company_status": "active",
+"date_of_creation": "1970-08-12",
+"looked_up": "2026-12-29",
+"registered_office": {
+"address_line_1": "103 Borough Road",
+"address_line_2": "London",
+"postal_code": "SE1 0AA"
+},
+"sic_codes": [
+"85421",
+"85422"
+]
+},
 "name:london tower crane hire sales": {
 "company_name": "LONDON TOWER CRANE HIRE & SALES LIMITED",
 "company_number": "04744574",
@@ -267513,6 +267643,24 @@
 "63990",
 "78109",
 "88100"
+]
+},
+"name:paragon": {
+"company_name": "PARAGON LTD",
+"company_number": "14868828",
+"company_status": "active",
+"date_of_creation": "2023-05-15",
+"looked_up": "2026-12-29",
+"registered_office": {
+"address_line_1": "C/O Snk Associates Broadway House 9-10",
+"address_line_2": "Upper Clifton Street",
+"country": "Wales",
+"locality": "Cardiff",
+"postal_code": "CF24 1PU"
+},
+"sic_codes": [
+"22290",
+"25120"
 ]
 },
 "name:paragon 28": {
@@ -295227,6 +295375,10 @@
 "looked_up": "2026-11-24",
 "registered_office": {},
 "sic_codes": []
+},
+"name:yrd i stanbul reklamc l k ve dan manl k ticaret anonim irketi": {
+"looked_up": "2026-12-29",
+"not_found": true
 },
 "name:yunex": {
 "company_name": "YUNEX LIMITED",
