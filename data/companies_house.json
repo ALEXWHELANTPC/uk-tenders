@@ -12300,6 +12300,23 @@
 "71129"
 ]
 },
+"coh:01245304": {
+"company_name": "BPP HOLDINGS LIMITED",
+"company_number": "01245304",
+"company_status": "active",
+"date_of_creation": "1976-02-20",
+"looked_up": "2026-12-29",
+"registered_office": {
+"address_line_1": "Bpp House",
+"address_line_2": "Aldine Place",
+"locality": "142-144 Uxbridge Road",
+"postal_code": "W12 8AA",
+"region": "London"
+},
+"sic_codes": [
+"70100"
+]
+},
 "coh:01245534": {
 "company_name": "ATOS IT SERVICES UK LIMITED",
 "company_number": "01245534",
@@ -127448,6 +127465,23 @@
 "64999"
 ]
 },
+"coh:09774875": {
+"company_name": "CSR SERVICES LTD",
+"company_number": "09774875",
+"company_status": "active",
+"date_of_creation": "2015-09-14",
+"looked_up": "2026-12-29",
+"registered_office": {
+"address_line_1": "17 Bentham Avenue",
+"country": "England",
+"locality": "Woking",
+"postal_code": "GU21 5LF"
+},
+"sic_codes": [
+"47910",
+"49320"
+]
+},
 "coh:09775120": {
 "company_name": "QUODIT LTD",
 "company_number": "09775120",
@@ -150134,6 +150168,25 @@
 },
 "sic_codes": [
 "30990"
+]
+},
+"coh:12206481": {
+"company_name": "DOCCLA UK LIMITED",
+"company_number": "12206481",
+"company_status": "active",
+"date_of_creation": "2019-09-13",
+"looked_up": "2026-12-29",
+"registered_office": {
+"address_line_1": "184 Shepherds Bush Rd",
+"address_line_2": "Hammersmith",
+"country": "England",
+"locality": "London",
+"postal_code": "W6 7NL"
+},
+"sic_codes": [
+"70229",
+"71200",
+"86900"
 ]
 },
 "coh:12207090": {
@@ -226748,6 +226801,23 @@
 "62030"
 ]
 },
+"name:csr services": {
+"company_name": "CSR SERVICES LTD",
+"company_number": "09774875",
+"company_status": "active",
+"date_of_creation": "2015-09-14",
+"looked_up": "2026-12-29",
+"registered_office": {
+"address_line_1": "17 Bentham Avenue",
+"country": "England",
+"locality": "Woking",
+"postal_code": "GU21 5LF"
+},
+"sic_codes": [
+"47910",
+"49320"
+]
+},
 "name:css europe": {
 "company_name": "CSS EUROPE LIMITED",
 "company_number": "03196486",
@@ -229631,6 +229701,25 @@
 },
 "sic_codes": [
 "82990"
+]
+},
+"name:doccla": {
+"company_name": "DOCCLA UK LIMITED",
+"company_number": "12206481",
+"company_status": "active",
+"date_of_creation": "2019-09-13",
+"looked_up": "2026-12-29",
+"registered_office": {
+"address_line_1": "184 Shepherds Bush Rd",
+"address_line_2": "Hammersmith",
+"country": "England",
+"locality": "London",
+"postal_code": "W6 7NL"
+},
+"sic_codes": [
+"70229",
+"71200",
+"86900"
 ]
 },
 "name:document centric solutions": {
@@ -276029,6 +276118,10 @@
 "53100"
 ]
 },
+"name:royal marsden nhs foundation trust": {
+"looked_up": "2026-12-29",
+"not_found": true
+},
 "name:royal mencap society": {
 "company_name": "ROYAL MENCAP SOCIETY",
 "company_number": "00550457",
@@ -289234,6 +289327,10 @@
 },
 "name:university court of university of st andrews": {
 "looked_up": "2026-11-23",
+"not_found": true
+},
+"name:university hospital southampton nhs foundation trust": {
+"looked_up": "2026-12-29",
 "not_found": true
 },
 "name:university hospitals birmingham ft": {
