@@ -973,6 +973,21 @@
 "32990"
 ]
 },
+"coh:00166055": {
+"company_name": "LEGAL AND GENERAL ASSURANCE SOCIETY LIMITED",
+"company_number": "00166055",
+"company_status": "active",
+"date_of_creation": "1920-04-01",
+"looked_up": "2026-12-29",
+"registered_office": {
+"address_line_1": "One Coleman Street",
+"address_line_2": "London",
+"postal_code": "EC2R 5AA"
+},
+"sic_codes": [
+"65110"
+]
+},
 "coh:00169844": {
 "company_name": "H.JENKINSON & COMPANY,LIMITED",
 "company_number": "00169844",
@@ -45546,6 +45561,23 @@
 },
 "sic_codes": [
 "41201"
+]
+},
+"coh:03416486": {
+"company_name": "BRIGHT TECHNOLOGIES LIMITED",
+"company_number": "03416486",
+"company_status": "active",
+"date_of_creation": "1997-08-07",
+"looked_up": "2026-12-29",
+"registered_office": {
+"address_line_1": "Bri-Tec House",
+"address_line_2": "1 Holbrook Commerce Park",
+"country": "England",
+"locality": "Sheffield",
+"postal_code": "S20 3FJ"
+},
+"sic_codes": [
+"96090"
 ]
 },
 "coh:03418561": {
