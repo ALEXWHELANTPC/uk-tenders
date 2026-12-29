@@ -2533,6 +2533,24 @@
 "43220"
 ]
 },
+"coh:00347881": {
+"company_name": "WARDRAY PREMISE LIMITED",
+"company_number": "00347881",
+"company_status": "active",
+"date_of_creation": "1938-12-31",
+"looked_up": "2026-12-29",
+"registered_office": {
+"address_line_1": "Unit 2 Mulgrave Chambers",
+"address_line_2": "26-28 Mulgrave Road",
+"country": "England",
+"locality": "Sutton",
+"postal_code": "SM2 6LE",
+"region": "Surrey"
+},
+"sic_codes": [
+"32990"
+]
+},
 "coh:00354883": {
 "company_name": "G4S CASH SOLUTIONS (UK) LIMITED",
 "company_number": "00354883",
@@ -8889,6 +8907,25 @@
 "sic_codes": [
 "38210",
 "82990"
+]
+},
+"coh:00989239": {
+"company_name": "A.W. & D. HAMMOND LIMITED",
+"company_number": "00989239",
+"company_status": "active",
+"date_of_creation": "1970-09-14",
+"looked_up": "2026-12-29",
+"registered_office": {
+"address_line_1": "Norwich Road",
+"address_line_2": "Halesworth",
+"locality": "Suffolk",
+"postal_code": "IP19 8BU"
+},
+"sic_codes": [
+"45111",
+"45112",
+"45200",
+"45310"
 ]
 },
 "coh:00995799": {
@@ -43209,6 +43246,22 @@
 "74100"
 ]
 },
+"coh:03267461": {
+"company_name": "THE LAW DEBENTURE PENSION TRUST CORPORATION P.L.C.",
+"company_number": "03267461",
+"company_status": "active",
+"date_of_creation": "1996-10-17",
+"looked_up": "2026-12-29",
+"registered_office": {
+"address_line_1": "8th Floor 100 Bishopsgate",
+"country": "United Kingdom",
+"locality": "London",
+"postal_code": "EC2N 4AG"
+},
+"sic_codes": [
+"65300"
+]
+},
 "coh:03269195": {
 "company_name": "WATERMAN INFRASTRUCTURE & ENVIRONMENT LIMITED",
 "company_number": "03269195",
@@ -69746,7 +69799,7 @@
 "company_number": "04831755",
 "company_status": "active",
 "date_of_creation": "2003-07-14",
-"looked_up": "2026-12-14",
+"looked_up": "2026-12-29",
 "registered_office": {
 "address_line_1": "16 Camberley Business Centre, Bracebridge",
 "locality": "Camberley",
@@ -114384,6 +114437,24 @@
 "42220"
 ]
 },
+"coh:08549332": {
+"company_name": "2T SECURITY LTD",
+"company_number": "08549332",
+"company_status": "active",
+"date_of_creation": "2013-05-30",
+"looked_up": "2026-12-29",
+"registered_office": {
+"address_line_1": "Lower Ground Regent House",
+"address_line_2": "80 Regent Road",
+"country": "England",
+"locality": "Leicester",
+"postal_code": "LE1 7NH",
+"region": "Leicestershire"
+},
+"sic_codes": [
+"62020"
+]
+},
 "coh:08550296": {
 "company_name": "JH MECHANICAL & ELECTRICAL SERVICES LIMITED",
 "company_number": "08550296",
@@ -129501,6 +129572,24 @@
 },
 "sic_codes": [
 "42990"
+]
+},
+"coh:09992682": {
+"company_name": "ZEDCARZ LIMITED",
+"company_number": "09992682",
+"company_status": "active",
+"date_of_creation": "2016-02-08",
+"looked_up": "2026-12-29",
+"registered_office": {
+"address_line_1": "14 Tolworth Rise South",
+"country": "England",
+"locality": "Tolworth",
+"postal_code": "KT5 9NN",
+"region": "Surrey"
+},
+"sic_codes": [
+"49320",
+"49410"
 ]
 },
 "coh:09993686": {
@@ -212839,6 +212928,10 @@
 "90020"
 ]
 },
+"name:at home dental": {
+"looked_up": "2026-12-29",
+"not_found": true
+},
 "name:at your service": {
 "company_name": "AT YOUR SERVICE LIMITED",
 "company_number": "10564824",
@@ -269189,6 +269282,22 @@
 "62090"
 ]
 },
+"name:planet ocean": {
+"company_name": "PLANET OCEAN LIMITED",
+"company_number": "04831755",
+"company_status": "active",
+"date_of_creation": "2003-07-14",
+"looked_up": "2026-12-29",
+"registered_office": {
+"address_line_1": "16 Camberley Business Centre, Bracebridge",
+"locality": "Camberley",
+"postal_code": "GU15 3DP",
+"region": "Surrey"
+},
+"sic_codes": [
+"74909"
+]
+},
 "name:planet tools 07149901": {
 "looked_up": "2026-12-14",
 "not_found": true
@@ -291605,6 +291714,24 @@
 },
 "sic_codes": []
 },
+"name:wardray premise": {
+"company_name": "WARDRAY PREMISE LIMITED",
+"company_number": "00347881",
+"company_status": "active",
+"date_of_creation": "1938-12-31",
+"looked_up": "2026-12-29",
+"registered_office": {
+"address_line_1": "Unit 2 Mulgrave Chambers",
+"address_line_2": "26-28 Mulgrave Road",
+"country": "England",
+"locality": "Sutton",
+"postal_code": "SM2 6LE",
+"region": "Surrey"
+},
+"sic_codes": [
+"32990"
+]
+},
 "name:warmpro insulation specialists t a warmpro group": {
 "looked_up": "2026-12-11",
 "not_found": true
@@ -294498,6 +294625,24 @@
 },
 "sic_codes": [
 "62012"
+]
+},
+"name:zedcarz": {
+"company_name": "ZEDCARZ LIMITED",
+"company_number": "09992682",
+"company_status": "active",
+"date_of_creation": "2016-02-08",
+"looked_up": "2026-12-29",
+"registered_office": {
+"address_line_1": "14 Tolworth Rise South",
+"country": "England",
+"locality": "Tolworth",
+"postal_code": "KT5 9NN",
+"region": "Surrey"
+},
+"sic_codes": [
+"49320",
+"49410"
 ]
 },
 "name:zeefax": {
