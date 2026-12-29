@@ -39088,6 +39088,22 @@
 "58190"
 ]
 },
+"coh:03036218": {
+"company_name": "TECHNOWORLD PLC",
+"company_number": "03036218",
+"company_status": "active",
+"date_of_creation": "1995-03-22",
+"looked_up": "2026-12-29",
+"registered_office": {
+"address_line_1": "Unit 4 Hurricane Trading Estate",
+"address_line_2": "Grahame Park Way, Colindale",
+"locality": "London",
+"postal_code": "NW9 5QY"
+},
+"sic_codes": [
+"62090"
+]
+},
 "coh:03036806": {
 "company_name": "SIX DEGREES TECHNOLOGY GROUP LIMITED",
 "company_number": "03036806",
@@ -240651,6 +240667,10 @@
 "registered_office": {},
 "sic_codes": []
 },
+"name:greater london archaeological advisory service glaas": {
+"looked_up": "2026-12-29",
+"not_found": true
+},
 "name:greater manchester business support": {
 "looked_up": "2026-12-02",
 "not_found": true
@@ -285154,6 +285174,22 @@
 },
 "sic_codes": [
 "62020"
+]
+},
+"name:technoworld": {
+"company_name": "TECHNOWORLD PLC",
+"company_number": "03036218",
+"company_status": "active",
+"date_of_creation": "1995-03-22",
+"looked_up": "2026-12-29",
+"registered_office": {
+"address_line_1": "Unit 4 Hurricane Trading Estate",
+"address_line_2": "Grahame Park Way, Colindale",
+"locality": "London",
+"postal_code": "NW9 5QY"
+},
+"sic_codes": [
+"62090"
 ]
 },
 "name:techsoft 02157123": {
