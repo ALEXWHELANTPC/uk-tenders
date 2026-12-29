@@ -59106,7 +59106,7 @@
 "company_number": "04179244",
 "company_status": "active",
 "date_of_creation": "2001-03-14",
-"looked_up": "2026-12-10",
+"looked_up": "2026-12-29",
 "registered_office": {
 "address_line_1": "Unit 10 Newby Road",
 "address_line_2": "Hazel Grove",
@@ -60475,6 +60475,27 @@
 },
 "sic_codes": [
 "62012"
+]
+},
+"coh:04261387": {
+"company_name": "SHARPSMART LIMITED",
+"company_number": "04261387",
+"company_status": "active",
+"date_of_creation": "2001-07-30",
+"looked_up": "2026-12-29",
+"registered_office": {
+"address_line_1": "Unit 1 Enterprise Point Enterprise City",
+"address_line_2": "Meadowfield Avenue",
+"country": "England",
+"locality": "Spennymoor",
+"postal_code": "DL16 6JF",
+"region": "Durham"
+},
+"sic_codes": [
+"38110",
+"38120",
+"38210",
+"38220"
 ]
 },
 "coh:04262609": {
@@ -66400,6 +66421,25 @@
 },
 "sic_codes": [
 "43991"
+]
+},
+"coh:04611436": {
+"company_name": "WESTWAYS VENDING LIMITED",
+"company_number": "04611436",
+"company_status": "active",
+"date_of_creation": "2002-12-06",
+"looked_up": "2026-12-29",
+"registered_office": {
+"address_line_1": "Railview Lofts",
+"address_line_2": "19 Commercial Road",
+"country": "England",
+"locality": "Eastbourne",
+"postal_code": "BN21 3XE",
+"region": "East Sussex"
+},
+"sic_codes": [
+"33190",
+"46190"
 ]
 },
 "coh:04616229": {
@@ -159812,6 +159852,22 @@
 "64209"
 ]
 },
+"coh:13373877": {
+"company_name": "FUTURE TALENT LEARNING LIMITED",
+"company_number": "13373877",
+"company_status": "active",
+"date_of_creation": "2021-05-04",
+"looked_up": "2026-12-29",
+"registered_office": {
+"address_line_1": "201 Haverstock Hill",
+"country": "United Kingdom",
+"locality": "London",
+"postal_code": "NW3 4QG"
+},
+"sic_codes": [
+"82990"
+]
+},
 "coh:13376171": {
 "company_name": "CD&R GALAXY UK OPCO LIMITED",
 "company_number": "13376171",
@@ -186839,6 +186895,21 @@
 "country": "Ireland",
 "locality": "Galway",
 "region": "H91 Pn59"
+},
+"sic_codes": []
+},
+"coh:FC030262": {
+"company_name": "POPPULO",
+"company_number": "FC030262",
+"company_status": "active",
+"date_of_creation": "2011-06-01",
+"looked_up": "2026-12-29",
+"registered_office": {
+"address_line_1": "Building 5100 Cork Airport Business Park",
+"address_line_2": "Kinsale Road",
+"country": "Ireland",
+"locality": "Cork",
+"region": "T12 Ye28"
 },
 "sic_codes": []
 },
@@ -216199,6 +216270,10 @@
 "86220"
 ]
 },
+"name:bestway national chemists t a well": {
+"looked_up": "2026-12-29",
+"not_found": true
+},
 "name:beta marine": {
 "company_name": "BETA MARINE LIMITED",
 "company_number": "02114058",
@@ -238641,6 +238716,22 @@
 "39000"
 ]
 },
+"name:future talent learning": {
+"company_name": "FUTURE TALENT LEARNING LIMITED",
+"company_number": "13373877",
+"company_status": "active",
+"date_of_creation": "2021-05-04",
+"looked_up": "2026-12-29",
+"registered_office": {
+"address_line_1": "201 Haverstock Hill",
+"country": "United Kingdom",
+"locality": "London",
+"postal_code": "NW3 4QG"
+},
+"sic_codes": [
+"82990"
+]
+},
 "name:fuuse": {
 "company_name": "FUUSE LIMITED",
 "company_number": "10189845",
@@ -254122,6 +254213,23 @@
 "looked_up": "2026-12-03",
 "not_found": true
 },
+"name:leep talent": {
+"company_name": "LEEP TALENT LIMITED",
+"company_number": "04179244",
+"company_status": "active",
+"date_of_creation": "2001-03-14",
+"looked_up": "2026-12-29",
+"registered_office": {
+"address_line_1": "Unit 10 Newby Road",
+"address_line_2": "Hazel Grove",
+"country": "England",
+"locality": "Stockport",
+"postal_code": "SK7 5DA"
+},
+"sic_codes": [
+"85590"
+]
+},
 "name:leese spaceflight project management": {
 "company_name": "LEESE SPACEFLIGHT PROJECT MANAGEMENT LTD",
 "company_number": "09680125",
@@ -264146,6 +264254,10 @@
 "looked_up": "2026-12-09",
 "not_found": true
 },
+"name:north bristol nhs trust": {
+"looked_up": "2026-12-29",
+"not_found": true
+},
 "name:north cumbria integrated care nhs foundation trust": {
 "looked_up": "2026-12-22",
 "not_found": true
@@ -266145,6 +266257,10 @@
 "sic_codes": [
 "73200"
 ]
+},
+"name:opportunity provider t a hit training": {
+"looked_up": "2026-12-29",
+"not_found": true
 },
 "name:optegra": {
 "company_name": "OPTEGRA UK LIMITED",
@@ -270198,6 +270314,21 @@
 "sic_codes": [
 "33120"
 ]
+},
+"name:poppulo": {
+"company_name": "POPPULO",
+"company_number": "FC030262",
+"company_status": "active",
+"date_of_creation": "2011-06-01",
+"looked_up": "2026-12-29",
+"registered_office": {
+"address_line_1": "Building 5100 Cork Airport Business Park",
+"address_line_2": "Kinsale Road",
+"country": "Ireland",
+"locality": "Cork",
+"region": "T12 Ye28"
+},
+"sic_codes": []
 },
 "name:portakabin": {
 "company_name": "PORTAKABIN LIMITED",
@@ -279354,6 +279485,10 @@
 },
 "name:sheffield hallam university": {
 "looked_up": "2026-12-03",
+"not_found": true
+},
+"name:sheffield late night pharmacy": {
+"looked_up": "2026-12-29",
 "not_found": true
 },
 "name:sheffield teaching hospital nhs foundation trust": {
@@ -289910,6 +290045,10 @@
 },
 "name:university of oxford": {
 "looked_up": "2026-11-23",
+"not_found": true
+},
+"name:university of oxford centre for genomic pathogen surveillance": {
+"looked_up": "2026-12-29",
 "not_found": true
 },
 "name:university of plymouth": {
