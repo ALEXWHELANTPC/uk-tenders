@@ -21673,6 +21673,22 @@
 "35220"
 ]
 },
+"coh:02006930": {
+"company_name": "FAREPORT TRAINING ORGANISATION LIMITED",
+"company_number": "02006930",
+"company_status": "active",
+"date_of_creation": "1986-04-04",
+"looked_up": "2026-12-29",
+"registered_office": {
+"address_line_1": "28a Westfield House Lower Bath Lane",
+"country": "England",
+"locality": "Fareham",
+"postal_code": "PO16 0DH"
+},
+"sic_codes": [
+"85320"
+]
+},
 "coh:02007156": {
 "company_name": "FTM MATERIALS HANDLING LIMITED",
 "company_number": "02007156",
@@ -55827,6 +55843,23 @@
 },
 "sic_codes": [
 "88990"
+]
+},
+"coh:04027264": {
+"company_name": "SOVEREIGN MEDICAL LIMITED",
+"company_number": "04027264",
+"company_status": "active",
+"date_of_creation": "2000-07-05",
+"looked_up": "2026-12-29",
+"registered_office": {
+"address_line_1": "Unit 16 M11 Business Link",
+"address_line_2": "Parsonage Lane",
+"locality": "Stansted",
+"postal_code": "CM24 8GF",
+"region": "Essex"
+},
+"sic_codes": [
+"47749"
 ]
 },
 "coh:04027419": {
@@ -213864,6 +213897,10 @@
 "96090"
 ]
 },
+"name:automation anywhere": {
+"looked_up": "2026-12-29",
+"not_found": true
+},
 "name:autoradz": {
 "company_name": "AUTORADZ LIMITED",
 "company_number": "NI604667",
@@ -215813,6 +215850,10 @@
 },
 "name:behavioural insights team": {
 "looked_up": "2026-11-23",
+"not_found": true
+},
+"name:beighton healthcare t a beighton pharmacy": {
+"looked_up": "2026-12-29",
 "not_found": true
 },
 "name:belfast skills development": {
@@ -235585,6 +235626,22 @@
 "name:fareham borough council": {
 "looked_up": "2026-12-08",
 "not_found": true
+},
+"name:fareport training organisation": {
+"company_name": "FAREPORT TRAINING ORGANISATION LIMITED",
+"company_number": "02006930",
+"company_status": "active",
+"date_of_creation": "1986-04-04",
+"looked_up": "2026-12-29",
+"registered_office": {
+"address_line_1": "28a Westfield House Lower Bath Lane",
+"country": "England",
+"locality": "Fareham",
+"postal_code": "PO16 0DH"
+},
+"sic_codes": [
+"85320"
+]
 },
 "name:farid hillend engineering": {
 "company_name": "FARID HILLEND ENGINEERING LIMITED",
@@ -276538,6 +276595,10 @@
 "looked_up": "2026-12-02",
 "not_found": true
 },
+"name:royal wolverhampton nhs trust": {
+"looked_up": "2026-12-29",
+"not_found": true
+},
 "name:rpj energy solutions": {
 "company_name": "RPJ ENERGY SOLUTIONS LTD",
 "company_number": "SC624663",
@@ -281304,6 +281365,23 @@
 },
 "sic_codes": [
 "47990"
+]
+},
+"name:sovereign medical": {
+"company_name": "SOVEREIGN MEDICAL LIMITED",
+"company_number": "04027264",
+"company_status": "active",
+"date_of_creation": "2000-07-05",
+"looked_up": "2026-12-29",
+"registered_office": {
+"address_line_1": "Unit 16 M11 Business Link",
+"address_line_2": "Parsonage Lane",
+"locality": "Stansted",
+"postal_code": "CM24 8GF",
+"region": "Essex"
+},
+"sic_codes": [
+"47749"
 ]
 },
 "name:sovereign three pty limted": {
