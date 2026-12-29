@@ -9136,6 +9136,23 @@
 "43320"
 ]
 },
+"coh:01006953": {
+"company_name": "PRESTIGE NURSING LIMITED",
+"company_number": "01006953",
+"company_status": "active",
+"date_of_creation": "1971-04-05",
+"looked_up": "2026-12-29",
+"registered_office": {
+"address_line_1": "Kirkgate",
+"address_line_2": "19-31 Church Street",
+"country": "England",
+"locality": "Epsom",
+"postal_code": "KT17 4PF"
+},
+"sic_codes": [
+"88100"
+]
+},
 "coh:01007475": {
 "company_name": "FERNO (UK) LIMITED",
 "company_number": "01007475",
@@ -24880,6 +24897,22 @@
 },
 "sic_codes": [
 "96090"
+]
+},
+"coh:02218655": {
+"company_name": "EAST ANGLIA CARE HOMES LIMITED",
+"company_number": "02218655",
+"company_status": "active",
+"date_of_creation": "1988-02-08",
+"looked_up": "2026-12-29",
+"registered_office": {
+"address_line_1": "Sutherlands 136 Norwich Road",
+"locality": "Wymondham",
+"postal_code": "NR18 0SY",
+"region": "Norfolk"
+},
+"sic_codes": [
+"87100"
 ]
 },
 "coh:02218900": {
@@ -53451,6 +53484,24 @@
 "74909"
 ]
 },
+"coh:03894564": {
+"company_name": "CARETECH COMMUNITY SERVICES (NO.2) LIMITED",
+"company_number": "03894564",
+"company_status": "active",
+"date_of_creation": "1999-12-15",
+"looked_up": "2026-12-29",
+"registered_office": {
+"address_line_1": "4th Floor, Parkview",
+"address_line_2": "82 Oxford Road",
+"country": "England",
+"locality": "Uxbridge",
+"postal_code": "UB8 1UX"
+},
+"sic_codes": [
+"86900",
+"87900"
+]
+},
 "coh:03895071": {
 "company_name": "FEREDAY POLLARD ARCHITECTS LIMITED",
 "company_number": "03895071",
@@ -58011,6 +58062,23 @@
 },
 "sic_codes": [
 "41201"
+]
+},
+"coh:04136284": {
+"company_name": "ONE SIX ONE LIMITED",
+"company_number": "04136284",
+"company_status": "active",
+"date_of_creation": "2001-01-05",
+"looked_up": "2026-12-29",
+"registered_office": {
+"address_line_1": "4th Floor, Parkview",
+"address_line_2": "82 Oxford Road",
+"country": "England",
+"locality": "Uxbridge",
+"postal_code": "UB8 1UX"
+},
+"sic_codes": [
+"87900"
 ]
 },
 "coh:04136381": {
@@ -63264,6 +63332,23 @@
 "sic_codes": [
 "62090",
 "63110"
+]
+},
+"coh:04419473": {
+"company_name": "LUCID SUPPORT SERVICES LIMITED",
+"company_number": "04419473",
+"company_status": "active",
+"date_of_creation": "2002-04-17",
+"looked_up": "2026-12-29",
+"registered_office": {
+"address_line_1": "8 Clarendon Drive",
+"address_line_2": "Wymbush",
+"country": "England",
+"locality": "Milton Keynes",
+"postal_code": "MK8 8ED"
+},
+"sic_codes": [
+"82990"
 ]
 },
 "coh:04419878": {
@@ -93445,6 +93530,23 @@
 "70229"
 ]
 },
+"coh:06828106": {
+"company_name": "LAVENDER MEDICAL LIMITED",
+"company_number": "06828106",
+"company_status": "active",
+"date_of_creation": "2009-02-24",
+"looked_up": "2026-12-29",
+"registered_office": {
+"address_line_1": "646 Blackhorse Road",
+"country": "United Kingdom",
+"locality": "Letchworth Garden City",
+"postal_code": "SG6 1HD",
+"region": "Hertfordshire"
+},
+"sic_codes": [
+"86900"
+]
+},
 "coh:06830503": {
 "company_name": "COMMUNITY LAW SERVICE (NORTHAMPTON AND COUNTY)",
 "company_number": "06830503",
@@ -101683,6 +101785,23 @@
 "78109"
 ]
 },
+"coh:07458926": {
+"company_name": "NAVIGO HEALTH AND SOCIAL CARE CIC",
+"company_number": "07458926",
+"company_status": "active",
+"date_of_creation": "2010-12-02",
+"looked_up": "2026-12-29",
+"registered_office": {
+"address_line_1": "Navigo House",
+"address_line_2": "3-7 Brighowgate",
+"locality": "Grimsby",
+"postal_code": "DN32 0QE",
+"region": "North East Lincolnshire"
+},
+"sic_codes": [
+"86900"
+]
+},
 "coh:07459914": {
 "company_name": "NATURAL WASTE WATER SOLUTIONS LTD",
 "company_number": "07459914",
@@ -108957,6 +109076,24 @@
 "25110",
 "25990",
 "33150"
+]
+},
+"coh:08053050": {
+"company_name": "GENTLE FOLK COMMUNITY CARE LTD",
+"company_number": "08053050",
+"company_status": "active",
+"date_of_creation": "2012-05-01",
+"looked_up": "2026-12-29",
+"registered_office": {
+"address_line_1": "Unit 7 The Appleyard Kenninghall Road",
+"address_line_2": "Banham",
+"locality": "Norwich",
+"postal_code": "NR16 2HE",
+"region": "Norfolk"
+},
+"sic_codes": [
+"78200",
+"87900"
 ]
 },
 "coh:08053283": {
@@ -136997,6 +137134,23 @@
 "looked_up": "2026-11-30",
 "not_found": true
 },
+"coh:10793133": {
+"company_name": "I CARE SERVICE NORFOLK LTD",
+"company_number": "10793133",
+"company_status": "active",
+"date_of_creation": "2017-05-30",
+"looked_up": "2026-12-29",
+"registered_office": {
+"address_line_1": "I Care Service Norfolk Ltd",
+"address_line_2": "Greens Road",
+"country": "England",
+"locality": "Dereham",
+"postal_code": "NR20 3TG"
+},
+"sic_codes": [
+"88100"
+]
+},
 "coh:10796473": {
 "company_name": "ORIEL LODGE LIMITED",
 "company_number": "10796473",
@@ -137317,7 +137471,7 @@
 "company_number": "10831970",
 "company_status": "active",
 "date_of_creation": "2017-06-22",
-"looked_up": "2026-12-03",
+"looked_up": "2026-12-29",
 "registered_office": {
 "address_line_1": "Adam House",
 "address_line_2": "7-10 Adam Street",
@@ -149322,6 +149476,23 @@
 "43910"
 ]
 },
+"coh:12090480": {
+"company_name": "DARTER LTD",
+"company_number": "12090480",
+"company_status": "active",
+"date_of_creation": "2019-07-08",
+"looked_up": "2026-12-29",
+"registered_office": {
+"address_line_1": "86-90 Paul Street",
+"country": "England",
+"locality": "London",
+"postal_code": "EC2A 4NE",
+"region": "Greater London"
+},
+"sic_codes": [
+"70229"
+]
+},
 "coh:12091495": {
 "company_name": "HULL TRAVEL SERVICES LIMITED",
 "company_number": "12091495",
@@ -152237,6 +152408,23 @@
 "85600",
 "88910",
 "88990"
+]
+},
+"coh:12401524": {
+"company_name": "PRIORY CC75 LIMITED",
+"company_number": "12401524",
+"company_status": "active",
+"date_of_creation": "2020-01-14",
+"looked_up": "2026-12-29",
+"registered_office": {
+"address_line_1": "Link Spaces, Botanica Ditton Park",
+"address_line_2": "Riding Court Road",
+"country": "England",
+"locality": "Slough",
+"postal_code": "SL3 9LL"
+},
+"sic_codes": [
+"87900"
 ]
 },
 "coh:12401744": {
@@ -164693,6 +164881,23 @@
 "70229"
 ]
 },
+"coh:14113286": {
+"company_name": "MASTER CARE LTD",
+"company_number": "14113286",
+"company_status": "active",
+"date_of_creation": "2022-05-17",
+"looked_up": "2026-12-29",
+"registered_office": {
+"address_line_1": "Oak Lodge 129 School Lane",
+"address_line_2": "Little Melton",
+"country": "England",
+"locality": "Norwich",
+"postal_code": "NR9 3LB"
+},
+"sic_codes": [
+"78200"
+]
+},
 "coh:14114560": {
 "company_name": "RISKFLAG LTD",
 "company_number": "14114560",
@@ -167381,6 +167586,24 @@
 "71122"
 ]
 },
+"coh:14465288": {
+"company_name": "EVERYDAY LIVING HEALTHCARE LTD",
+"company_number": "14465288",
+"company_status": "active",
+"date_of_creation": "2022-11-07",
+"looked_up": "2026-12-29",
+"registered_office": {
+"address_line_1": "Breckland Business Centre",
+"address_line_2": "St. Withburga Lane",
+"country": "England",
+"locality": "Dereham",
+"postal_code": "NR19 1FD",
+"region": "Norfolk"
+},
+"sic_codes": [
+"86900"
+]
+},
 "coh:14470410": {
 "company_name": "IGUANA LTD",
 "company_number": "14470410",
@@ -168059,6 +168282,24 @@
 },
 "sic_codes": [
 "41202"
+]
+},
+"coh:14538410": {
+"company_name": "LOVED ONES HOME CARE LTD",
+"company_number": "14538410",
+"company_status": "active",
+"date_of_creation": "2022-12-13",
+"looked_up": "2026-12-29",
+"registered_office": {
+"address_line_1": "Beacon Innovation Centre Beacon Innovation Centre",
+"address_line_2": "Camelot Road",
+"country": "England",
+"locality": "Great Yarmouth",
+"postal_code": "NR31 7RA",
+"region": "Norfolk"
+},
+"sic_codes": [
+"88100"
 ]
 },
 "coh:14538491": {
@@ -196439,6 +196680,23 @@
 "46900"
 ]
 },
+"coh:SC139237": {
+"company_name": "GREEN CROSS TRAINING LIMITED",
+"company_number": "SC139237",
+"company_status": "active",
+"date_of_creation": "1992-07-08",
+"looked_up": "2026-12-29",
+"registered_office": {
+"address_line_1": "Clyde Offices 48 West George Street",
+"address_line_2": "2nd Floor",
+"country": "Scotland",
+"locality": "Glasgow",
+"postal_code": "G2 1BP"
+},
+"sic_codes": [
+"82990"
+]
+},
 "coh:SC139906": {
 "company_name": "FWB EXECUTIVE SEARCH LIMITED",
 "company_number": "SC139906",
@@ -216992,6 +217250,10 @@
 "20110"
 ]
 },
+"name:boc quick quotes": {
+"looked_up": "2026-12-29",
+"not_found": true
+},
 "name:bodhi design": {
 "company_name": "BODHI DESIGN LTD",
 "company_number": "11556983",
@@ -230764,6 +231026,22 @@
 "sic_codes": [
 "62090",
 "63120"
+]
+},
+"name:east anglia care homes": {
+"company_name": "EAST ANGLIA CARE HOMES LIMITED",
+"company_number": "02218655",
+"company_status": "active",
+"date_of_creation": "1988-02-08",
+"looked_up": "2026-12-29",
+"registered_office": {
+"address_line_1": "Sutherlands 136 Norwich Road",
+"locality": "Wymondham",
+"postal_code": "NR18 0SY",
+"region": "Norfolk"
+},
+"sic_codes": [
+"87100"
 ]
 },
 "name:east architecture landscape urban design": {
@@ -253513,6 +253791,23 @@
 "looked_up": "2026-12-07",
 "not_found": true
 },
+"name:lavender medical": {
+"company_name": "LAVENDER MEDICAL LIMITED",
+"company_number": "06828106",
+"company_status": "active",
+"date_of_creation": "2009-02-24",
+"looked_up": "2026-12-29",
+"registered_office": {
+"address_line_1": "646 Blackhorse Road",
+"country": "United Kingdom",
+"locality": "Letchworth Garden City",
+"postal_code": "SG6 1HD",
+"region": "Hertfordshire"
+},
+"sic_codes": [
+"86900"
+]
+},
 "name:lawray": {
 "company_name": "LAWRAY LIMITED",
 "company_number": "02724178",
@@ -263697,6 +263992,10 @@
 },
 "name:norfolk and norwich university hospitals foundation trust": {
 "looked_up": "2026-12-08",
+"not_found": true
+},
+"name:norfolk and norwich university hospitals nhs foundation trust": {
+"looked_up": "2026-12-29",
 "not_found": true
 },
 "name:norman rourke pryme": {
@@ -275209,6 +275508,24 @@
 "85600",
 "87900",
 "88990"
+]
+},
+"name:risk ledger": {
+"company_name": "RISK LEDGER LTD.",
+"company_number": "10831970",
+"company_status": "active",
+"date_of_creation": "2017-06-22",
+"looked_up": "2026-12-29",
+"registered_office": {
+"address_line_1": "Adam House",
+"address_line_2": "7-10 Adam Street",
+"country": "United Kingdom",
+"locality": "London",
+"postal_code": "WC2N 6AA"
+},
+"sic_codes": [
+"62020",
+"62090"
 ]
 },
 "name:risk management partners": {
