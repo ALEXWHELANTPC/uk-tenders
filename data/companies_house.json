@@ -74161,6 +74161,25 @@
 "71111"
 ]
 },
+"coh:05145094": {
+"company_name": "ALERTACALL LIMITED",
+"company_number": "05145094",
+"company_status": "active",
+"date_of_creation": "2004-06-03",
+"looked_up": "2026-12-30",
+"registered_office": {
+"address_line_1": "Beezon Annexe",
+"address_line_2": "Beezon Road",
+"country": "England",
+"locality": "Kendal",
+"postal_code": "LA9 6EL",
+"region": "Cumbria"
+},
+"sic_codes": [
+"62012",
+"86900"
+]
+},
 "coh:05146668": {
 "company_name": "NAVILLUS PRINT GIFTS LIMITED",
 "company_number": "05146668",
@@ -109092,6 +109111,24 @@
 },
 "sic_codes": [
 "42120"
+]
+},
+"coh:08040350": {
+"company_name": "VANTAGE BUILDING SAFETY LTD",
+"company_number": "08040350",
+"company_status": "active",
+"date_of_creation": "2012-04-23",
+"looked_up": "2026-12-30",
+"registered_office": {
+"address_line_1": "Vantage Point 35a Yew Tree Courtyard",
+"address_line_2": "Framlingham Road",
+"country": "England",
+"locality": "Earl Soham",
+"postal_code": "IP13 7SG",
+"region": "Suffolk"
+},
+"sic_codes": [
+"74909"
 ]
 },
 "coh:08042784": {
