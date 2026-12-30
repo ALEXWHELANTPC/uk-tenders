@@ -1480,6 +1480,24 @@
 "49319"
 ]
 },
+"coh:00217803": {
+"company_name": "HONEYWELL CONTROL SYSTEMS LIMITED",
+"company_number": "00217803",
+"company_status": "active",
+"date_of_creation": "1926-11-27",
+"looked_up": "2026-12-30",
+"registered_office": {
+"address_line_1": "Honeywell House",
+"address_line_2": "Skimped Hill Lane",
+"locality": "Bracknell",
+"postal_code": "RG12 1EB",
+"region": "Berks"
+},
+"sic_codes": [
+"82990",
+"96090"
+]
+},
 "coh:00218019": {
 "company_name": "IMPERIAL CHEMICAL INDUSTRIES LIMITED",
 "company_number": "00218019",
