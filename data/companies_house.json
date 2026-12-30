@@ -40613,6 +40613,24 @@
 "74909"
 ]
 },
+"coh:03129950": {
+"company_name": "ECLIPSE GROUP SOLUTIONS LTD",
+"company_number": "03129950",
+"company_status": "active",
+"date_of_creation": "1995-11-23",
+"looked_up": "2026-12-30",
+"registered_office": {
+"address_line_1": "The Cedars",
+"address_line_2": "Church Road",
+"country": "England",
+"locality": "Ashford",
+"postal_code": "TN23 1RQ",
+"region": "Kent"
+},
+"sic_codes": [
+"62090"
+]
+},
 "coh:03130070": {
 "company_name": "PARITY COMPUTERS LIMITED",
 "company_number": "03130070",
@@ -55151,6 +55169,23 @@
 "90010"
 ]
 },
+"coh:03982955": {
+"company_name": "PPL TRAINING LTD",
+"company_number": "03982955",
+"company_status": "active",
+"date_of_creation": "2000-04-28",
+"looked_up": "2026-12-30",
+"registered_office": {
+"address_line_1": "6 Opus Avenue",
+"address_line_2": "Nether Poppleton",
+"locality": "York",
+"postal_code": "YO26 6BL",
+"region": "North Yorkshire"
+},
+"sic_codes": [
+"85590"
+]
+},
 "coh:03984404": {
 "company_name": "KALLIDUS LIMITED",
 "company_number": "03984404",
@@ -63971,7 +64006,7 @@
 "company_number": "04450760",
 "company_status": "active",
 "date_of_creation": "2002-05-29",
-"looked_up": "2026-11-23",
+"looked_up": "2026-12-30",
 "registered_office": {
 "address_line_1": "107 Cheapside",
 "country": "England",
@@ -83822,6 +83857,23 @@
 },
 "sic_codes": [
 "53202"
+]
+},
+"coh:05969256": {
+"company_name": "UNIVERSITY OF WINCHESTER",
+"company_number": "05969256",
+"company_status": "active",
+"date_of_creation": "2006-10-17",
+"looked_up": "2026-12-30",
+"registered_office": {
+"address_line_1": "Sparkford Road",
+"address_line_2": "Winchester",
+"locality": "Hampshire",
+"postal_code": "SO22 4NR"
+},
+"sic_codes": [
+"85421",
+"85422"
 ]
 },
 "coh:05972360": {
@@ -123422,6 +123474,22 @@
 "74300"
 ]
 },
+"coh:09341619": {
+"company_name": "EVILLE & JONES (COMMERCIAL SERVICES) LIMITED",
+"company_number": "09341619",
+"company_status": "active",
+"date_of_creation": "2014-12-04",
+"looked_up": "2026-12-30",
+"registered_office": {
+"address_line_1": "Century House 1275 Century Way",
+"address_line_2": "Thorpe Park",
+"locality": "Leeds",
+"postal_code": "LS15 8ZB"
+},
+"sic_codes": [
+"75000"
+]
+},
 "coh:09343149": {
 "company_name": "HIGH-LOW ROPES COURSE CONSULTING LTD",
 "company_number": "09343149",
@@ -149620,6 +149688,27 @@
 "88100"
 ]
 },
+"coh:12074347": {
+"company_name": "E TRACK LTD",
+"company_number": "12074347",
+"company_status": "active",
+"date_of_creation": "2019-06-28",
+"looked_up": "2026-12-30",
+"registered_office": {
+"address_line_1": "Suite 2 Corner Oak",
+"address_line_2": "1 Homer Road",
+"country": "England",
+"locality": "Solihull",
+"postal_code": "B91 3QG",
+"region": "West Midlands"
+},
+"sic_codes": [
+"26200",
+"46510",
+"62012",
+"62030"
+]
+},
 "coh:12075211": {
 "company_name": "SMARTER TECHNOLOGIES GROUP LIMITED",
 "company_number": "12075211",
@@ -167745,6 +167834,23 @@
 "88910"
 ]
 },
+"coh:14450482": {
+"company_name": "LEADER CONSTRUCTION LTD",
+"company_number": "14450482",
+"company_status": "dissolved",
+"date_of_creation": "2022-10-28",
+"looked_up": "2026-12-30",
+"registered_office": {
+"address_line_1": "9 Foxgrove Avenue",
+"country": "England",
+"locality": "Northampton",
+"postal_code": "NN2 8HG"
+},
+"sic_codes": [
+"41201",
+"41202"
+]
+},
 "coh:14451469": {
 "company_name": "PERSONAL TOUCH HEALTHCARE LIMITED",
 "company_number": "14451469",
@@ -170871,6 +170977,23 @@
 "31020"
 ]
 },
+"coh:14845840": {
+"company_name": "LP SD FORTY FOUR LIMITED",
+"company_number": "14845840",
+"company_status": "active",
+"date_of_creation": "2023-05-04",
+"looked_up": "2026-12-30",
+"registered_office": {
+"address_line_1": "Unit 18 Neills Road",
+"address_line_2": "Bold",
+"country": "England",
+"locality": "St. Helens",
+"postal_code": "WA9 4TU"
+},
+"sic_codes": [
+"47730"
+]
+},
 "coh:14846193": {
 "company_name": "MECHANICAL ELECTRICAL CIVILS UTILITIES LTD",
 "company_number": "14846193",
@@ -172486,7 +172609,7 @@
 "company_number": "15059273",
 "company_status": "active",
 "date_of_creation": "2023-08-09",
-"looked_up": "2026-12-16",
+"looked_up": "2026-12-30",
 "registered_office": {
 "address_line_1": "The Oast",
 "address_line_2": "62 Bell Road",
@@ -206000,6 +206123,23 @@
 "81100"
 ]
 },
+"coh:SC890656": {
+"company_name": "STELLAN ADVISORY LTD",
+"company_number": "SC890656",
+"company_status": "active",
+"date_of_creation": "2026-05-22",
+"looked_up": "2026-12-30",
+"registered_office": {
+"address_line_1": "5 South Charlotte Street",
+"country": "Scotland",
+"locality": "Edinburgh",
+"postal_code": "EH2 4AN"
+},
+"sic_codes": [
+"70229",
+"71122"
+]
+},
 "coh:SC897028": {
 "company_name": "BORDERS DESIGN LTD",
 "company_number": "SC897028",
@@ -208739,6 +208879,22 @@
 },
 "sic_codes": [
 "43390"
+]
+},
+"name:adelante software": {
+"company_name": "ADELANTE SOFTWARE LTD",
+"company_number": "04450760",
+"company_status": "active",
+"date_of_creation": "2002-05-29",
+"looked_up": "2026-12-30",
+"registered_office": {
+"address_line_1": "107 Cheapside",
+"country": "England",
+"locality": "London",
+"postal_code": "EC2V 6DN"
+},
+"sic_codes": [
+"62090"
 ]
 },
 "name:aderans t a trendco": {
@@ -214732,6 +214888,10 @@
 },
 "name:b g sports international 03104369 t a samba sports": {
 "looked_up": "2026-12-01",
+"not_found": true
+},
+"name:b m pallets t a brian martin pallets": {
+"looked_up": "2026-12-30",
 "not_found": true
 },
 "name:b medical systems s a r l": {
@@ -231227,6 +231387,27 @@
 "33120"
 ]
 },
+"name:e track": {
+"company_name": "E TRACK LTD",
+"company_number": "12074347",
+"company_status": "active",
+"date_of_creation": "2019-06-28",
+"looked_up": "2026-12-30",
+"registered_office": {
+"address_line_1": "Suite 2 Corner Oak",
+"address_line_2": "1 Homer Road",
+"country": "England",
+"locality": "Solihull",
+"postal_code": "B91 3QG",
+"region": "West Midlands"
+},
+"sic_codes": [
+"26200",
+"46510",
+"62012",
+"62030"
+]
+},
 "name:e tts": {
 "company_name": "E-TTS LTD",
 "company_number": "16463394",
@@ -235050,6 +235231,22 @@
 "name:evident scientific": {
 "looked_up": "2026-12-24",
 "not_found": true
+},
+"name:eville jones commercial services": {
+"company_name": "EVILLE & JONES (COMMERCIAL SERVICES) LIMITED",
+"company_number": "09341619",
+"company_status": "active",
+"date_of_creation": "2014-12-04",
+"looked_up": "2026-12-30",
+"registered_office": {
+"address_line_1": "Century House 1275 Century Way",
+"address_line_2": "Thorpe Park",
+"locality": "Leeds",
+"postal_code": "LS15 8ZB"
+},
+"sic_codes": [
+"75000"
+]
 },
 "name:evolutio care innovations": {
 "company_name": "EVOLUTIO CARE INNOVATIONS LIMITED",
@@ -253729,6 +253926,27 @@
 "looked_up": "2026-12-14",
 "not_found": true
 },
+"name:lakem care": {
+"company_name": "LAKEM CARE LTD",
+"company_number": "15059273",
+"company_status": "active",
+"date_of_creation": "2023-08-09",
+"looked_up": "2026-12-30",
+"registered_office": {
+"address_line_1": "The Oast",
+"address_line_2": "62 Bell Road",
+"country": "England",
+"locality": "Sittingbourne",
+"postal_code": "ME10 4HE",
+"region": "Kent"
+},
+"sic_codes": [
+"78200",
+"81210",
+"88100",
+"88990"
+]
+},
 "name:lakeside coaches": {
 "company_name": "LAKESIDE COACHES LIMITED",
 "company_number": "04370527",
@@ -254313,6 +254531,23 @@
 },
 "sic_codes": [
 "18129"
+]
+},
+"name:leader construction": {
+"company_name": "LEADER CONSTRUCTION LTD",
+"company_number": "14450482",
+"company_status": "dissolved",
+"date_of_creation": "2022-10-28",
+"looked_up": "2026-12-30",
+"registered_office": {
+"address_line_1": "9 Foxgrove Avenue",
+"country": "England",
+"locality": "Northampton",
+"postal_code": "NN2 8HG"
+},
+"sic_codes": [
+"41201",
+"41202"
 ]
 },
 "name:lean supper club": {
@@ -256186,6 +256421,23 @@
 },
 "sic_codes": [
 "49320"
+]
+},
+"name:lp sd forty four": {
+"company_name": "LP SD FORTY FOUR LIMITED",
+"company_number": "14845840",
+"company_status": "active",
+"date_of_creation": "2023-05-04",
+"looked_up": "2026-12-30",
+"registered_office": {
+"address_line_1": "Unit 18 Neills Road",
+"address_line_2": "Bold",
+"country": "England",
+"locality": "St. Helens",
+"postal_code": "WA9 4TU"
+},
+"sic_codes": [
+"47730"
 ]
 },
 "name:lrg": {
@@ -271050,6 +271302,10 @@
 "45200"
 ]
 },
+"name:premier cars bedford": {
+"looked_up": "2026-12-30",
+"not_found": true
+},
 "name:premier electrical ipswich": {
 "company_name": "PREMIER ELECTRICAL (IPSWICH) LIMITED",
 "company_number": "06783767",
@@ -282337,6 +282593,10 @@
 "78200"
 ]
 },
+"name:spencer house care home": {
+"looked_up": "2026-12-30",
+"not_found": true
+},
 "name:spencer quantum": {
 "company_name": "SPENCER QUANTUM LIMITED",
 "company_number": "02928764",
@@ -283379,6 +283639,23 @@
 },
 "sic_codes": [
 "74909"
+]
+},
+"name:stellan advisory": {
+"company_name": "STELLAN ADVISORY LTD",
+"company_number": "SC890656",
+"company_status": "active",
+"date_of_creation": "2026-05-22",
+"looked_up": "2026-12-30",
+"registered_office": {
+"address_line_1": "5 South Charlotte Street",
+"country": "Scotland",
+"locality": "Edinburgh",
+"postal_code": "EH2 4AN"
+},
+"sic_codes": [
+"70229",
+"71122"
 ]
 },
 "name:stellantis": {
@@ -290425,6 +290702,23 @@
 "name:university of west of england bristol": {
 "looked_up": "2026-11-25",
 "not_found": true
+},
+"name:university of winchester": {
+"company_name": "UNIVERSITY OF WINCHESTER",
+"company_number": "05969256",
+"company_status": "active",
+"date_of_creation": "2006-10-17",
+"looked_up": "2026-12-30",
+"registered_office": {
+"address_line_1": "Sparkford Road",
+"address_line_2": "Winchester",
+"locality": "Hampshire",
+"postal_code": "SO22 4NR"
+},
+"sic_codes": [
+"85421",
+"85422"
+]
 },
 "name:university of wolverhampton": {
 "looked_up": "2026-11-23",
