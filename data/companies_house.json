@@ -26363,6 +26363,25 @@
 "43910"
 ]
 },
+"coh:02316298": {
+"company_name": "SOLENT UNIVERSITY LIMITED",
+"company_number": "02316298",
+"company_status": "active",
+"date_of_creation": "1988-11-11",
+"looked_up": "2026-12-30",
+"registered_office": {
+"address_line_1": "Solent University",
+"address_line_2": "East Park Terrace",
+"country": "England",
+"locality": "Southampton",
+"postal_code": "SO14 0YN"
+},
+"sic_codes": [
+"85410",
+"85421",
+"85422"
+]
+},
 "coh:02316623": {
 "company_name": "AMALGAMATED LIFTS LIMITED",
 "company_number": "02316623",
@@ -40763,6 +40782,23 @@
 },
 "sic_codes": [
 "43210"
+]
+},
+"coh:03137456": {
+"company_name": "THE BULLEN HEALTHCARE GROUP LIMITED",
+"company_number": "03137456",
+"company_status": "active",
+"date_of_creation": "1995-12-13",
+"looked_up": "2026-12-30",
+"registered_office": {
+"address_line_1": "Units 17-20 Harrington Road",
+"address_line_2": "Brunswick Business Park",
+"country": "England",
+"locality": "Liverpool",
+"postal_code": "L3 4BH"
+},
+"sic_codes": [
+"47710"
 ]
 },
 "coh:03140068": {
@@ -162501,6 +162537,24 @@
 "70229"
 ]
 },
+"coh:13735592": {
+"company_name": "JAUNTY HEALTHCARE LIMITED",
+"company_number": "13735592",
+"company_status": "active",
+"date_of_creation": "2021-11-10",
+"looked_up": "2026-12-30",
+"registered_office": {
+"address_line_1": "Jaunty Springs Health Centre",
+"address_line_2": "53 Jaunty Way",
+"country": "England",
+"locality": "Sheffield",
+"postal_code": "S12 3DZ",
+"region": "South Yorkshire"
+},
+"sic_codes": [
+"47730"
+]
+},
 "coh:13737434": {
 "company_name": "NEWTRALITY LTD",
 "company_number": "13737434",
@@ -244267,6 +244321,10 @@
 "41202"
 ]
 },
+"name:helios pharma t a high green pharmacy": {
+"looked_up": "2026-12-30",
+"not_found": true
+},
 "name:helix innovation partnerships": {
 "company_name": "HELIX INNOVATION PARTNERSHIPS LIMITED",
 "company_number": "NI048988",
@@ -250080,6 +250138,24 @@
 "name:janice pounds music consultant": {
 "looked_up": "2026-11-23",
 "not_found": true
+},
+"name:jaunty healthcare": {
+"company_name": "JAUNTY HEALTHCARE LIMITED",
+"company_number": "13735592",
+"company_status": "active",
+"date_of_creation": "2021-11-10",
+"looked_up": "2026-12-30",
+"registered_office": {
+"address_line_1": "Jaunty Springs Health Centre",
+"address_line_2": "53 Jaunty Way",
+"country": "England",
+"locality": "Sheffield",
+"postal_code": "S12 3DZ",
+"region": "South Yorkshire"
+},
+"sic_codes": [
+"47730"
+]
 },
 "name:javelo health": {
 "company_name": "JAVELO HEALTH LIMITED",
@@ -281166,6 +281242,25 @@
 "name:solace womens aid": {
 "looked_up": "2026-11-23",
 "not_found": true
+},
+"name:solent university": {
+"company_name": "SOLENT UNIVERSITY LIMITED",
+"company_number": "02316298",
+"company_status": "active",
+"date_of_creation": "1988-11-11",
+"looked_up": "2026-12-30",
+"registered_office": {
+"address_line_1": "Solent University",
+"address_line_2": "East Park Terrace",
+"country": "England",
+"locality": "Southampton",
+"postal_code": "SO14 0YN"
+},
+"sic_codes": [
+"85410",
+"85421",
+"85422"
+]
 },
 "name:solid as a lock": {
 "company_name": "SOLID AS A LOCK LTD",
