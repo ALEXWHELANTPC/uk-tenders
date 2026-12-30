@@ -35921,6 +35921,22 @@
 "46900"
 ]
 },
+"coh:02869220": {
+"company_name": "CHURCH HOUSE CONFERENCE CENTRE LIMITED",
+"company_number": "02869220",
+"company_status": "active",
+"date_of_creation": "1993-11-04",
+"looked_up": "2026-12-30",
+"registered_office": {
+"address_line_1": "Church House",
+"address_line_2": "27 Great Smith Street",
+"locality": "London",
+"postal_code": "SW1P 3AZ"
+},
+"sic_codes": [
+"82302"
+]
+},
 "coh:02870220": {
 "company_name": "DEFAQTO LTD",
 "company_number": "02870220",
@@ -57407,6 +57423,23 @@
 "47599"
 ]
 },
+"coh:04094290": {
+"company_name": "SOUTHERN ELECTRIC POWER DISTRIBUTION PLC",
+"company_number": "04094290",
+"company_status": "active",
+"date_of_creation": "2000-10-23",
+"looked_up": "2026-12-30",
+"registered_office": {
+"address_line_1": "No.1 Forbury Place",
+"address_line_2": "43 Forbury Road",
+"country": "United Kingdom",
+"locality": "Reading",
+"postal_code": "RG1 3JH"
+},
+"sic_codes": [
+"35130"
+]
+},
 "coh:04094597": {
 "company_name": "SIMPLY THANK YOU LIMITED",
 "company_number": "04094597",
@@ -71584,6 +71617,23 @@
 "33170"
 ]
 },
+"coh:04930122": {
+"company_name": "DICTATE IT LIMITED",
+"company_number": "04930122",
+"company_status": "active",
+"date_of_creation": "2003-10-13",
+"looked_up": "2026-12-30",
+"registered_office": {
+"address_line_1": "Eastcastle House",
+"address_line_2": "27/28 Eastcastle Street",
+"country": "England",
+"locality": "London",
+"postal_code": "W1W 8DH"
+},
+"sic_codes": [
+"82990"
+]
+},
 "coh:04931031": {
 "company_name": "ADVANCE HE",
 "company_number": "04931031",
@@ -77893,6 +77943,24 @@
 },
 "sic_codes": [
 "81300"
+]
+},
+"coh:05407546": {
+"company_name": "RESUSCITATION CONSULTANCY MEDICAL SERVICES LIMITED",
+"company_number": "05407546",
+"company_status": "active",
+"date_of_creation": "2005-03-30",
+"looked_up": "2026-12-30",
+"registered_office": {
+"address_line_1": "Mechanics House 12 Chester Road",
+"address_line_2": "Pentre",
+"country": "Wales",
+"locality": "Deeside",
+"postal_code": "CH5 2AA",
+"region": "Flintshire"
+},
+"sic_codes": [
+"86210"
 ]
 },
 "coh:05407854": {
@@ -90474,6 +90542,23 @@
 },
 "sic_codes": [
 "33190"
+]
+},
+"coh:06537039": {
+"company_name": "POLARIS CHILDREN'S SERVICES LIMITED",
+"company_number": "06537039",
+"company_status": "active",
+"date_of_creation": "2008-03-18",
+"looked_up": "2026-12-30",
+"registered_office": {
+"address_line_1": "Malvern View Saxon Business Park, Hanbury Road",
+"address_line_2": "Stoke Prior",
+"locality": "Bromsgrove",
+"postal_code": "B60 4AD",
+"region": "Worcestershire"
+},
+"sic_codes": [
+"88990"
 ]
 },
 "coh:06537532": {
@@ -106985,6 +107070,26 @@
 "sic_codes": [
 "41201",
 "41202"
+]
+},
+"coh:07818176": {
+"company_name": "CLEO SYSTEMS 24 LTD",
+"company_number": "07818176",
+"company_status": "active",
+"date_of_creation": "2011-10-20",
+"looked_up": "2026-12-30",
+"registered_office": {
+"address_line_1": "Kingston House The Long Barrow",
+"address_line_2": "Orbital Park",
+"locality": "Ashford",
+"postal_code": "TN24 0GP",
+"region": "Kent"
+},
+"sic_codes": [
+"62012",
+"62020",
+"62090",
+"70229"
 ]
 },
 "coh:07818765": {
@@ -131412,6 +131517,23 @@
 },
 "sic_codes": [
 "41202"
+]
+},
+"coh:10080864": {
+"company_name": "CADENT GAS LIMITED",
+"company_number": "10080864",
+"company_status": "active",
+"date_of_creation": "2016-03-23",
+"looked_up": "2026-12-30",
+"registered_office": {
+"address_line_1": "Cadent, Pilot Way",
+"address_line_2": "Ansty",
+"country": "England",
+"locality": "Coventry",
+"postal_code": "CV7 9JU"
+},
+"sic_codes": [
+"35220"
 ]
 },
 "coh:10083858": {
@@ -194226,6 +194348,20 @@
 },
 "sic_codes": []
 },
+"coh:OC380974": {
+"company_name": "PLUS US WORKFORCE SERVICES LLP",
+"company_number": "OC380974",
+"company_status": "active",
+"date_of_creation": "2012-12-12",
+"looked_up": "2026-12-30",
+"registered_office": {
+"address_line_1": "320 Firecrest Court Centre Park",
+"country": "England",
+"locality": "Warrington",
+"postal_code": "WA1 1RG"
+},
+"sic_codes": []
+},
 "coh:OC382742": {
 "company_name": "GOODRICH CONSULTING LLP",
 "company_number": "OC382742",
@@ -194337,6 +194473,19 @@
 "locality": "Ashford",
 "postal_code": "TN23 1FB",
 "region": "Kent"
+},
+"sic_codes": []
+},
+"coh:OC391030": {
+"company_name": "SHEPPARD ROBSON ARCHITECTS LLP",
+"company_number": "OC391030",
+"company_status": "active",
+"date_of_creation": "2014-02-10",
+"looked_up": "2026-12-30",
+"registered_office": {
+"address_line_1": "77 Parkway",
+"locality": "London",
+"postal_code": "NW1 7PU"
 },
 "sic_codes": []
 },
