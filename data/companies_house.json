@@ -77580,6 +77580,24 @@
 "49390"
 ]
 },
+"coh:05402628": {
+"company_name": "HUTCHEON CONSTRUCTION LIMITED",
+"company_number": "05402628",
+"company_status": "active",
+"date_of_creation": "2005-03-23",
+"looked_up": "2026-12-30",
+"registered_office": {
+"address_line_1": "Mechanics House 12 Chester Road",
+"address_line_2": "Pentre",
+"country": "Wales",
+"locality": "Deeside",
+"postal_code": "CH5 2AA",
+"region": "Flintshire"
+},
+"sic_codes": [
+"43390"
+]
+},
 "coh:05403319": {
 "company_name": "TOTAL ENTERPRISE SOLUTIONS LIMITED",
 "company_number": "05403319",
@@ -127774,6 +127792,22 @@
 "78200"
 ]
 },
+"coh:09760317": {
+"company_name": "GROUNDWELL LTD",
+"company_number": "09760317",
+"company_status": "active",
+"date_of_creation": "2015-09-03",
+"looked_up": "2026-12-30",
+"registered_office": {
+"address_line_1": "26 Princess Road",
+"country": "England",
+"locality": "London",
+"postal_code": "NW6 5QU"
+},
+"sic_codes": [
+"62020"
+]
+},
 "coh:09760655": {
 "company_name": "SIMPLY DO IDEAS LIMITED",
 "company_number": "09760655",
@@ -175946,6 +175980,23 @@
 "74901"
 ]
 },
+"coh:15591557": {
+"company_name": "RADAR HEALTHCARE LIMITED",
+"company_number": "15591557",
+"company_status": "active",
+"date_of_creation": "2024-03-25",
+"looked_up": "2026-12-30",
+"registered_office": {
+"address_line_1": "Suite 6a West Village Leeds",
+"address_line_2": "114 Wellington Street",
+"country": "United Kingdom",
+"locality": "Leeds",
+"postal_code": "LS1 1BA"
+},
+"sic_codes": [
+"62090"
+]
+},
 "coh:15592279": {
 "company_name": "HANSOM AIRPORT TAXIS LTD",
 "company_number": "15592279",
@@ -185522,6 +185573,10 @@
 },
 "coh:225502005": {
 "looked_up": "2026-12-03",
+"not_found": true
+},
+"coh:226488435": {
+"looked_up": "2026-12-30",
 "not_found": true
 },
 "coh:226694883": {
@@ -242144,6 +242199,22 @@
 "74909"
 ]
 },
+"name:groundwell": {
+"company_name": "GROUNDWELL LTD",
+"company_number": "09760317",
+"company_status": "active",
+"date_of_creation": "2015-09-03",
+"looked_up": "2026-12-30",
+"registered_office": {
+"address_line_1": "26 Princess Road",
+"country": "England",
+"locality": "London",
+"postal_code": "NW6 5QU"
+},
+"sic_codes": [
+"62020"
+]
+},
 "name:groundwork london": {
 "company_name": "GROUNDWORK LONDON",
 "company_number": "04212532",
@@ -256700,6 +256771,10 @@
 "43910"
 ]
 },
+"name:m and a pharmacies": {
+"looked_up": "2026-12-30",
+"not_found": true
+},
 "name:m and m cabs": {
 "looked_up": "2026-12-01",
 "not_found": true
@@ -261832,6 +261907,10 @@
 },
 "name:mp group": {
 "looked_up": "2026-11-26",
+"not_found": true
+},
+"name:mpcars": {
+"looked_up": "2026-12-30",
 "not_found": true
 },
 "name:mpd fm": {
@@ -280029,6 +280108,10 @@
 "sic_codes": [
 "43999"
 ]
+},
+"name:sheff pharma t a fir vale pharmacy": {
+"looked_up": "2026-12-30",
+"not_found": true
 },
 "name:sheffield hallam university": {
 "looked_up": "2026-12-03",
