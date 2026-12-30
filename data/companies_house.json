@@ -31558,6 +31558,24 @@
 "70100"
 ]
 },
+"coh:02642028": {
+"company_name": "EIBEPLAY LIMITED",
+"company_number": "02642028",
+"company_status": "active",
+"date_of_creation": "1991-08-30",
+"looked_up": "2026-12-30",
+"registered_office": {
+"address_line_1": "Home Farm",
+"address_line_2": "A3 By Pass Road",
+"locality": "Hurtmore",
+"postal_code": "GU8 6AD",
+"region": "Godalming"
+},
+"sic_codes": [
+"46499",
+"46900"
+]
+},
 "coh:02644602": {
 "company_name": "ADINSTRUMENTS LIMITED",
 "company_number": "02644602",
@@ -233440,6 +233458,24 @@
 "looked_up": "2026-12-09",
 "not_found": true
 },
+"name:eibeplay": {
+"company_name": "EIBEPLAY LIMITED",
+"company_number": "02642028",
+"company_status": "active",
+"date_of_creation": "1991-08-30",
+"looked_up": "2026-12-30",
+"registered_office": {
+"address_line_1": "Home Farm",
+"address_line_2": "A3 By Pass Road",
+"locality": "Hurtmore",
+"postal_code": "GU8 6AD",
+"region": "Godalming"
+},
+"sic_codes": [
+"46499",
+"46900"
+]
+},
 "name:eido healthcare": {
 "company_name": "EIDO HEALTHCARE LIMITED",
 "company_number": "04030383",
@@ -262426,6 +262462,10 @@
 "sic_codes": [
 "41201"
 ]
+},
+"name:morrow communciations": {
+"looked_up": "2026-12-30",
+"not_found": true
 },
 "name:morse property consultants": {
 "company_name": "MORSE PROPERTY CONSULTANTS LIMITED",
