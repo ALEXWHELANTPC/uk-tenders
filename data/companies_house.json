@@ -5383,6 +5383,22 @@
 "49390"
 ]
 },
+"coh:00653331": {
+"company_name": "EXPERIAN LIMITED",
+"company_number": "00653331",
+"company_status": "active",
+"date_of_creation": "1960-03-22",
+"looked_up": "2026-12-30",
+"registered_office": {
+"address_line_1": "The Sir John Peace Building Experian Way",
+"address_line_2": "Ng2 Business Park",
+"locality": "Nottingham",
+"postal_code": "NG80 1ZZ"
+},
+"sic_codes": [
+"62020"
+]
+},
 "coh:00653665": {
 "company_name": "MOTUS GROUP (UK) LIMITED",
 "company_number": "00653665",
@@ -21686,6 +21702,23 @@
 "address_line_2": "Reading",
 "locality": "Berkshire",
 "postal_code": "RG1 7HH"
+},
+"sic_codes": [
+"49319"
+]
+},
+"coh:02005266": {
+"company_name": "ARRIVA KENT THAMESIDE LIMITED",
+"company_number": "02005266",
+"company_status": "active",
+"date_of_creation": "1986-04-01",
+"looked_up": "2026-12-30",
+"registered_office": {
+"address_line_1": "1 Admiral Way Doxford",
+"address_line_2": "International Business Park",
+"locality": "Sunderland",
+"postal_code": "SR3 3XP",
+"region": "Tyne & Wear"
 },
 "sic_codes": [
 "49319"
@@ -46542,6 +46575,23 @@
 "74909"
 ]
 },
+"coh:03459373": {
+"company_name": "ACUMED LTD",
+"company_number": "03459373",
+"company_status": "active",
+"date_of_creation": "1997-11-03",
+"looked_up": "2026-12-30",
+"registered_office": {
+"address_line_1": "Huebner House, The Fairground",
+"address_line_2": "Weyhill",
+"locality": "Andover",
+"postal_code": "SP11 0QN",
+"region": "Hampshire"
+},
+"sic_codes": [
+"74909"
+]
+},
 "coh:03461622": {
 "company_name": "RICHARD CAMPEY LIMITED",
 "company_number": "03461622",
@@ -62119,6 +62169,24 @@
 "43999"
 ]
 },
+"coh:04349401": {
+"company_name": "THE NATIONAL FLOOD FORUM",
+"company_number": "04349401",
+"company_status": "active",
+"date_of_creation": "2002-01-08",
+"looked_up": "2026-12-30",
+"registered_office": {
+"address_line_1": "C/O Mfg Solicitors Llp Adam House",
+"address_line_2": "Birmingham Road",
+"country": "England",
+"locality": "Kidderminster",
+"postal_code": "DY10 2SH",
+"region": "Worcestershire"
+},
+"sic_codes": [
+"82990"
+]
+},
 "coh:04349535": {
 "company_name": "MORGAN HUNT UK LIMITED",
 "company_number": "04349535",
@@ -66438,6 +66506,24 @@
 "25120",
 "80200",
 "80300"
+]
+},
+"coh:04604437": {
+"company_name": "MEDARTIS LIMITED",
+"company_number": "04604437",
+"company_status": "active",
+"date_of_creation": "2002-11-29",
+"looked_up": "2026-12-30",
+"registered_office": {
+"address_line_1": "3 Pinnacle Way",
+"address_line_2": "Pride Park",
+"country": "England",
+"locality": "Derby",
+"postal_code": "DE24 8ZS",
+"region": "Derbyshire"
+},
+"sic_codes": [
+"46460"
 ]
 },
 "coh:04605743": {
@@ -76411,6 +76497,23 @@
 },
 "sic_codes": [
 "82911"
+]
+},
+"coh:05322235": {
+"company_name": "PRECISION MARKETING GROUP LTD",
+"company_number": "05322235",
+"company_status": "active",
+"date_of_creation": "2004-12-30",
+"looked_up": "2026-12-30",
+"registered_office": {
+"address_line_1": "89 High Street",
+"address_line_2": "Hadleigh",
+"locality": "Ipswich",
+"postal_code": "IP7 5EA",
+"region": "Suffolk"
+},
+"sic_codes": [
+"82990"
 ]
 },
 "coh:05322680": {
@@ -99414,6 +99517,23 @@
 },
 "sic_codes": [
 "73200"
+]
+},
+"coh:07225685": {
+"company_name": "PUBLICA ASSOCIATES LIMITED",
+"company_number": "07225685",
+"company_status": "active",
+"date_of_creation": "2010-04-16",
+"looked_up": "2026-12-30",
+"registered_office": {
+"address_line_1": "Suite M",
+"address_line_2": "1 East Poultry Avenue",
+"country": "England",
+"locality": "London",
+"postal_code": "EC1A 9PT"
+},
+"sic_codes": [
+"74100"
 ]
 },
 "coh:07227157": {
@@ -178008,7 +178128,7 @@
 "company_number": "15879829",
 "company_status": "active",
 "date_of_creation": "2024-08-06",
-"looked_up": "2026-12-10",
+"looked_up": "2026-12-30",
 "registered_office": {
 "address_line_1": "One",
 "address_line_2": "St Peter's Square",
@@ -209020,6 +209140,23 @@
 },
 "sic_codes": [
 "62020"
+]
+},
+"name:acumed": {
+"company_name": "ACUMED LTD",
+"company_number": "03459373",
+"company_status": "active",
+"date_of_creation": "1997-11-03",
+"looked_up": "2026-12-30",
+"registered_office": {
+"address_line_1": "Huebner House, The Fairground",
+"address_line_2": "Weyhill",
+"locality": "Andover",
+"postal_code": "SP11 0QN",
+"region": "Hampshire"
+},
+"sic_codes": [
+"74909"
 ]
 },
 "name:acumen waste services": {
@@ -247271,6 +247408,23 @@
 "looked_up": "2026-12-22",
 "not_found": true
 },
+"name:hydrop environmental consultancy services": {
+"company_name": "HYDROP ENVIRONMENTAL CONSULTANCY SERVICES LIMITED",
+"company_number": "15879829",
+"company_status": "active",
+"date_of_creation": "2024-08-06",
+"looked_up": "2026-12-30",
+"registered_office": {
+"address_line_1": "One",
+"address_line_2": "St Peter's Square",
+"country": "United Kingdom",
+"locality": "Manchester",
+"postal_code": "M2 3DE"
+},
+"sic_codes": [
+"70229"
+]
+},
 "name:hydroplan operations": {
 "company_name": "HYDROPLAN OPERATIONS LIMITED",
 "company_number": "10451248",
@@ -259423,6 +259577,24 @@
 "looked_up": "2026-12-01",
 "not_found": true
 },
+"name:medartis": {
+"company_name": "MEDARTIS LIMITED",
+"company_number": "04604437",
+"company_status": "active",
+"date_of_creation": "2002-11-29",
+"looked_up": "2026-12-30",
+"registered_office": {
+"address_line_1": "3 Pinnacle Way",
+"address_line_2": "Pride Park",
+"country": "England",
+"locality": "Derby",
+"postal_code": "DE24 8ZS",
+"region": "Derbyshire"
+},
+"sic_codes": [
+"46460"
+]
+},
 "name:medcentres": {
 "company_name": "MEDCENTRES PLC",
 "company_number": "06035172",
@@ -263225,6 +263397,24 @@
 },
 "sic_codes": [
 "70100"
+]
+},
+"name:national flood forum": {
+"company_name": "THE NATIONAL FLOOD FORUM",
+"company_number": "04349401",
+"company_status": "active",
+"date_of_creation": "2002-01-08",
+"looked_up": "2026-12-30",
+"registered_office": {
+"address_line_1": "C/O Mfg Solicitors Llp Adam House",
+"address_line_2": "Birmingham Road",
+"country": "England",
+"locality": "Kidderminster",
+"postal_code": "DY10 2SH",
+"region": "Worcestershire"
+},
+"sic_codes": [
+"82990"
 ]
 },
 "name:national foundation for educational research": {
