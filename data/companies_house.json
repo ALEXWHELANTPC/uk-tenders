@@ -3412,6 +3412,23 @@
 "28220"
 ]
 },
+"coh:00463505": {
+"company_name": "TOGETHER FOR MENTAL WELLBEING",
+"company_number": "00463505",
+"company_status": "active",
+"date_of_creation": "1949-01-14",
+"looked_up": "2026-12-31",
+"registered_office": {
+"address_line_1": "52 Walnut Tree Walk",
+"country": "England",
+"locality": "London",
+"postal_code": "SE11 6DN"
+},
+"sic_codes": [
+"87200",
+"88990"
+]
+},
 "coh:00468115": {
 "company_name": "GOODWIN INTERNATIONAL LIMITED",
 "company_number": "00468115",
@@ -16124,6 +16141,23 @@
 },
 "sic_codes": [
 "71122"
+]
+},
+"coh:01548338": {
+"company_name": "ACTION HOUSING AND SUPPORT LIMITED",
+"company_number": "01548338",
+"company_status": "active",
+"date_of_creation": "1981-03-03",
+"looked_up": "2026-12-31",
+"registered_office": {
+"address_line_1": "6 Genesis Business Park",
+"address_line_2": "Sheffield Road",
+"locality": "Rotherham",
+"postal_code": "S60 1DX",
+"region": "South Yorkshire"
+},
+"sic_codes": [
+"96090"
 ]
 },
 "coh:01549490": {
@@ -174579,6 +174613,26 @@
 "58290"
 ]
 },
+"coh:15249005": {
+"company_name": "SPHERE FIRE SOLUTIONS SOUTH LTD",
+"company_number": "15249005",
+"company_status": "active",
+"date_of_creation": "2023-10-31",
+"looked_up": "2026-12-31",
+"registered_office": {
+"address_line_1": "71-75 Shelton Street",
+"address_line_2": "Covent Garden",
+"country": "United Kingdom",
+"locality": "London",
+"postal_code": "WC2H 9JQ"
+},
+"sic_codes": [
+"41201",
+"41202",
+"43290",
+"43999"
+]
+},
 "coh:15250032": {
 "company_name": "GECKR LIMITED",
 "company_number": "15250032",
@@ -284033,6 +284087,26 @@
 "46499"
 ]
 },
+"name:sphere fire solutions south": {
+"company_name": "SPHERE FIRE SOLUTIONS SOUTH LTD",
+"company_number": "15249005",
+"company_status": "active",
+"date_of_creation": "2023-10-31",
+"looked_up": "2026-12-31",
+"registered_office": {
+"address_line_1": "71-75 Shelton Street",
+"address_line_2": "Covent Garden",
+"country": "United Kingdom",
+"locality": "London",
+"postal_code": "WC2H 9JQ"
+},
+"sic_codes": [
+"41201",
+"41202",
+"43290",
+"43999"
+]
+},
 "name:spike s taxi": {
 "looked_up": "2026-12-16",
 "not_found": true
@@ -289495,6 +289569,23 @@
 "looked_up": "2026-12-16",
 "not_found": true
 },
+"name:together for mental wellbeing": {
+"company_name": "TOGETHER FOR MENTAL WELLBEING",
+"company_number": "00463505",
+"company_status": "active",
+"date_of_creation": "1949-01-14",
+"looked_up": "2026-12-31",
+"registered_office": {
+"address_line_1": "52 Walnut Tree Walk",
+"country": "England",
+"locality": "London",
+"postal_code": "SE11 6DN"
+},
+"sic_codes": [
+"87200",
+"88990"
+]
+},
 "name:together group construction": {
 "company_name": "THE TOGETHER GROUP CONSTRUCTION LTD",
 "company_number": "04066661",
@@ -290336,6 +290427,10 @@
 "sic_codes": [
 "65120"
 ]
+},
+"name:traveline transport services": {
+"looked_up": "2026-12-31",
+"not_found": true
 },
 "name:travis perkins trading": {
 "company_name": "TRAVIS PERKINS TRADING COMPANY LIMITED",
