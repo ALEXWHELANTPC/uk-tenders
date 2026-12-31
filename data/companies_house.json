@@ -10784,7 +10784,7 @@
 "company_number": "01130981",
 "company_status": "active",
 "date_of_creation": "1973-08-23",
-"looked_up": "2026-12-01",
+"looked_up": "2026-12-31",
 "registered_office": {
 "address_line_1": "Building 47 Charnwood Campus",
 "address_line_2": "10 Bakewell Road",
@@ -105805,6 +105805,23 @@
 },
 "sic_codes": [
 "78200"
+]
+},
+"coh:07710737": {
+"company_name": "HAIGH RAIL LIMITED",
+"company_number": "07710737",
+"company_status": "active",
+"date_of_creation": "2011-07-19",
+"looked_up": "2026-12-31",
+"registered_office": {
+"address_line_1": "Black Bull House 353-355 Station Road",
+"address_line_2": "Bamber Bridge",
+"locality": "Preston",
+"postal_code": "PR5 6EE",
+"region": "Lancashire"
+},
+"sic_codes": [
+"42120"
 ]
 },
 "coh:07712899": {
@@ -253322,6 +253339,24 @@
 },
 "sic_codes": [
 "74909"
+]
+},
+"name:kci medical": {
+"company_name": "KCI MEDICAL LIMITED",
+"company_number": "01130981",
+"company_status": "active",
+"date_of_creation": "1973-08-23",
+"looked_up": "2026-12-31",
+"registered_office": {
+"address_line_1": "Building 47 Charnwood Campus",
+"address_line_2": "10 Bakewell Road",
+"country": "England",
+"locality": "Loughborough",
+"postal_code": "LE11 5RB"
+},
+"sic_codes": [
+"70100",
+"77390"
 ]
 },
 "name:kcom group": {
