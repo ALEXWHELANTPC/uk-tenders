@@ -38766,6 +38766,23 @@
 "43390"
 ]
 },
+"coh:02991879": {
+"company_name": "LGC LIMITED",
+"company_number": "02991879",
+"company_status": "active",
+"date_of_creation": "1994-11-18",
+"looked_up": "2026-12-31",
+"registered_office": {
+"address_line_1": "The Priestley Centre 10 Priestley Road",
+"address_line_2": "Surrey Research Park",
+"country": "England",
+"locality": "Guildford",
+"postal_code": "GU2 7XY"
+},
+"sic_codes": [
+"74909"
+]
+},
 "coh:02993198": {
 "company_name": "DAVIES BROTHERS (WALES) LIMITED",
 "company_number": "02993198",
@@ -100852,6 +100869,23 @@
 },
 "sic_codes": [
 "46690"
+]
+},
+"coh:07309324": {
+"company_name": "FMG CONSULTING LIMITED",
+"company_number": "07309324",
+"company_status": "active",
+"date_of_creation": "2010-07-09",
+"looked_up": "2026-12-31",
+"registered_office": {
+"address_line_1": "Bank House",
+"address_line_2": "Market Square",
+"locality": "Congleton",
+"postal_code": "CW12 1ET",
+"region": "Cheshire"
+},
+"sic_codes": [
+"70229"
 ]
 },
 "coh:07311760": {
@@ -256559,6 +256593,23 @@
 },
 "sic_codes": [
 "70229",
+"74909"
+]
+},
+"name:lgc": {
+"company_name": "LGC LIMITED",
+"company_number": "02991879",
+"company_status": "active",
+"date_of_creation": "1994-11-18",
+"looked_up": "2026-12-31",
+"registered_office": {
+"address_line_1": "The Priestley Centre 10 Priestley Road",
+"address_line_2": "Surrey Research Park",
+"country": "England",
+"locality": "Guildford",
+"postal_code": "GU2 7XY"
+},
+"sic_codes": [
 "74909"
 ]
 },
