@@ -12725,6 +12725,22 @@
 "32990"
 ]
 },
+"coh:01262354": {
+"company_name": "DODS GROUP LIMITED",
+"company_number": "01262354",
+"company_status": "active",
+"date_of_creation": "1976-06-10",
+"looked_up": "2026-12-31",
+"registered_office": {
+"address_line_1": "5th Floor 150 Borough High Street",
+"country": "United Kingdom",
+"locality": "London",
+"postal_code": "SE1 1LB"
+},
+"sic_codes": [
+"58142"
+]
+},
 "coh:01264184": {
 "company_name": "NIFTYLIFT LIMITED",
 "company_number": "01264184",
@@ -174547,6 +174563,22 @@
 "71122"
 ]
 },
+"coh:15247240": {
+"company_name": "DOCTORS PAYCHECK LTD",
+"company_number": "15247240",
+"company_status": "active",
+"date_of_creation": "2023-10-30",
+"looked_up": "2026-12-31",
+"registered_office": {
+"address_line_1": "3 Bullock Way",
+"country": "England",
+"locality": "Newent",
+"postal_code": "GL18 1UF"
+},
+"sic_codes": [
+"58290"
+]
+},
 "coh:15250032": {
 "company_name": "GECKR LIMITED",
 "company_number": "15250032",
@@ -186388,6 +186420,10 @@
 },
 "coh:2585759": {
 "looked_up": "2026-11-26",
+"not_found": true
+},
+"coh:2596423": {
+"looked_up": "2026-12-31",
 "not_found": true
 },
 "coh:2641120": {
