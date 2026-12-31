@@ -99553,6 +99553,23 @@
 "42220"
 ]
 },
+"coh:07196701": {
+"company_name": "FORTESIUM LIMITED",
+"company_number": "07196701",
+"company_status": "active",
+"date_of_creation": "2010-03-19",
+"looked_up": "2026-12-31",
+"registered_office": {
+"address_line_1": "32 Byron Hill Road",
+"country": "United Kingdom",
+"locality": "Harrow On The Hill",
+"postal_code": "HA2 0HY",
+"region": "Middlessex"
+},
+"sic_codes": [
+"58290"
+]
+},
 "coh:07196900": {
 "company_name": "HENSALL ELECTRICAL SERVICES LIMITED",
 "company_number": "07196900",
@@ -239228,6 +239245,23 @@
 "87900"
 ]
 },
+"name:fortesium": {
+"company_name": "FORTESIUM LIMITED",
+"company_number": "07196701",
+"company_status": "active",
+"date_of_creation": "2010-03-19",
+"looked_up": "2026-12-31",
+"registered_office": {
+"address_line_1": "32 Byron Hill Road",
+"country": "United Kingdom",
+"locality": "Harrow On The Hill",
+"postal_code": "HA2 0HY",
+"region": "Middlessex"
+},
+"sic_codes": [
+"58290"
+]
+},
 "name:fortis trust": {
 "company_name": "FORTIS TRUST",
 "company_number": "08899707",
@@ -244936,6 +244970,10 @@
 "70100",
 "71129"
 ]
+},
+"name:haskoningdhv": {
+"looked_up": "2026-12-31",
+"not_found": true
 },
 "name:hasp pcn": {
 "company_name": "HASP PCN LTD",
