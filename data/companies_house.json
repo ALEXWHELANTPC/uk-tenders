@@ -14808,6 +14808,24 @@
 "91030"
 ]
 },
+"coh:01431977": {
+"company_name": "ADVANCED INTERIOR SOLUTIONS LIMITED",
+"company_number": "01431977",
+"company_status": "active",
+"date_of_creation": "1979-06-21",
+"looked_up": "2026-12-31",
+"registered_office": {
+"address_line_1": "First Floor",
+"address_line_2": "107 Cheapside",
+"country": "England",
+"locality": "London",
+"postal_code": "EC2V 6DN"
+},
+"sic_codes": [
+"43390",
+"71129"
+]
+},
 "coh:01431987": {
 "company_name": "TELMAR COMMUNICATIONS LIMITED",
 "company_number": "01431987",
@@ -19576,6 +19594,21 @@
 },
 "sic_codes": [
 "80200"
+]
+},
+"coh:01843226": {
+"company_name": "MERSEYSIDE YOUTH ASSOCIATION LIMITED",
+"company_number": "01843226",
+"company_status": "active",
+"date_of_creation": "1984-08-23",
+"looked_up": "2026-12-31",
+"registered_office": {
+"address_line_1": "65-67 Hanover Street",
+"address_line_2": "Liverpool",
+"postal_code": "L1 3DY"
+},
+"sic_codes": [
+"88990"
 ]
 },
 "coh:01843754": {
@@ -27089,6 +27122,22 @@
 "country": "England",
 "locality": "Leeds",
 "postal_code": "LS10 1AB"
+},
+"sic_codes": [
+"36000"
+]
+},
+"coh:02366686": {
+"company_name": "SEVERN TRENT WATER LIMITED",
+"company_number": "02366686",
+"company_status": "active",
+"date_of_creation": "1989-04-01",
+"looked_up": "2026-12-31",
+"registered_office": {
+"address_line_1": "Severn Trent Centre",
+"address_line_2": "2 St John's Street",
+"locality": "Coventry",
+"postal_code": "CV1 2LZ"
 },
 "sic_codes": [
 "36000"
@@ -37332,6 +37381,24 @@
 },
 "sic_codes": [
 "46410"
+]
+},
+"coh:02926446": {
+"company_name": "CBUK26",
+"company_number": "02926446",
+"company_status": "active",
+"date_of_creation": "1994-05-06",
+"looked_up": "2026-12-31",
+"registered_office": {
+"address_line_1": "Unit B Knaves Beech Way",
+"address_line_2": "Loudwater",
+"country": "England",
+"locality": "High Wycombe",
+"postal_code": "HP10 9QY"
+},
+"sic_codes": [
+"85590",
+"88990"
 ]
 },
 "coh:02926583": {
@@ -140520,6 +140587,24 @@
 "85530"
 ]
 },
+"coh:11040674": {
+"company_name": "MD CONSENTS LIMITED",
+"company_number": "11040674",
+"company_status": "active",
+"date_of_creation": "2017-10-31",
+"looked_up": "2026-12-31",
+"registered_office": {
+"address_line_1": "Riverbank House",
+"address_line_2": "2 Swan Lane",
+"country": "England",
+"locality": "London",
+"postal_code": "EC4R 3TT"
+},
+"sic_codes": [
+"62012",
+"63110"
+]
+},
 "coh:11040829": {
 "company_name": "PROGRESSION CARE LIMITED",
 "company_number": "11040829",
@@ -188161,6 +188246,19 @@
 },
 "sic_codes": []
 },
+"coh:FC031527": {
+"company_name": "KENGO KUMA & ASSOCIATES, INC.",
+"company_number": "FC031527",
+"company_status": "active",
+"date_of_creation": "2012-03-27",
+"looked_up": "2026-12-31",
+"registered_office": {
+"address_line_1": "2-24-8 Minamiaoyama",
+"address_line_2": "Minat0-Ku",
+"locality": "Tokyo"
+},
+"sic_codes": []
+},
 "coh:FC031857": {
 "company_name": "WEBFLEET SOLUTIONS SALES B.V.",
 "company_number": "FC031857",
@@ -189586,6 +189684,23 @@
 },
 "sic_codes": [
 "41201"
+]
+},
+"coh:NI025876": {
+"company_name": "DRILLING AND PUMPING SUPPLIES LIMITED",
+"company_number": "NI025876",
+"company_status": "active",
+"date_of_creation": "1991-09-12",
+"looked_up": "2026-12-31",
+"registered_office": {
+"address_line_1": "8-10 Balloo Avenue",
+"country": "Northern Ireland",
+"locality": "Bangor",
+"postal_code": "BT19 7QT",
+"region": "County Down"
+},
+"sic_codes": [
+"47990"
 ]
 },
 "coh:NI026707": {
@@ -191277,6 +191392,25 @@
 },
 "sic_codes": [
 "86220"
+]
+},
+"coh:NI622666": {
+"company_name": "WATER TECNIK LTD",
+"company_number": "NI622666",
+"company_status": "active",
+"date_of_creation": "2014-02-05",
+"looked_up": "2026-12-31",
+"registered_office": {
+"address_line_1": "24 Derryboy Road",
+"address_line_2": "Carnbane Business Park",
+"country": "Northern Ireland",
+"locality": "Newry",
+"postal_code": "BT35 6FY",
+"region": "Down"
+},
+"sic_codes": [
+"32990",
+"38220"
 ]
 },
 "coh:NI622855": {
@@ -217057,6 +217191,10 @@
 "62090",
 "82990"
 ]
+},
+"name:bcs chartered institute for it": {
+"looked_up": "2026-12-31",
+"not_found": true
 },
 "name:bda": {
 "company_name": "BDA LTD",
@@ -253652,6 +253790,19 @@
 "71122"
 ]
 },
+"name:kengo kuma associates": {
+"company_name": "KENGO KUMA & ASSOCIATES, INC.",
+"company_number": "FC031527",
+"company_status": "active",
+"date_of_creation": "2012-03-27",
+"looked_up": "2026-12-31",
+"registered_office": {
+"address_line_1": "2-24-8 Minamiaoyama",
+"address_line_2": "Minat0-Ku",
+"locality": "Tokyo"
+},
+"sic_codes": []
+},
 "name:kennedys law": {
 "company_name": "KENNEDYS LAW LLP",
 "company_number": "OC353214",
@@ -260103,6 +260254,24 @@
 "70229"
 ]
 },
+"name:md consents": {
+"company_name": "MD CONSENTS LIMITED",
+"company_number": "11040674",
+"company_status": "active",
+"date_of_creation": "2017-10-31",
+"looked_up": "2026-12-31",
+"registered_office": {
+"address_line_1": "Riverbank House",
+"address_line_2": "2 Swan Lane",
+"country": "England",
+"locality": "London",
+"postal_code": "EC4R 3TT"
+},
+"sic_codes": [
+"62012",
+"63110"
+]
+},
 "name:mdi medical n i": {
 "company_name": "MDI MEDICAL (N.I.) LIMITED",
 "company_number": "NI023111",
@@ -261200,6 +261369,21 @@
 "33140",
 "33190",
 "33200"
+]
+},
+"name:merseyside youth association": {
+"company_name": "MERSEYSIDE YOUTH ASSOCIATION LIMITED",
+"company_number": "01843226",
+"company_status": "active",
+"date_of_creation": "1984-08-23",
+"looked_up": "2026-12-31",
+"registered_office": {
+"address_line_1": "65-67 Hanover Street",
+"address_line_2": "Liverpool",
+"postal_code": "L1 3DY"
+},
+"sic_codes": [
+"88990"
 ]
 },
 "name:mertrux": {
