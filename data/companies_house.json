@@ -29518,6 +29518,25 @@
 "43999"
 ]
 },
+"coh:02520413": {
+"company_name": "ROYAL VOLUNTARY SERVICE",
+"company_number": "02520413",
+"company_status": "active",
+"date_of_creation": "1990-07-10",
+"looked_up": "2026-12-31",
+"registered_office": {
+"address_line_1": "29 Charles Street",
+"country": "England",
+"locality": "Stoke-On-Trent",
+"postal_code": "ST1 3JP"
+},
+"sic_codes": [
+"47110",
+"49390",
+"56290",
+"96090"
+]
+},
 "coh:02521225": {
 "company_name": "LAMBERT SMITH HAMPTON GROUP LIMITED",
 "company_number": "02521225",
@@ -166267,6 +166286,23 @@
 "43220"
 ]
 },
+"coh:14145980": {
+"company_name": "SECUREMED LTD",
+"company_number": "14145980",
+"company_status": "active",
+"date_of_creation": "2022-06-01",
+"looked_up": "2026-12-31",
+"registered_office": {
+"address_line_1": "70 Tallow Gate",
+"address_line_2": "South Woodham Ferrers",
+"country": "England",
+"locality": "Chelmsford",
+"postal_code": "CM3 5RX"
+},
+"sic_codes": [
+"52290"
+]
+},
 "coh:14147325": {
 "company_name": "SAPPHIRE ICT SERVICES LTD",
 "company_number": "14147325",
@@ -183765,7 +183801,7 @@
 "company_number": "16957602",
 "company_status": "active",
 "date_of_creation": "2026-01-12",
-"looked_up": "2026-11-23",
+"looked_up": "2026-12-31",
 "registered_office": {
 "address_line_1": "Victoria Warehouse",
 "address_line_2": "Trafford Wharf Road",
@@ -200696,6 +200732,22 @@
 "78200"
 ]
 },
+"coh:SC259591": {
+"company_name": "ALPHA TAXIS (INVERURIE) LIMITED",
+"company_number": "SC259591",
+"company_status": "active",
+"date_of_creation": "2003-11-21",
+"looked_up": "2026-12-31",
+"registered_office": {
+"address_line_1": "70 Victoria Road",
+"country": "Scotland",
+"locality": "Aberdeen",
+"postal_code": "AB11 9DS"
+},
+"sic_codes": [
+"96090"
+]
+},
 "coh:SC259692": {
 "company_name": "DYNAM LIMITED",
 "company_number": "SC259692",
@@ -200762,6 +200814,22 @@
 },
 "sic_codes": [
 "82990"
+]
+},
+"coh:SC260855": {
+"company_name": "PORTSOY TAXIS LIMITED",
+"company_number": "SC260855",
+"company_status": "active",
+"date_of_creation": "2003-12-16",
+"looked_up": "2026-12-31",
+"registered_office": {
+"address_line_1": "5 Gordon Crescent",
+"country": "Scotland",
+"locality": "Portsoy",
+"postal_code": "AB45 2QA"
+},
+"sic_codes": [
+"49320"
 ]
 },
 "coh:SC261069": {
@@ -203876,6 +203944,21 @@
 "86210"
 ]
 },
+"coh:SC447966": {
+"company_name": "ABERDEEN TAXIS LIMITED",
+"company_number": "SC447966",
+"company_status": "active",
+"date_of_creation": "2013-04-18",
+"looked_up": "2026-12-31",
+"registered_office": {
+"address_line_1": "Unit 3 15 Lotland Street",
+"locality": "Inverness",
+"postal_code": "IV1 1ST"
+},
+"sic_codes": [
+"49320"
+]
+},
 "coh:SC449831": {
 "company_name": "PRIME SECURE SYSTEMS LTD",
 "company_number": "SC449831",
@@ -204890,6 +204973,23 @@
 "82990"
 ]
 },
+"coh:SC555212": {
+"company_name": "ABC. AMBULANCE SERVICES (UK) LTD.",
+"company_number": "SC555212",
+"company_status": "active",
+"date_of_creation": "2017-01-23",
+"looked_up": "2026-12-31",
+"registered_office": {
+"address_line_1": "3 Millfield Drive",
+"address_line_2": "Polmont",
+"country": "United Kingdom",
+"locality": "Falkirk",
+"postal_code": "FK2 0PJ"
+},
+"sic_codes": [
+"82990"
+]
+},
 "coh:SC557682": {
 "company_name": "TEF MARINE LIMITED",
 "company_number": "SC557682",
@@ -205398,6 +205498,41 @@
 },
 "sic_codes": [
 "43210"
+]
+},
+"coh:SC619665": {
+"company_name": "CRM FACILITATORS ELGIN LIMITED",
+"company_number": "SC619665",
+"company_status": "active",
+"date_of_creation": "2019-01-30",
+"looked_up": "2026-12-31",
+"registered_office": {
+"address_line_1": "5 Emslie Court",
+"address_line_2": "Lhanbryde",
+"country": "United Kingdom",
+"locality": "Elgin",
+"postal_code": "IV30 8QB"
+},
+"sic_codes": [
+"49320"
+]
+},
+"coh:SC622895": {
+"company_name": "KININMONTH CABS LTD",
+"company_number": "SC622895",
+"company_status": "active",
+"date_of_creation": "2019-03-01",
+"looked_up": "2026-12-31",
+"registered_office": {
+"address_line_1": "Richard Allen House, Mintlaw Industrial Estate Station Road",
+"address_line_2": "Mintlaw",
+"country": "Scotland",
+"locality": "Peterhead",
+"postal_code": "AB42 5EE",
+"region": "Aberdeenshire"
+},
+"sic_codes": [
+"49320"
 ]
 },
 "coh:SC624358": {
@@ -206959,6 +207094,23 @@
 "71122"
 ]
 },
+"coh:SC905850": {
+"company_name": "EVENT MEDICAL GROUP LTD",
+"company_number": "SC905850",
+"company_status": "active",
+"date_of_creation": "2026-10-13",
+"looked_up": "2026-12-31",
+"registered_office": {
+"address_line_1": "Room 33 E K Business Centre",
+"address_line_2": "14 Stroud Road",
+"country": "Scotland",
+"locality": "Glasgow",
+"postal_code": "G75 0YA"
+},
+"sic_codes": [
+"86900"
+]
+},
 "coh:SC907497": {
 "company_name": "KJE INDEPENDENT CONSULTING LIMITED",
 "company_number": "SC907497",
@@ -208421,6 +208573,23 @@
 "71122"
 ]
 },
+"name:abc ambulance services": {
+"company_name": "ABC. AMBULANCE SERVICES (UK) LTD.",
+"company_number": "SC555212",
+"company_status": "active",
+"date_of_creation": "2017-01-23",
+"looked_up": "2026-12-31",
+"registered_office": {
+"address_line_1": "3 Millfield Drive",
+"address_line_2": "Polmont",
+"country": "United Kingdom",
+"locality": "Falkirk",
+"postal_code": "FK2 0PJ"
+},
+"sic_codes": [
+"82990"
+]
+},
 "name:abc hillingdon t a abc housing": {
 "looked_up": "2026-11-27",
 "not_found": true
@@ -208465,6 +208634,21 @@
 },
 "sic_codes": [
 "96010"
+]
+},
+"name:aberdeen taxis": {
+"company_name": "ABERDEEN TAXIS LIMITED",
+"company_number": "SC447966",
+"company_status": "active",
+"date_of_creation": "2013-04-18",
+"looked_up": "2026-12-31",
+"registered_office": {
+"address_line_1": "Unit 3 15 Lotland Street",
+"locality": "Inverness",
+"postal_code": "IV1 1ST"
+},
+"sic_codes": [
+"49320"
 ]
 },
 "name:abi hunt consultancy enabled archaeology foundation": {
@@ -210972,6 +211156,10 @@
 "looked_up": "2026-11-23",
 "not_found": true
 },
+"name:aj m milne taxis": {
+"looked_up": "2026-12-31",
+"not_found": true
+},
 "name:aj quinn building contractors": {
 "looked_up": "2026-11-25",
 "not_found": true
@@ -211943,6 +212131,22 @@
 },
 "sic_codes": [
 "46150"
+]
+},
+"name:alpha taxis inverurie": {
+"company_name": "ALPHA TAXIS (INVERURIE) LIMITED",
+"company_number": "SC259591",
+"company_status": "active",
+"date_of_creation": "2003-11-21",
+"looked_up": "2026-12-31",
+"registered_office": {
+"address_line_1": "70 Victoria Road",
+"country": "Scotland",
+"locality": "Aberdeen",
+"postal_code": "AB11 9DS"
+},
+"sic_codes": [
+"96090"
 ]
 },
 "name:alpheus environmental": {
@@ -228073,6 +228277,23 @@
 "looked_up": "2026-11-23",
 "not_found": true
 },
+"name:crm facilitators elgin": {
+"company_name": "CRM FACILITATORS ELGIN LIMITED",
+"company_number": "SC619665",
+"company_status": "active",
+"date_of_creation": "2019-01-30",
+"looked_up": "2026-12-31",
+"registered_office": {
+"address_line_1": "5 Emslie Court",
+"address_line_2": "Lhanbryde",
+"country": "United Kingdom",
+"locality": "Elgin",
+"postal_code": "IV30 8QB"
+},
+"sic_codes": [
+"49320"
+]
+},
 "name:cromwell polythene": {
 "company_name": "CROMWELL POLYTHENE LIMITED",
 "company_number": "02230104",
@@ -229190,6 +229411,10 @@
 "sic_codes": [
 "82301"
 ]
+},
+"name:dab plus": {
+"looked_up": "2026-12-31",
+"not_found": true
 },
 "name:daf trucks": {
 "company_name": "DAF TRUCKS LIMITED",
@@ -235949,6 +236174,23 @@
 "59112",
 "59113",
 "90030"
+]
+},
+"name:event medical group": {
+"company_name": "EVENT MEDICAL GROUP LTD",
+"company_number": "SC905850",
+"company_status": "active",
+"date_of_creation": "2026-10-13",
+"looked_up": "2026-12-31",
+"registered_office": {
+"address_line_1": "Room 33 E K Business Centre",
+"address_line_2": "14 Stroud Road",
+"country": "Scotland",
+"locality": "Glasgow",
+"postal_code": "G75 0YA"
+},
+"sic_codes": [
+"86900"
 ]
 },
 "name:eventist": {
@@ -253979,6 +254221,24 @@
 "71122"
 ]
 },
+"name:kininmonth cabs": {
+"company_name": "KININMONTH CABS LTD",
+"company_number": "SC622895",
+"company_status": "active",
+"date_of_creation": "2019-03-01",
+"looked_up": "2026-12-31",
+"registered_office": {
+"address_line_1": "Richard Allen House, Mintlaw Industrial Estate Station Road",
+"address_line_2": "Mintlaw",
+"country": "Scotland",
+"locality": "Peterhead",
+"postal_code": "AB42 5EE",
+"region": "Aberdeenshire"
+},
+"sic_codes": [
+"49320"
+]
+},
 "name:kinly": {
 "company_name": "KINLY UK LTD",
 "company_number": "02468436",
@@ -271920,6 +272180,22 @@
 "looked_up": "2026-11-23",
 "not_found": true
 },
+"name:portsoy taxis": {
+"company_name": "PORTSOY TAXIS LIMITED",
+"company_number": "SC260855",
+"company_status": "active",
+"date_of_creation": "2003-12-16",
+"looked_up": "2026-12-31",
+"registered_office": {
+"address_line_1": "5 Gordon Crescent",
+"country": "Scotland",
+"locality": "Portsoy",
+"postal_code": "AB45 2QA"
+},
+"sic_codes": [
+"49320"
+]
+},
 "name:positive lifestyles porthcawl oakley house": {
 "looked_up": "2026-12-08",
 "not_found": true
@@ -278262,6 +278538,25 @@
 "looked_up": "2026-12-02",
 "not_found": true
 },
+"name:royal voluntary service": {
+"company_name": "ROYAL VOLUNTARY SERVICE",
+"company_number": "02520413",
+"company_status": "active",
+"date_of_creation": "1990-07-10",
+"looked_up": "2026-12-31",
+"registered_office": {
+"address_line_1": "29 Charles Street",
+"country": "England",
+"locality": "Stoke-On-Trent",
+"postal_code": "ST1 3JP"
+},
+"sic_codes": [
+"47110",
+"49390",
+"56290",
+"96090"
+]
+},
 "name:royal wolverhampton nhs trust": {
 "looked_up": "2026-12-29",
 "not_found": true
@@ -280163,6 +280458,23 @@
 "name:secure i t environments": {
 "looked_up": "2026-12-23",
 "not_found": true
+},
+"name:securemed": {
+"company_name": "SECUREMED LTD",
+"company_number": "14145980",
+"company_status": "active",
+"date_of_creation": "2022-06-01",
+"looked_up": "2026-12-31",
+"registered_office": {
+"address_line_1": "70 Tallow Gate",
+"address_line_2": "South Woodham Ferrers",
+"country": "England",
+"locality": "Chelmsford",
+"postal_code": "CM3 5RX"
+},
+"sic_codes": [
+"52290"
+]
 },
 "name:securi plex": {
 "company_name": "SECURI-PLEX LIMITED",
@@ -283203,6 +283515,23 @@
 },
 "sic_codes": [
 "01610"
+]
+},
+"name:spark medical": {
+"company_name": "SPARK UK MEDICAL LIMITED",
+"company_number": "16957602",
+"company_status": "active",
+"date_of_creation": "2026-01-12",
+"looked_up": "2026-12-31",
+"registered_office": {
+"address_line_1": "Victoria Warehouse",
+"address_line_2": "Trafford Wharf Road",
+"country": "United Kingdom",
+"locality": "Manchester",
+"postal_code": "M17 1AB"
+},
+"sic_codes": [
+"86900"
 ]
 },
 "name:spark technology services": {
