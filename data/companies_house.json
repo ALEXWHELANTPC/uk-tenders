@@ -55985,6 +55985,23 @@
 "96090"
 ]
 },
+"coh:04009079": {
+"company_name": "PRINT IMAGE NETWORK LTD",
+"company_number": "04009079",
+"company_status": "active",
+"date_of_creation": "2000-06-06",
+"looked_up": "2026-12-31",
+"registered_office": {
+"address_line_1": "The Tannery",
+"address_line_2": "Water Street",
+"country": "England",
+"locality": "Stockport",
+"postal_code": "SK1 2BP"
+},
+"sic_codes": [
+"18130"
+]
+},
 "coh:04009246": {
 "company_name": "J M W SYSTEMS LIMITED",
 "company_number": "04009246",
@@ -136733,6 +136750,22 @@
 "82990"
 ]
 },
+"coh:10618020": {
+"company_name": "EDGE HEALTH LTD",
+"company_number": "10618020",
+"company_status": "active",
+"date_of_creation": "2017-02-14",
+"looked_up": "2026-12-31",
+"registered_office": {
+"address_line_1": "113 Romford Road",
+"country": "England",
+"locality": "London",
+"postal_code": "E15 4LY"
+},
+"sic_codes": [
+"70229"
+]
+},
 "coh:10621017": {
 "company_name": "BRECK HOMES LIMITED",
 "company_number": "10621017",
@@ -176417,6 +176450,22 @@
 "47730"
 ]
 },
+"coh:15519580": {
+"company_name": "MY STORY ORGANISATION COMMUNITY INTEREST COMPANY",
+"company_number": "15519580",
+"company_status": "active",
+"date_of_creation": "2024-02-24",
+"looked_up": "2026-12-31",
+"registered_office": {
+"address_line_1": "1 High Street",
+"country": "England",
+"locality": "Thatcham",
+"postal_code": "RG19 3JG"
+},
+"sic_codes": [
+"62090"
+]
+},
 "coh:15521064": {
 "company_name": "INNOVATION CATALYST LTD",
 "company_number": "15521064",
@@ -185032,6 +185081,23 @@
 },
 "sic_codes": [
 "58290"
+]
+},
+"coh:17201954": {
+"company_name": "IBEX HERITAGE LTD",
+"company_number": "17201954",
+"company_status": "active",
+"date_of_creation": "2026-05-06",
+"looked_up": "2026-12-31",
+"registered_office": {
+"address_line_1": "4-5 Newtown Industrial Estate Mci Business Park",
+"address_line_2": "Newtown Industrial Estate",
+"country": "Wales",
+"locality": "Newport",
+"postal_code": "NP11 7PZ"
+},
+"sic_codes": [
+"43999"
 ]
 },
 "coh:17202434": {
@@ -248453,6 +248519,23 @@
 "49320"
 ]
 },
+"name:ibex heritage": {
+"company_name": "IBEX HERITAGE LTD",
+"company_number": "17201954",
+"company_status": "active",
+"date_of_creation": "2026-05-06",
+"looked_up": "2026-12-31",
+"registered_office": {
+"address_line_1": "4-5 Newtown Industrial Estate Mci Business Park",
+"address_line_2": "Newtown Industrial Estate",
+"country": "Wales",
+"locality": "Newport",
+"postal_code": "NP11 7PZ"
+},
+"sic_codes": [
+"43999"
+]
+},
 "name:ibisworld": {
 "company_name": "IBISWORLD LIMITED",
 "company_number": "07223190",
@@ -263826,6 +263909,22 @@
 "looked_up": "2026-12-16",
 "not_found": true
 },
+"name:my story organisation community interest": {
+"company_name": "MY STORY ORGANISATION COMMUNITY INTEREST COMPANY",
+"company_number": "15519580",
+"company_status": "active",
+"date_of_creation": "2024-02-24",
+"looked_up": "2026-12-31",
+"registered_office": {
+"address_line_1": "1 High Street",
+"country": "England",
+"locality": "Thatcham",
+"postal_code": "RG19 3JG"
+},
+"sic_codes": [
+"62090"
+]
+},
 "name:my student essentials": {
 "company_name": "MY STUDENT ESSENTIALS LTD",
 "company_number": "08412404",
@@ -273350,6 +273449,23 @@
 "name:primis roofing and construction": {
 "looked_up": "2026-11-23",
 "not_found": true
+},
+"name:print image network": {
+"company_name": "PRINT IMAGE NETWORK LTD",
+"company_number": "04009079",
+"company_status": "active",
+"date_of_creation": "2000-06-06",
+"looked_up": "2026-12-31",
+"registered_office": {
+"address_line_1": "The Tannery",
+"address_line_2": "Water Street",
+"country": "England",
+"locality": "Stockport",
+"postal_code": "SK1 2BP"
+},
+"sic_codes": [
+"18130"
+]
 },
 "name:print reloaded 12874665": {
 "looked_up": "2026-12-01",
